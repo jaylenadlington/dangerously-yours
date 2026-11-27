@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Dangerously Yours studio: every technical step of making an episode, one command each.
 
-Run from /home/user:  python3 dangerously-yours-tools/studio.py <command> <episode number> [...]
+Run from the project folder:  python3 dangerously-yours-tools/studio.py <command> <episode number> [...]
 
   new N "Title"            scaffold episode N (folders, status checklist, plan template)
   voice N part1.mp3 [...]  level each voiceover part to -16 LUFS, join with 1.2 s gaps, install it

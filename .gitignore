@@ -12,3 +12,6 @@ whisperx-test/
 dangerously-yours-*-video/
 dangerously-yours-compilations/
 dangerously-yours-*-review/_*/
+__pycache__/
+*.pyc
+dangerously-yours/
