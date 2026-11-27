@@ -1,0 +1,111 @@
+---
+name: new-episode
+description: Produce the next Dangerously Yours episode end to end (concept, script, voiceover, plan, images, storyboard, render, quality check, publish pack), stopping for the user's approval at every creative checkpoint. Use when the user types /new-episode, asks for "the next episode", or wants to resume an episode in progress.
+---
+
+# /new-episode: the Dangerously Yours studio
+
+You run the whole production. The user only reviews creative work at the **checkpoints** (🛑) and says yes, or what to change. Everything technical between checkpoints is yours: do it, check it, fix it, and never hand the user a problem you could have caught.
+
+## Before anything else
+1. Read `CLAUDE.md`, `dangerously-yours.md` (style: **never change it**), `dangerously-yours-production.md` (goals, budget, YouTube safety), `dangerously-yours-script-rules.md`, `dangerously-yours-series-plan.md` and `dangerously-yours-library.md`.
+2. **Resume, don't restart.** If `dangerously-yours-epN-status.md` exists with unticked stages, continue from the first unticked stage. Otherwise the new episode is the next number, and its default concept is that row of the season table in the series plan.
+3. Check credits: ElevenLabs `account_get_usage`, vidIQ `vidiq_balance`. A lean episode needs about 15,000–18,000 ElevenLabs credits plus about 7,000 for the voiceover. If the balance can't cover it, say so at checkpoint 1.
+
+All technical steps go through `python3 dangerously-yours-tools/studio.py <command> N` (run with `--help` to list commands). Tick each stage in the status file the moment the user approves it, and log the credits each stage used.
+
+## Stages
+
+### 1. Concept 🛑
+- Pull the episode's title and keywords from the season table, then check them with vidIQ `vidiq_keyword_research` (about 5 credits a term; keep it to 1–3 terms).
+- Propose a one-screen concept: title, the creature, the setting, the "you" situation, the hook in the first 15 seconds, the escalation, the twist, the ending, and why it's **genuinely different** from every earlier episode (the inauthentic-content rule): a new setting, a new creature mechanic and a new twist.
+- Add a budget forecast: credits per stage and what the library already covers.
+- **Stop for approval.** Then run `studio.py new N "Title"` and write the approved concept into the status file.
+
+### 2. Script 🛑
+- Write it to `dangerously-yours-script-rules.md`: about 1,200 words (about 8 minutes at 150 words a minute), narrator words only, second person. Everyone is an adult, the spice stays implied, and the heroine's face is never described as seen in full.
+- **Fact-check** every real-world fact (web search) and list the sources at checkpoint.
+- Save it as `dangerously-yours-epN-script.md`, then show it in full. **Stop for approval.**
+
+### 3. Voiceover 🛑
+- Write `dangerously-yours-epN-voiceover-text.txt`: the script plus Eleven v4 delivery tags (`[softly]`, `[whispers]`, etc.), used sparingly.
+- Voice: **Rosie** (`V1sMnmZsNBJuEOA7aVqB`), model `eleven_v4`, `generations_count: 1`. Requests must be under 5,000 characters, so split at a natural paragraph break. Run `estimate_only` first and quote the cost.
+- Create the ElevenLabs flow `Dangerously Yours - Ep N` (`creative_create_flow`) and use it for every generation in this episode.
+- Generate **once** (never re-call to retry). Poll `creative_get_flow_run_status`, then download the parts into `dangerously-yours-epN-audio-parts/`.
+- Run `studio.py voice N part1.mp3 part2.mp3`: each part is levelled to −16 LUFS and joined with 1.2 s gaps.
+- Send `dangerously-yours-epN-voiceover.mp3` with `SendUserFile`. **Stop for approval.** A redo costs credits, so ask first.
+
+### 4. Scene plan 🛑
+- Run `studio.py align N` (whisperX plus forced alignment, about 3 minutes). Check the sentence and word counts match the script.
+- Write `dangerously-yours-tools/epN_plan.py` (the template is already there; `ep1_plan.py` is the full worked example):
+  - A new panel on every line, cut on the first word, with extra cut-ins on key words. Sound effects land on the word they belong to, and so does an effect (frost, vignette, lights dying…).
+  - **Budget: about 40 new images.** Get the variety from framings (`close:x,y`, insets, wide, split panels), code graphics (clocks, ledgers, numbers, titles) and library images (`img("ep1/N15")` with status `"library"`). Reuse sounds from the library; plan no more than 3–5 new ones (add an `alias` to reuse an existing sound).
+  - Lettering (room numbers, signs) is never asked of the image model; it goes in `plates`.
+- Run `studio.py plan N`. It writes `dangerously-yours-epN-plan.md` with the credit estimate, missing files and the list of images to generate, and registers the episode in Remotion.
+- Send the plan .md and summarise it: line count, new images versus reused, new sounds, credit estimate, and the effects and moments to look out for. **Stop for approval.**
+
+### 5. Character reference 🛑
+- In the episode flow, attach the standing references with `creative_attach_reference_file`:
+  - Heroine: `https://ai-thumbnails.s3.amazonaws.com/editor/624d39de-5cb9-4e96-9c08-508475858c75/ee1fedbb-f34f-4199-8b5a-7b7813582fa7.jpeg` (name "REF heroine")
+  - Style: `https://ai-thumbnails.s3.amazonaws.com/editor/624d39de-5cb9-4e96-9c08-508475858c75/ea29687e-1099-49a7-944f-1d0878d79ae8.jpeg` (name "REF style")
+  - If a URL has expired, upload `public/dangerously-yours-ep1/img/E3.jpg` (heroine) or `E1.jpg` (style) with the asset-upload tools.
+- Generate **this episode's crush** once, connected to the style reference: full figure, face partly in shadow, clearly adult, one crimson detail, no text. Show it and **stop for approval**. Then pin the approved generation with `creative_add_flow_asset_node` and call it "REF HIM".
+
+### 6. Images 🛑
+- For each image the plan lists to generate, use `creative_generate_in_flow` with `node_type: "image-generation"`, `model_id: "gpt-image-2.6-sunburst"` and `generations_count: 1`. Set `connect_from` to the reference nodes named in its refs: HER means the heroine node, HIM means the crush node, and none means the style node. Prompt:
+  > Black and white ink noir comic panel, bold brush inks, heavy black shadows, halftone dot shading and cross-hatching, high contrast, the only colour is a single small accent of deep crimson red. Graphic novel style, 16:9, no text, no letters, no numbers, no speech bubbles. Use the reference image only to match [the woman's / the man's] appearance ([description]) and the ink drawing style; draw a completely new scene. SCENE: [prompt], [the crimson accent].
+- For the heroine, write "seen from behind", "three-quarter back view" or "face in shadow" **into every prompt**.
+- Log each `ID session_id` line in `dangerously-yours-tools/epN_jobs.txt` as you go (sounds as `sfx:name`).
+- Generate the new sounds with `node_type: "sfx"` and `model_id: "eleven_text_to_sound_v3"`, one take each. They go into the shared library.
+- Poll the run status. Large results are saved to a file, so pass that file to `studio.py fetch N <file>`. Repeat until everything is downloaded. A failed generation counts as a miss: report it, and don't silently regenerate.
+- Run `studio.py plan N` again (it should report no missing files), then `studio.py sheet N`.
+- **Review every sheet yourself before the user sees it:**
+  - the heroine's full face showing (fix with a `close:x,y` crop that hides it)
+  - text or numbers in an image (cover them with a plate or crop them out)
+  - more than one crimson element
+  - anyone who could read as under 18
+  - a crush who doesn't match his reference
+  - Fix what can be fixed in the plan. Anything that needs a new generation goes on a list for the user, with its cost.
+- Send the sheets with the redo list. **Stop for approval.** Regenerate only what the user agrees to, one take each.
+
+### 7. Storyboard 🛑
+- Run `studio.py storyboard N`: one still per line, about 3 minutes.
+- **Check every sheet yourself:**
+  - captions covering a face or key detail
+  - insets landing on top of the subject
+  - wrong text or numbers
+  - plates out of position
+  - a line whose picture doesn't match the words
+  - Fix these in `epN_plan.py` (framings, layouts, plates), re-run `plan` and `storyboard`, and repeat until clean.
+- Send the sheets. **Stop for approval.** This is the user's last cheap moment to change visuals.
+
+### 8. Render and quality check 🛑
+- Run `studio.py render N` with `run_in_background: true` and `timeout: 7200000` (about 40 min). It runs the pre-flight check first.
+- When it finishes, run `studio.py qc N`. It scans for the Chromium tiling glitch, patches and rescans until clean, checks loudness, makes the 720p preview and scans that too. The output must say "QC passed".
+- Spot-check about 10 frames of the preview yourself.
+- Send the preview (`SendUserFile`; the 1080p master is too big to send). Remotion Studio only runs inside the cloud machine, so mention it only if asked. **Stop for approval.**
+- If the user spots something, fix it in the plan, then re-render or patch just that section, and rerun `qc`.
+
+### 9. Publish pack 🛑
+Write `dangerously-yours-epN-publish.md`:
+- 3 title options (score them with `vidiq_score_title` if credits allow)
+- the description (hook, the story's real facts, a call to subscribe)
+- tags and chapters
+- the thumbnail concept: suggestive, never sexual; danger next to intimacy; the creature named or shown; 3–5 words at most
+
+Generate the thumbnail (one take) in the ink-noir style with the episode's references. **Stop for approval.**
+
+### 10. Wrap up
+- Tick every stage and log the credits in the status file.
+- Run `studio.py library` so the next episode can reuse this one's images.
+- If there are 4–6 finished episodes since the last compilation, offer one: `studio.py compile NAME N1 N2 …`.
+- Offer 2–3 Shorts ideas cut from the episode. Shorts need a vertical (9:16) composition, which isn't built yet, so offer to build it the first time.
+- If the project is on GitHub, commit and push. If it isn't, remind the user that this machine is temporary.
+
+## Rules that never bend
+- One take per generation, and never re-call a generation to retry. Quote costs before anything big.
+- The ink-noir style in `dangerously-yours.md` never changes.
+- Every story is genuinely new. Reused art and sound support a story; they never replace one.
+- Titles and thumbnails are suggestive, not sexual. Everyone is an adult, and the heroine's face is never shown in full.
+- Name files `dangerously-yours-epN-…`.
+- Keep the user's personal details out of every external request.

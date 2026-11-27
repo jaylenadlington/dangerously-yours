@@ -5,3 +5,10 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+whisperx-env/
+whisperx-test/
+
+# rendered videos are too large for git; keep them in the episode folders
+dangerously-yours-*-video/
+dangerously-yours-compilations/
+dangerously-yours-*-review/_*/
