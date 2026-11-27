@@ -1,7 +1,7 @@
 import { Audio } from "@remotion/media";
 import { useMemo } from "react";
 import { interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { Ep, LEAD, useEp } from "./model";
+import { Ep, LEAD, storyEnd, useEp } from "./model";
 
 // Dangerously Yours engine: voiceover, ambience bed, story beds, one-shot effects and a
 // panel slam on every cut. All levels and timings come from the episode's plan.json.
@@ -24,8 +24,8 @@ const ambienceKeys = (ep: Ep) => {
     add(e.t - 0.2, keys[keys.length - 1][1]);
     add(e.t + 0.25, outdoor ? amb.outdoor : amb.indoor);
   }
-  add(ep.info.duration - 2, keys[keys.length - 1][1]);
-  add(ep.info.duration, 0);
+  add(storyEnd(ep.info) - 2, keys[keys.length - 1][1]);
+  add(storyEnd(ep.info), 0);
   return keys;
 };
 
@@ -37,7 +37,18 @@ export const Sound: React.FC = () => {
   const sfx = (name: string) => staticFile(info.sfxFiles[name]);
   return (
     <>
-      <Audio name="Voiceover" src={staticFile(info.sound.voiceover)} />
+      {info.clip ? (
+        // a Short plays its slice of the episode voiceover, fading out on the cut
+        <Audio
+          name="Voiceover (clip)"
+          src={staticFile(info.sound.voiceover)}
+          trimBefore={Math.round(info.clip.audioStart * fps)}
+          trimAfter={Math.round(info.clip.audioEnd * fps)}
+          volume={(f) => interpolate(f / fps, [info.clip!.audioEnd - info.clip!.audioStart - 0.12, info.clip!.audioEnd - info.clip!.audioStart], [1, 0], clamp)}
+        />
+      ) : (
+        <Audio name="Voiceover" src={staticFile(info.sound.voiceover)} />
+      )}
       {info.sound.ambience && info.sfxFiles[info.sound.ambience.name] ? <AmbienceBed /> : null}
       {info.sound.beds.filter((b) => info.sfxFiles[b.name]).map((b) => (
         <StoryBed key={b.name} name={b.name} volume={b.volume} ranges={b.ranges} />

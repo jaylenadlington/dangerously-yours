@@ -77,7 +77,7 @@ class Episode:
         self.S = self.T["sentences"]
         self.B, self.images, self.FX = {}, {}, {}
         self.sfx_labels = {}
-        self.cfg = dict(outdoor=[], snow=[], plates={}, sound={})
+        self.cfg = dict(outdoor=[], snow=[], plates={}, sound={}, endscreen={"seconds": 15, "prompt": ""})
 
     img = staticmethod(lambda i, f="full": ("img", i, f))
     g = staticmethod(lambda k, val=None: ("g", k, val))
@@ -204,7 +204,10 @@ class Episode:
             missing.append("voiceover.mp3")
 
         episode = {
-            "id": self.slug, "title": self.title, "duration": round(self.T["duration"] + 1.1, 2),
+            "id": self.slug, "title": self.title,
+            # story, a beat of black, then the YouTube end-screen hold (next video + subscribe boxes go there)
+            "duration": round(self.T["duration"] + 1.1 + self.cfg["endscreen"]["seconds"], 2),
+            "endscreen": self.cfg["endscreen"],
             "outdoor": self.cfg["outdoor"], "snow": self.cfg["snow"], "plates": self.cfg["plates"],
             "sound": {
                 "voiceover": f"{self.slug}/voiceover.mp3",

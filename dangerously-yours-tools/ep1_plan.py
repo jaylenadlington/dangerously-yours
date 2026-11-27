@@ -393,6 +393,7 @@ ep.fx({
 # ---------------------------------------------------------------- episode settings
 NINE = {"text": "9"}
 ep.settings(
+    endscreen={"seconds": 15, "prompt": "Would you have let him in?"},
     outdoor=["E1", "E2", "E4", "N15", "N16", "N41", "N64", "N65", "N66", "N85", "N86", "N92", "N93", "N94", "N95", "N96", "N98"],
     snow=["E1", "E2", "E4", "N15", "N16", "N64", "N65", "N66", "N85", "N86", "N92", "N93", "N94", "N96", "N98"],
     # generated door plates are blank or wrong, so the room number is drawn in code (% of the image)

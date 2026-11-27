@@ -2,7 +2,11 @@
  "episode": {
   "id": "dangerously-yours-ep1",
   "title": "What If You Got Snowed In With Your Crush\u2026 and He Was a Vampire?",
-  "duration": 488.38,
+  "duration": 503.38,
+  "endscreen": {
+   "seconds": 15,
+   "prompt": "Would you have let him in?"
+  },
   "outdoor": [
    "E1",
    "E2",

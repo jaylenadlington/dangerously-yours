@@ -1,0 +1,1471 @@
+{
+ "episode": {
+  "id": "dangerously-yours-ep1-short-there-he-is",
+  "title": "What If You Got Snowed In With Your Crush\u2026 and He Was a Vampire?",
+  "duration": 50.1,
+  "outdoor": [
+   "E1",
+   "E2",
+   "E4",
+   "N15",
+   "N16",
+   "N41",
+   "N64",
+   "N65",
+   "N66",
+   "N85",
+   "N86",
+   "N92",
+   "N93",
+   "N94",
+   "N95",
+   "N96",
+   "N98"
+  ],
+  "snow": [
+   "E1",
+   "E2",
+   "E4",
+   "N15",
+   "N16",
+   "N64",
+   "N65",
+   "N66",
+   "N85",
+   "N86",
+   "N92",
+   "N93",
+   "N94",
+   "N96",
+   "N98"
+  ],
+  "plates": {
+   "E6": [
+    {
+     "left": 70.2,
+     "top": 21.5,
+     "w": 4.6,
+     "h": 10.5,
+     "text": "9"
+    }
+   ],
+   "N87": [
+    {
+     "left": 83.2,
+     "top": 27.5,
+     "w": 4.4,
+     "h": 8.5,
+     "text": "9"
+    }
+   ]
+  },
+  "sound": {
+   "voiceover": "dangerously-yours-ep1/voiceover.mp3",
+   "ambience": {
+    "name": "wind",
+    "outdoor": 0.26,
+    "indoor": 0.07
+   },
+   "beds": [
+    {
+     "name": "fire-bed",
+     "volume": 0.16,
+     "ranges": [
+      [
+       17.704,
+       50.104000000000006
+      ]
+     ]
+    }
+   ],
+   "silence": [],
+   "bed_markers": [
+    "fire-bed-start",
+    "laugh-soft",
+    "wind-bed-start"
+   ]
+  },
+  "imageFiles": {
+   "E1": "dangerously-yours-ep1/img/E1.jpg",
+   "E2": "dangerously-yours-ep1/img/E2.jpg",
+   "E3": "dangerously-yours-ep1/img/E3.jpg",
+   "E4": "dangerously-yours-ep1/img/E4.jpg",
+   "E5": "dangerously-yours-ep1/img/E5.jpg",
+   "E6": "dangerously-yours-ep1/img/E6.jpg",
+   "N01": "dangerously-yours-ep1/img/N01.png",
+   "N02": "dangerously-yours-ep1/img/N02.png",
+   "N03": "dangerously-yours-ep1/img/N03.png",
+   "N04": "dangerously-yours-ep1/img/N04.png",
+   "N05": "dangerously-yours-ep1/img/N05.png",
+   "N06": "dangerously-yours-ep1/img/N06.png",
+   "N07": "dangerously-yours-ep1/img/N07.png",
+   "N08": "dangerously-yours-ep1/img/N08.png",
+   "N09": "dangerously-yours-ep1/img/N09.png",
+   "N10": "dangerously-yours-ep1/img/N10.png",
+   "N11": "dangerously-yours-ep1/img/N11.png",
+   "N12": "dangerously-yours-ep1/img/N12.png",
+   "N13": "dangerously-yours-ep1/img/N13.png",
+   "N14": "dangerously-yours-ep1/img/N14.png",
+   "N15": "dangerously-yours-ep1/img/N15.png",
+   "N16": "dangerously-yours-ep1/img/N16.png",
+   "N17": "dangerously-yours-ep1/img/N17.png",
+   "N18": "dangerously-yours-ep1/img/N18.png",
+   "N19": "dangerously-yours-ep1/img/N19.png",
+   "N20": "dangerously-yours-ep1/img/N20.png",
+   "N21": "dangerously-yours-ep1/img/N21.png",
+   "N22": "dangerously-yours-ep1/img/N22.png",
+   "N23": "dangerously-yours-ep1/img/N23.png",
+   "N24": "dangerously-yours-ep1/img/N24.png",
+   "N25": "dangerously-yours-ep1/img/N25.png",
+   "N26": "dangerously-yours-ep1/img/N26.png",
+   "N27": "dangerously-yours-ep1/img/N27.png",
+   "N28": "dangerously-yours-ep1/img/N28.png",
+   "N29": "dangerously-yours-ep1/img/N29.png",
+   "N30": "dangerously-yours-ep1/img/N30.png",
+   "N31": "dangerously-yours-ep1/img/N31.png",
+   "N32": "dangerously-yours-ep1/img/N32.png",
+   "N33": "dangerously-yours-ep1/img/N33.png",
+   "N34": "dangerously-yours-ep1/img/N34.png",
+   "N35": "dangerously-yours-ep1/img/N35.png",
+   "N36": "dangerously-yours-ep1/img/N36.png",
+   "N37": "dangerously-yours-ep1/img/N37.png",
+   "N38": "dangerously-yours-ep1/img/N38.png",
+   "N39": "dangerously-yours-ep1/img/N39.png",
+   "N40": "dangerously-yours-ep1/img/N40.png",
+   "N41": "dangerously-yours-ep1/img/N41.png",
+   "N42": "dangerously-yours-ep1/img/N42.png",
+   "N43": "dangerously-yours-ep1/img/N43.png",
+   "N44": "dangerously-yours-ep1/img/N44.png",
+   "N45": "dangerously-yours-ep1/img/N45.png",
+   "N46": "dangerously-yours-ep1/img/N46.png",
+   "N47": "dangerously-yours-ep1/img/N47.png",
+   "N48": "dangerously-yours-ep1/img/N48.png",
+   "N49": "dangerously-yours-ep1/img/N49.png",
+   "N50": "dangerously-yours-ep1/img/N50.png",
+   "N51": "dangerously-yours-ep1/img/N51.png",
+   "N52": "dangerously-yours-ep1/img/N52.png",
+   "N53": "dangerously-yours-ep1/img/N53.png",
+   "N54": "dangerously-yours-ep1/img/N54.png",
+   "N55": "dangerously-yours-ep1/img/N55.png",
+   "N56": "dangerously-yours-ep1/img/N56.png",
+   "N57": "dangerously-yours-ep1/img/N57.png",
+   "N58": "dangerously-yours-ep1/img/N58.png",
+   "N59": "dangerously-yours-ep1/img/N59.png",
+   "N60": "dangerously-yours-ep1/img/N60.png",
+   "N61": "dangerously-yours-ep1/img/N61.png",
+   "N62": "dangerously-yours-ep1/img/N62.png",
+   "N63": "dangerously-yours-ep1/img/N63.png",
+   "N64": "dangerously-yours-ep1/img/N64.png",
+   "N65": "dangerously-yours-ep1/img/N65.png",
+   "N66": "dangerously-yours-ep1/img/N66.png",
+   "N67": "dangerously-yours-ep1/img/N67.png",
+   "N68": "dangerously-yours-ep1/img/N68.png",
+   "N69": "dangerously-yours-ep1/img/N69.png",
+   "N70": "dangerously-yours-ep1/img/N70.png",
+   "N71": "dangerously-yours-ep1/img/N71.png",
+   "N72": "dangerously-yours-ep1/img/N72.png",
+   "N73": "dangerously-yours-ep1/img/N73.png",
+   "N74": "dangerously-yours-ep1/img/N74.png",
+   "N75": "dangerously-yours-ep1/img/N75.png",
+   "N76": "dangerously-yours-ep1/img/N76.png",
+   "N77": "dangerously-yours-ep1/img/N77.png",
+   "N78": "dangerously-yours-ep1/img/N78.png",
+   "N79": "dangerously-yours-ep1/img/N79.png",
+   "N80": "dangerously-yours-ep1/img/N80.png",
+   "N81": "dangerously-yours-ep1/img/N81.png",
+   "N82": "dangerously-yours-ep1/img/N82.png",
+   "N83": "dangerously-yours-ep1/img/N83.png",
+   "N84": "dangerously-yours-ep1/img/N84.png",
+   "N85": "dangerously-yours-ep1/img/N85.png",
+   "N86": "dangerously-yours-ep1/img/N86.png",
+   "N87": "dangerously-yours-ep1/img/N87.png",
+   "N88": "dangerously-yours-ep1/img/N88.png",
+   "N89": "dangerously-yours-ep1/img/N89.png",
+   "N90": "dangerously-yours-ep1/img/N90.png",
+   "N91": "dangerously-yours-ep1/img/N91.png",
+   "N92": "dangerously-yours-ep1/img/N92.png",
+   "N93": "dangerously-yours-ep1/img/N93.png",
+   "N94": "dangerously-yours-ep1/img/N94.png",
+   "N95": "dangerously-yours-ep1/img/N95.png",
+   "N96": "dangerously-yours-ep1/img/N96.png",
+   "N98": "dangerously-yours-ep1/img/N98.png"
+  },
+  "sfxFiles": {
+   "barrier": "dangerously-yours-library/sfx/barrier.mp3",
+   "bed-creak": "dangerously-yours-library/sfx/bed-creak.mp3",
+   "bell": "dangerously-yours-library/sfx/bell.mp3",
+   "book-open": "dangerously-yours-library/sfx/book-open.mp3",
+   "boom": "dangerously-yours-library/sfx/boom.mp3",
+   "breath-in": "dangerously-yours-library/sfx/breath-in.mp3",
+   "chalk": "dangerously-yours-library/sfx/chalk.mp3",
+   "clock": "dangerously-yours-library/sfx/clock.mp3",
+   "clock-tick": "dangerously-yours-library/sfx/clock-tick.mp3",
+   "creak": "dangerously-yours-library/sfx/creak.mp3",
+   "creak-drone": "dangerously-yours-library/sfx/creak-drone.mp3",
+   "distant-plow": "dangerously-yours-library/sfx/distant-plow.mp3",
+   "door-open": "dangerously-yours-library/sfx/door-open.mp3",
+   "drone-hit": "dangerously-yours-library/sfx/drone-hit.mp3",
+   "exhale": "dangerously-yours-library/sfx/exhale.mp3",
+   "fabric": "dangerously-yours-library/sfx/fabric.mp3",
+   "fire-bed": "dangerously-yours-library/sfx/fire-bed.mp3",
+   "fire-out": "dangerously-yours-library/sfx/fire-out.mp3",
+   "flame-flutter": "dangerously-yours-library/sfx/flame-flutter.mp3",
+   "footsteps": "dangerously-yours-library/sfx/footsteps.mp3",
+   "frost-crackle": "dangerously-yours-library/sfx/frost-crackle.mp3",
+   "glass-shimmer": "dangerously-yours-library/sfx/glass-shimmer.mp3",
+   "gust": "dangerously-yours-library/sfx/gust.mp3",
+   "heartbeat": "dangerously-yours-library/sfx/heartbeat.mp3",
+   "heartbeat-slow": "dangerously-yours-library/sfx/heartbeat-slow.mp3",
+   "ice-crackle": "dangerously-yours-library/sfx/ice-crackle.mp3",
+   "keys": "dangerously-yours-library/sfx/keys.mp3",
+   "kneel": "dangerously-yours-library/sfx/kneel.mp3",
+   "low-swell": "dangerously-yours-library/sfx/low-swell.mp3",
+   "match": "dangerously-yours-library/sfx/match.mp3",
+   "oven-tray": "dangerously-yours-library/sfx/oven-tray.mp3",
+   "page-riffle": "dangerously-yours-library/sfx/page-riffle.mp3",
+   "page-turn": "dangerously-yours-library/sfx/page-turn.mp3",
+   "paper-slide": "dangerously-yours-library/sfx/page-turn.mp3",
+   "plow": "dangerously-yours-library/sfx/plow.mp3",
+   "power-down": "dangerously-yours-library/sfx/power-down.mp3",
+   "quill": "dangerously-yours-library/sfx/quill.mp3",
+   "radio": "dangerously-yours-library/sfx/radio.mp3",
+   "seeds-pour": "dangerously-yours-library/sfx/seeds-pour.mp3",
+   "seeds-scatter": "dangerously-yours-library/sfx/seeds-scatter.mp3",
+   "sizzle": "dangerously-yours-library/sfx/sizzle.mp3",
+   "sting": "dangerously-yours-library/sfx/sting.mp3",
+   "stone": "dangerously-yours-library/sfx/stone.mp3",
+   "teeth-chatter": "dangerously-yours-library/sfx/teeth-chatter.mp3",
+   "tick": "dangerously-yours-library/sfx/tick.mp3",
+   "whoosh-dark": "dangerously-yours-library/sfx/whoosh-dark.mp3",
+   "wind": "dangerously-yours-library/sfx/wind.mp3"
+  },
+  "clip": {
+   "audioStart": 16.576,
+   "audioEnd": 64.83,
+   "endCard": "The full story is on the channel.",
+   "episodeTitle": "What If You Got Snowed In With Your Crush\u2026 and He Was a Vampire?"
+  }
+ },
+ "beats": [
+  {
+   "sentence": 6,
+   "text": "At 8:40, the power dies.",
+   "start": 0.3,
+   "end": 2.742,
+   "visual": [
+    "img",
+    "N01",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "8:40,",
+    "dies."
+   ],
+   "note": "lights fade to black on 'dies'",
+   "fx": [
+    {
+     "kind": "dark",
+     "word": 4,
+     "amount": 0.82
+    }
+   ],
+   "cuts": [
+    {
+     "word": 1,
+     "time": 0.724,
+     "visual": [
+      "g",
+      "clock",
+      "8:40"
+     ],
+     "mode": "inset"
+    }
+   ],
+   "sfx": [
+    {
+     "word": 4,
+     "time": 1.834,
+     "name": "power-down",
+     "volume": 0.5
+    }
+   ],
+   "words": [
+    {
+     "word": "At",
+     "start": 0.3,
+     "end": 0.643
+    },
+    {
+     "word": "8:40,",
+     "start": 0.724,
+     "end": 1.108
+    },
+    {
+     "word": "the",
+     "start": 1.289,
+     "end": 1.39
+    },
+    {
+     "word": "power",
+     "start": 1.431,
+     "end": 1.794
+    },
+    {
+     "word": "dies.",
+     "start": 1.834,
+     "end": 2.157
+    }
+   ]
+  },
+  {
+   "sentence": 7,
+   "text": "You light a candle, and there he is.",
+   "start": 2.742,
+   "end": 5.366,
+   "visual": [
+    "img",
+    "N02",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "candle,"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [
+    {
+     "word": 5,
+     "time": 4.134,
+     "visual": [
+      "img",
+      "N03",
+      "full"
+     ],
+     "mode": "full"
+    }
+   ],
+   "sfx": [
+    {
+     "word": 1,
+     "time": 2.903,
+     "name": "match",
+     "volume": 0.5
+    },
+    {
+     "word": 5,
+     "time": 4.134,
+     "name": "sting",
+     "volume": 0.45
+    }
+   ],
+   "words": [
+    {
+     "word": "You",
+     "start": 2.742,
+     "end": 2.863
+    },
+    {
+     "word": "light",
+     "start": 2.903,
+     "end": 3.085
+    },
+    {
+     "word": "a",
+     "start": 3.125,
+     "end": 3.166
+    },
+    {
+     "word": "candle,",
+     "start": 3.186,
+     "end": 3.63
+    },
+    {
+     "word": "and",
+     "start": 3.973,
+     "end": 4.074
+    },
+    {
+     "word": "there",
+     "start": 4.134,
+     "end": 4.336
+    },
+    {
+     "word": "he",
+     "start": 4.396,
+     "end": 4.497
+    },
+    {
+     "word": "is.",
+     "start": 4.659,
+     "end": 4.78
+    }
+   ]
+  },
+  {
+   "sentence": 8,
+   "text": "You never heard the stairs.",
+   "start": 5.366,
+   "end": 7.287,
+   "visual": [
+    "img",
+    "N04",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "stairs."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 4,
+     "time": 6.336,
+     "name": "creak",
+     "volume": 0.35
+    }
+   ],
+   "words": [
+    {
+     "word": "You",
+     "start": 5.366,
+     "end": 5.507
+    },
+    {
+     "word": "never",
+     "start": 5.608,
+     "end": 5.871
+    },
+    {
+     "word": "heard",
+     "start": 5.932,
+     "end": 6.154
+    },
+    {
+     "word": "the",
+     "start": 6.195,
+     "end": 6.296
+    },
+    {
+     "word": "stairs.",
+     "start": 6.336,
+     "end": 6.761
+    }
+   ]
+  },
+  {
+   "sentence": 9,
+   "text": "Your breath fogs in the cold.",
+   "start": 7.287,
+   "end": 9.469,
+   "visual": [
+    "img",
+    "N05",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "fogs"
+   ],
+   "note": "animated breath cloud",
+   "fx": [
+    {
+     "kind": "breath"
+    }
+   ],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 2,
+     "time": 7.933,
+     "name": "exhale",
+     "volume": 0.4
+    }
+   ],
+   "words": [
+    {
+     "word": "Your",
+     "start": 7.287,
+     "end": 7.468
+    },
+    {
+     "word": "breath",
+     "start": 7.529,
+     "end": 7.832
+    },
+    {
+     "word": "fogs",
+     "start": 7.933,
+     "end": 8.277
+    },
+    {
+     "word": "in",
+     "start": 8.317,
+     "end": 8.398
+    },
+    {
+     "word": "the",
+     "start": 8.438,
+     "end": 8.499
+    },
+    {
+     "word": "cold.",
+     "start": 8.56,
+     "end": 8.903
+    }
+   ]
+  },
+  {
+   "sentence": 10,
+   "text": "His doesn't.",
+   "start": 9.469,
+   "end": 10.64,
+   "visual": [
+    "img",
+    "N06",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "doesn't."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "His",
+     "start": 9.469,
+     "end": 9.671
+    },
+    {
+     "word": "doesn't.",
+     "start": 9.752,
+     "end": 10.176
+    }
+   ]
+  },
+  {
+   "sentence": 11,
+   "text": "Not even a little.",
+   "start": 10.64,
+   "end": 12.132,
+   "visual": [
+    "img",
+    "N06",
+    "close:0.5,0.5"
+   ],
+   "layout": "inset",
+   "accent": [
+    "little."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Not",
+     "start": 10.64,
+     "end": 10.842
+    },
+    {
+     "word": "even",
+     "start": 10.922,
+     "end": 11.124
+    },
+    {
+     "word": "a",
+     "start": 11.184,
+     "end": 11.225
+    },
+    {
+     "word": "little.",
+     "start": 11.285,
+     "end": 11.628
+    }
+   ]
+  },
+  {
+   "sentence": 12,
+   "text": "\"The heat's out,\" he says.",
+   "start": 12.132,
+   "end": 14.066,
+   "visual": [
+    "img",
+    "N07",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "heat's"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "\"The",
+     "start": 12.132,
+     "end": 12.233
+    },
+    {
+     "word": "heat's",
+     "start": 12.273,
+     "end": 12.555
+    },
+    {
+     "word": "out,\"",
+     "start": 12.676,
+     "end": 12.817
+    },
+    {
+     "word": "he",
+     "start": 13.078,
+     "end": 13.179
+    },
+    {
+     "word": "says.",
+     "start": 13.239,
+     "end": 13.501
+    }
+   ]
+  },
+  {
+   "sentence": 13,
+   "text": "\"Is there anywhere warm?\"",
+   "start": 14.066,
+   "end": 15.648,
+   "visual": [
+    "img",
+    "N07",
+    "close:0.5,0.35"
+   ],
+   "layout": null,
+   "accent": [
+    "warm?\""
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "\"Is",
+     "start": 14.066,
+     "end": 14.147
+    },
+    {
+     "word": "there",
+     "start": 14.188,
+     "end": 14.33
+    },
+    {
+     "word": "anywhere",
+     "start": 14.391,
+     "end": 14.695
+    },
+    {
+     "word": "warm?\"",
+     "start": 14.756,
+     "end": 15.08
+    }
+   ]
+  },
+  {
+   "sentence": 14,
+   "text": "There is.",
+   "start": 15.648,
+   "end": 16.789,
+   "visual": [
+    "img",
+    "E3",
+    "close:0.55,0.45"
+   ],
+   "layout": "inset",
+   "accent": [],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "There",
+     "start": 15.648,
+     "end": 15.853
+    },
+    {
+     "word": "is.",
+     "start": 15.975,
+     "end": 16.098
+    }
+   ]
+  },
+  {
+   "sentence": 15,
+   "text": "One room.",
+   "start": 16.789,
+   "end": 17.705,
+   "visual": [
+    "img",
+    "N08",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "One"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "One",
+     "start": 16.789,
+     "end": 16.912
+    },
+    {
+     "word": "room.",
+     "start": 16.994,
+     "end": 17.198
+    }
+   ]
+  },
+  {
+   "sentence": 16,
+   "text": "The manager's suite, with the only working fireplace.",
+   "start": 17.705,
+   "end": 21.109,
+   "visual": [
+    "img",
+    "N09",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "fireplace."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 0,
+     "time": 17.705,
+     "name": "fire-bed-start",
+     "volume": 0.25
+    }
+   ],
+   "words": [
+    {
+     "word": "The",
+     "start": 17.705,
+     "end": 17.826
+    },
+    {
+     "word": "manager's",
+     "start": 17.846,
+     "end": 18.329
+    },
+    {
+     "word": "suite,",
+     "start": 18.37,
+     "end": 18.671
+    },
+    {
+     "word": "with",
+     "start": 18.792,
+     "end": 18.913
+    },
+    {
+     "word": "the",
+     "start": 18.953,
+     "end": 19.054
+    },
+    {
+     "word": "only",
+     "start": 19.255,
+     "end": 19.497
+    },
+    {
+     "word": "working",
+     "start": 19.577,
+     "end": 19.919
+    },
+    {
+     "word": "fireplace.",
+     "start": 19.98,
+     "end": 20.624
+    }
+   ]
+  },
+  {
+   "sentence": 17,
+   "text": "And one bed.",
+   "start": 21.109,
+   "end": 22.448,
+   "visual": [
+    "img",
+    "N10",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "one",
+    "bed."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 2,
+     "time": 21.577,
+     "name": "low-swell",
+     "volume": 0.4
+    }
+   ],
+   "words": [
+    {
+     "word": "And",
+     "start": 21.109,
+     "end": 21.231
+    },
+    {
+     "word": "one",
+     "start": 21.374,
+     "end": 21.516
+    },
+    {
+     "word": "bed.",
+     "start": 21.577,
+     "end": 21.842
+    }
+   ]
+  },
+  {
+   "sentence": 18,
+   "text": "He stops at the doorway like there's glass in it.",
+   "start": 22.448,
+   "end": 25.192,
+   "visual": [
+    "img",
+    "N11",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "glass"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "He",
+     "start": 22.448,
+     "end": 22.589
+    },
+    {
+     "word": "stops",
+     "start": 22.629,
+     "end": 22.931
+    },
+    {
+     "word": "at",
+     "start": 22.992,
+     "end": 23.072
+    },
+    {
+     "word": "the",
+     "start": 23.113,
+     "end": 23.173
+    },
+    {
+     "word": "doorway",
+     "start": 23.214,
+     "end": 23.657
+    },
+    {
+     "word": "like",
+     "start": 23.697,
+     "end": 23.838
+    },
+    {
+     "word": "there's",
+     "start": 23.858,
+     "end": 24.08
+    },
+    {
+     "word": "glass",
+     "start": 24.141,
+     "end": 24.503
+    },
+    {
+     "word": "in",
+     "start": 24.544,
+     "end": 24.624
+    },
+    {
+     "word": "it.",
+     "start": 24.705,
+     "end": 24.765
+    }
+   ]
+  },
+  {
+   "sentence": 19,
+   "text": "And he waits.",
+   "start": 25.192,
+   "end": 26.371,
+   "visual": [
+    "img",
+    "N11",
+    "close:0.5,0.85"
+   ],
+   "layout": "inset",
+   "accent": [
+    "waits."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "And",
+     "start": 25.192,
+     "end": 25.273
+    },
+    {
+     "word": "he",
+     "start": 25.314,
+     "end": 25.416
+    },
+    {
+     "word": "waits.",
+     "start": 25.477,
+     "end": 25.823
+    }
+   ]
+  },
+  {
+   "sentence": 20,
+   "text": "\"Aren't you coming in?\"",
+   "start": 26.371,
+   "end": 27.692,
+   "visual": [
+    "img",
+    "N12",
+    "full"
+   ],
+   "layout": null,
+   "accent": [],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "\"Aren't",
+     "start": 26.371,
+     "end": 26.534
+    },
+    {
+     "word": "you",
+     "start": 26.574,
+     "end": 26.656
+    },
+    {
+     "word": "coming",
+     "start": 26.696,
+     "end": 26.961
+    },
+    {
+     "word": "in?\"",
+     "start": 27.042,
+     "end": 27.144
+    }
+   ]
+  },
+  {
+   "sentence": 21,
+   "text": "\"Say it properly.\"",
+   "start": 27.692,
+   "end": 29.093,
+   "visual": [
+    "img",
+    "N11",
+    "close:0.5,0.2"
+   ],
+   "layout": null,
+   "accent": [
+    "properly.\""
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "\"Say",
+     "start": 27.692,
+     "end": 27.915
+    },
+    {
+     "word": "it",
+     "start": 27.935,
+     "end": 27.996
+    },
+    {
+     "word": "properly.\"",
+     "start": 28.077,
+     "end": 28.626
+    }
+   ]
+  },
+  {
+   "sentence": 22,
+   "text": "\"Come in, Silas.\"",
+   "start": 29.093,
+   "end": 30.695,
+   "visual": [
+    "img",
+    "N12",
+    "close:0.35,0.45"
+   ],
+   "layout": null,
+   "accent": [
+    "Silas.\""
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 0,
+     "time": 29.093,
+     "name": "breath-in",
+     "volume": 0.4
+    }
+   ],
+   "words": [
+    {
+     "word": "\"Come",
+     "start": 29.093,
+     "end": 29.295
+    },
+    {
+     "word": "in,",
+     "start": 29.376,
+     "end": 29.539
+    },
+    {
+     "word": "Silas.\"",
+     "start": 29.66,
+     "end": 30.147
+    }
+   ]
+  },
+  {
+   "sentence": 23,
+   "text": "He smiles.",
+   "start": 30.695,
+   "end": 31.873,
+   "visual": [
+    "img",
+    "N13",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "smiles."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "He",
+     "start": 30.695,
+     "end": 30.817
+    },
+    {
+     "word": "smiles.",
+     "start": 30.878,
+     "end": 31.366
+    }
+   ]
+  },
+  {
+   "sentence": 24,
+   "text": "And for one second, the candle flame leans toward him.",
+   "start": 31.873,
+   "end": 35.478,
+   "visual": [
+    "img",
+    "N14",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "flame"
+   ],
+   "note": "flame leans toward him (animated skew)",
+   "fx": [],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 7,
+     "time": 34.167,
+     "name": "flame-flutter",
+     "volume": 0.45
+    }
+   ],
+   "words": [
+    {
+     "word": "And",
+     "start": 31.873,
+     "end": 31.974
+    },
+    {
+     "word": "for",
+     "start": 32.034,
+     "end": 32.155
+    },
+    {
+     "word": "one",
+     "start": 32.376,
+     "end": 32.537
+    },
+    {
+     "word": "second,",
+     "start": 32.638,
+     "end": 33.081
+    },
+    {
+     "word": "the",
+     "start": 33.242,
+     "end": 33.342
+    },
+    {
+     "word": "candle",
+     "start": 33.382,
+     "end": 33.765
+    },
+    {
+     "word": "flame",
+     "start": 33.785,
+     "end": 34.107
+    },
+    {
+     "word": "leans",
+     "start": 34.167,
+     "end": 34.449
+    },
+    {
+     "word": "toward",
+     "start": 34.529,
+     "end": 34.911
+    },
+    {
+     "word": "him.",
+     "start": 34.952,
+     "end": 35.093
+    }
+   ]
+  },
+  {
+   "sentence": 25,
+   "text": "Like it wants him too.",
+   "start": 35.478,
+   "end": 37.158,
+   "visual": [
+    "img",
+    "N14",
+    "close:0.5,0.5"
+   ],
+   "layout": "inset",
+   "accent": [
+    "wants"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Like",
+     "start": 35.478,
+     "end": 35.64
+    },
+    {
+     "word": "it",
+     "start": 35.68,
+     "end": 35.741
+    },
+    {
+     "word": "wants",
+     "start": 35.802,
+     "end": 36.065
+    },
+    {
+     "word": "him",
+     "start": 36.126,
+     "end": 36.328
+    },
+    {
+     "word": "too.",
+     "start": 36.43,
+     "end": 36.612
+    }
+   ]
+  },
+  {
+   "sentence": 26,
+   "text": "The plow won't reach the inn until Friday morning.",
+   "start": 37.158,
+   "end": 40.08,
+   "visual": [
+    "img",
+    "N15",
+    "full"
+   ],
+   "layout": "wide",
+   "accent": [
+    "Friday"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 1,
+     "time": 37.279,
+     "name": "distant-plow",
+     "volume": 0.35
+    }
+   ],
+   "words": [
+    {
+     "word": "The",
+     "start": 37.158,
+     "end": 37.239
+    },
+    {
+     "word": "plow",
+     "start": 37.279,
+     "end": 37.581
+    },
+    {
+     "word": "won't",
+     "start": 37.621,
+     "end": 37.823
+    },
+    {
+     "word": "reach",
+     "start": 37.883,
+     "end": 38.105
+    },
+    {
+     "word": "the",
+     "start": 38.145,
+     "end": 38.246
+    },
+    {
+     "word": "inn",
+     "start": 38.347,
+     "end": 38.488
+    },
+    {
+     "word": "until",
+     "start": 38.568,
+     "end": 38.81
+    },
+    {
+     "word": "Friday",
+     "start": 38.891,
+     "end": 39.233
+    },
+    {
+     "word": "morning.",
+     "start": 39.273,
+     "end": 39.616
+    }
+   ]
+  },
+  {
+   "sentence": 27,
+   "text": "Until then, it's you, him, and three nights of snow.",
+   "start": 40.08,
+   "end": 44.263,
+   "visual": [
+    "img",
+    "N16",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "three",
+    "nights"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Until",
+     "start": 40.08,
+     "end": 40.382
+    },
+    {
+     "word": "then,",
+     "start": 40.442,
+     "end": 40.684
+    },
+    {
+     "word": "it's",
+     "start": 41.025,
+     "end": 41.186
+    },
+    {
+     "word": "you,",
+     "start": 41.267,
+     "end": 41.528
+    },
+    {
+     "word": "him,",
+     "start": 41.89,
+     "end": 42.172
+    },
+    {
+     "word": "and",
+     "start": 42.433,
+     "end": 42.554
+    },
+    {
+     "word": "three",
+     "start": 42.735,
+     "end": 42.976
+    },
+    {
+     "word": "nights",
+     "start": 43.057,
+     "end": 43.298
+    },
+    {
+     "word": "of",
+     "start": 43.338,
+     "end": 43.398
+    },
+    {
+     "word": "snow.",
+     "start": 43.479,
+     "end": 43.801
+    }
+   ]
+  },
+  {
+   "sentence": 28,
+   "text": "And you're about to learn that some guests never really check out.",
+   "start": 44.263,
+   "end": 48.304,
+   "visual": [
+    "img",
+    "N17",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "check",
+    "out."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 10,
+     "time": 47.361,
+     "name": "sting",
+     "volume": 0.5
+    }
+   ],
+   "words": [
+    {
+     "word": "And",
+     "start": 44.263,
+     "end": 44.364
+    },
+    {
+     "word": "you're",
+     "start": 44.424,
+     "end": 44.686
+    },
+    {
+     "word": "about",
+     "start": 44.726,
+     "end": 44.947
+    },
+    {
+     "word": "to",
+     "start": 44.987,
+     "end": 45.088
+    },
+    {
+     "word": "learn",
+     "start": 45.148,
+     "end": 45.39
+    },
+    {
+     "word": "that",
+     "start": 45.45,
+     "end": 45.611
+    },
+    {
+     "word": "some",
+     "start": 45.732,
+     "end": 45.953
+    },
+    {
+     "word": "guests",
+     "start": 46.013,
+     "end": 46.456
+    },
+    {
+     "word": "never",
+     "start": 46.697,
+     "end": 46.958
+    },
+    {
+     "word": "really",
+     "start": 47.059,
+     "end": 47.32
+    },
+    {
+     "word": "check",
+     "start": 47.361,
+     "end": 47.622
+    },
+    {
+     "word": "out.",
+     "start": 47.743,
+     "end": 47.904
+    }
+   ]
+  }
+ ],
+ "source": {
+  "first": 6,
+  "last": 28
+ }
+}

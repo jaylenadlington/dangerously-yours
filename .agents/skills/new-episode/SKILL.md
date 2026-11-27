@@ -1,6 +1,6 @@
 ---
 name: new-episode
-description: Produce the next Dangerously Yours episode end to end (concept, script, voiceover, plan, images, storyboard, render, quality check, publish pack), stopping for the user's approval at every creative checkpoint. Use when the user types /new-episode, asks for "the next episode", or wants to resume an episode in progress.
+description: Produce the next Dangerously Yours episode end to end (concept, script, voiceover, plan, images, storyboard, render, quality check, YouTube upload pack, thumbnail, captions, Shorts), stopping for the user's approval at every creative checkpoint. Use when the user types /new-episode, asks for "the next episode", or wants to resume an episode in progress.
 ---
 
 # /new-episode: the Dangerously Yours studio
@@ -86,21 +86,34 @@ All technical steps go through `python3 dangerously-yours-tools/studio.py <comma
 - Send the preview (`SendUserFile`; the 1080p master is too big to send). Remotion Studio only runs inside the cloud machine, so mention it only if asked. **Stop for approval.**
 - If the user spots something, fix it in the plan, then re-render or patch just that section, and rerun `qc`.
 
-### 9. Publish pack 🛑
-Write `dangerously-yours-epN-publish.md`:
-- 3 title options (score them with `vidiq_score_title` if credits allow)
-- the description (hook, the story's real facts, a call to subscribe)
-- tags and chapters
-- the thumbnail concept: suggestive, never sexual; danger next to intimacy; the creature named or shown; 3–5 words at most
+### 9. YouTube upload pack 🛑
+Model it on `dangerously-yours-ep1-publish.md`: every YouTube Studio field in upload order, ready to paste.
+- **Title:** the series formula first. Score it and 2 backups with `vidiq_score_title` (5 credits each), and keep the best at 90 or above.
+- **Description:** the first two lines are the hook (they show above "more"). Then the chapters, a "real folklore in this story" section with the fact-checked facts from stage 2, a subscribe line, "This is a work of fiction. All characters are adults.", and 3 hashtags (the first 3 show above the title).
+- **Chapters:** taken from the plan's story sections. They start at 0:00, there are at least 3, each is at least 10 s long, and the names avoid spoilers.
+- **Tags:** at most 500 characters. Base them on one `vidiq_keyword_research` call (5 credits) and the season plan's keywords. Never use "smut" or "erotic".
+- **Captions:** `studio.py captions N` writes `dangerously-yours-epN-captions.srt` from the exact script timings.
+- **Thumbnail:**
+  - Generate one ink-noir image (one take, about 340 credits) with the HER and HIM references. The subjects go on one half and the other half stays dark for text; the heroine's face is hidden; danger next to intimacy; one crimson element. Save it as `public/dangerously-yours-epN/img/T01.png` and log it in the jobs file.
+  - Write `src/dangerously-yours/epN/thumbnail.json` with 3–5 words that add to the title rather than repeat it, then run `studio.py thumbnail N`.
+  - Check it at phone size (about 246×138) and make sure no text touches the subject.
+- **Settings:** not made for kids · no age restriction · altered content No (stylised art) · Film & Animation · English with captions · comments held for review · Shorts remixing allowed · playlist "Dangerously Yours: What If Your Crush Was…".
+- **End screen:** every episode ends with a 15 s hold (the `endscreen` setting: seconds plus the closing question). The pack says where to place the video and subscribe elements.
+- **Pinned comment:** the closing question, as a YES/NO, plus a tease of the next crush.
+- **Schedule:** Thursday or Friday at 7 pm US Eastern until Analytics shows the real best time.
+- Send the thumbnail, the captions and the pack. **Stop for approval.**
 
-Generate the thumbnail (one take) in the ink-noir style with the episode's references. **Stop for approval.**
+### 10. Shorts 🛑
+- Pick 3 moments of 30–55 s each. Each needs a hook in the first line and must end on a cliffhanger or punchline, and the three should show different sides of the story (the hook, the banter or rules, the spicy moment). **Never spoil the twist.**
+- For each one, run `studio.py short N NAME FIRST LAST "The full story is on the channel."`, using beat numbers from the plan .md minus 1. Render stills to check the 9:16 layout, then run `studio.py render-short N NAME` (render plus QC, a few minutes each).
+- Write each Short's title (with `#shorts`; score it with `vidiq_score_title type=short`), description and hashtags into the upload pack, with "Related video → the full episode" and a posting schedule (1–2 days apart, after the episode is live).
+- Send the 3 Shorts. **Stop for approval.**
 
-### 10. Wrap up
+### 11. Wrap up
 - Tick every stage and log the credits in the status file.
 - Run `studio.py library` so the next episode can reuse this one's images.
 - If there are 4–6 finished episodes since the last compilation, offer one: `studio.py compile NAME N1 N2 …`.
-- Offer 2–3 Shorts ideas cut from the episode. Shorts need a vertical (9:16) composition, which isn't built yet, so offer to build it the first time.
-- Commit everything and push to `origin main` (GitHub: jaylenadlington/dangerously-yours). Include the 1080p master `dangerously-yours-epN-video/dangerously-yours-epN.mp4`: it's tracked by Git LFS, so the user can download it as one file from the repo page, and `.lfsconfig` keeps it out of normal clones. Previews and patch files stay ignored. Give the user the file's link: `https://github.com/jaylenadlington/dangerously-yours/blob/main/dangerously-yours-epN-video/dangerously-yours-epN.mp4`. If the push is refused for lack of LFS storage, tell the user; don't delete anything to make room.
+- Commit everything and push to `origin main` (GitHub: jaylenadlington/dangerously-yours). Include the 1080p master `dangerously-yours-epN-video/dangerously-yours-epN.mp4` and the Shorts in `dangerously-yours-epN-shorts/`: they're tracked by Git LFS, so the user can download it as one file from the repo page, and `.lfsconfig` keeps it out of normal clones. Previews and patch files stay ignored. Give the user the file's link: `https://github.com/jaylenadlington/dangerously-yours/blob/main/dangerously-yours-epN-video/dangerously-yours-epN.mp4`. If the push is refused for lack of LFS storage, tell the user; don't delete anything to make room.
 
 ## Rules that never bend
 - One take per generation, and never re-call a generation to retry. Quote costs before anything big.

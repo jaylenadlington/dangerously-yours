@@ -1,0 +1,12 @@
+{
+  "id": "dangerously-yours-ep1-thumbnail",
+  "image": "dangerously-yours-ep1/img/T01.png",
+  "focus": [0.6, 0.45],
+  "zoom": 1.0,
+  "side": "left",
+  "lines": [
+    { "text": "ONE BED.", "color": "cream", "size": 128 },
+    { "text": "NO", "color": "crimson", "size": 128 },
+    { "text": "HEARTBEAT", "color": "crimson", "size": 110 }
+  ]
+}

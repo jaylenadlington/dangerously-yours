@@ -46,6 +46,10 @@ export type EpisodeInfo = {
   };
   imageFiles: Record<string, string>;
   sfxFiles: Record<string, string>;
+  // closing hold for YouTube's end-screen elements (episodes only)
+  endscreen?: { seconds: number; prompt: string };
+  // set on Shorts: the slice of the episode voiceover to play, and the end card
+  clip?: { audioStart: number; audioEnd: number; endCard: string; episodeTitle: string };
 };
 export type Plan = { episode: EpisodeInfo; beats: Beat[] };
 
@@ -98,3 +102,6 @@ export const useEp = (): Ep => {
   if (!ep) throw new Error("useEp() outside an episode");
   return ep;
 };
+
+// When the story (voice, ambience) ends, before any end-screen hold.
+export const storyEnd = (info: EpisodeInfo) => info.duration - (info.clip ? 0 : info.endscreen?.seconds ?? 0);

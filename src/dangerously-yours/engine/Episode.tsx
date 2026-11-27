@@ -1,7 +1,7 @@
 import { useMemo } from "react";
 import { AbsoluteFill, Easing, Img, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { CREAM, CRIMSON, elite, Graphic, INK } from "./graphics";
-import { Beat, EpContext, Fx, LEAD, makeEp, PanelEvent, Plan, Plate, useEp, Visual } from "./model";
+import { Beat, EpContext, Fx, LEAD, makeEp, PanelEvent, Plan, Plate, storyEnd, useEp, Visual } from "./model";
 import { Sound } from "./Sound";
 
 // Dangerously Yours engine: the ink-noir motion comic from dangerously-yours.md.
@@ -19,7 +19,32 @@ const FULLS: Rect[] = [
   { x: 150, y: 60, w: 1640, h: 950, rot: -1 },
   { x: 90, y: 80, w: 1740, h: 920, rot: 1 },
 ];
-const rectFor = (e: PanelEvent): Rect => {
+// Vertical (9:16, Shorts): panels sit between the caption (top) and YouTube's title/buttons (bottom third).
+const FULLS_V: Rect[] = [
+  { x: 50, y: 430, w: 980, h: 1000, rot: 0 },
+  { x: 90, y: 450, w: 920, h: 960, rot: -2 },
+  { x: 60, y: 440, w: 960, h: 990, rot: 1.5 },
+  { x: 70, y: 435, w: 950, h: 1000, rot: -1 },
+];
+const rectForVertical = (e: PanelEvent): Rect => {
+  const side = e.index % 2 === 0;
+  switch (e.layout) {
+    case "wide":
+      return { x: 20, y: 640, w: 1040, h: 585, rot: 0 };
+    case "reveal":
+      return { x: 30, y: 400, w: 1020, h: 1100, rot: 0 };
+    case "title":
+      return { x: 0, y: 0, w: 1080, h: 1920, rot: 0, border: false };
+    case "inset":
+      return { x: side ? 300 : 60, y: 1040, w: 720, h: 405, rot: side ? 2.5 : -2.5 };
+    case "graphic":
+      return { x: side ? 560 : 60, y: 980, w: 460, h: 460, rot: side ? 3 : -3 };
+    default:
+      return FULLS_V[e.index % FULLS_V.length];
+  }
+};
+const rectFor = (e: PanelEvent, vertical = false): Rect => {
+  if (vertical) return rectForVertical(e);
   const side = e.index % 2 === 0;
   switch (e.layout) {
     case "wide":
@@ -65,7 +90,8 @@ const EpisodeBody: React.FC = () => {
       </Shake>
       <Captions />
       <Halftone />
-      <EndFade />
+      {info.clip ? <EndCard /> : <EndFade />}
+      {!info.clip && info.endscreen?.seconds ? <EndScreen /> : null}
       <Sound />
     </AbsoluteFill>
   );
@@ -77,9 +103,10 @@ const Panel: React.FC<{ e: PanelEvent; fromSec: number }> = ({ e, fromSec }) => 
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const { events, plan } = useEp();
+  const { width, height } = useVideoConfig();
   const local = frame / fps;
   const t = fromSec + local; // clip time
-  const R = rectFor(e);
+  const R = rectFor(e, height > width);
   const first = e.index === 0;
   const land = interpolate(local, [0, SLAM], [0, 1], { ...clamp, easing: Easing.bezier(0.6, 0, 0.9, 0.6) });
   const n1 = events[e.index + 1];
@@ -339,7 +366,7 @@ const Shake: React.FC<{ children: React.ReactNode }> = ({ children }) => {
 // One cream caption box per line, typed letter by letter as the narrator speaks.
 const Captions: React.FC = () => {
   const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
+  const { fps, width, height } = useVideoConfig();
   const { plan } = useEp();
   const t = frame / fps;
   let bi = -1;
@@ -351,19 +378,21 @@ const Captions: React.FC = () => {
   const left = bi % 2 === 0;
   const long = b.text.length > 110;
   const accent = new Set(b.accent.map((a) => a.replace(/["“”]/g, "")));
+  const vertical = height > width;
+  // vertical: one centred box above the panels, clear of the Shorts UI
+  const place = vertical
+    ? { top: 150, left: 50, right: 50, fontSize: long ? 44 : 52 }
+    : { top: 40, [left ? "left" : "right"]: 46, maxWidth: long ? 980 : 900, fontSize: long ? 38 : 44 };
   return (
     <div
       style={{
         position: "absolute",
-        top: 40,
-        [left ? "left" : "right"]: 46,
-        maxWidth: long ? 980 : 900,
+        ...place,
         background: "#f1e8d2",
         border: `5px solid ${INK}`,
         boxShadow: `8px 8px 0 ${INK}`,
         padding: "16px 24px 14px",
         fontFamily: elite,
-        fontSize: long ? 38 : 44,
         lineHeight: 1.22,
         color: "#111",
         rotate: left ? "-1deg" : "1deg",
@@ -403,4 +432,53 @@ const EndFade: React.FC = () => {
   const last = plan.beats[plan.beats.length - 1];
   const end = last.words[last.words.length - 1].end;
   return <AbsoluteFill style={{ background: "#000", opacity: interpolate(frame / fps, [end + 0.3, end + 1.2], [0, 1], clamp) }} />;
+};
+
+// Shorts end on a card pointing to the full episode.
+const EndCard: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const { plan, info } = useEp();
+  const last = plan.beats[plan.beats.length - 1];
+  const end = last.words[last.words.length - 1].end;
+  const t = frame / fps;
+  const p = interpolate(t, [end + 0.25, end + 0.75], [0, 1], clamp);
+  const text = info.clip!.endCard;
+  const typed = Math.ceil(interpolate(t, [end + 0.6, end + 1.5], [0, text.length], clamp));
+  return (
+    <AbsoluteFill style={{ background: `rgba(11,11,11,${0.92 * p})`, alignItems: "center", justifyContent: "center", opacity: p, padding: 80 }}>
+      <div style={{ fontFamily: elite, fontSize: 40, color: CRIMSON, letterSpacing: 6, marginBottom: 40 }}>DANGEROUSLY YOURS</div>
+      <div style={{ fontFamily: elite, fontSize: 64, color: CREAM, textAlign: "center", lineHeight: 1.25, minHeight: 170 }}>{text.slice(0, typed)}</div>
+      <div style={{ marginTop: 48, height: 6, width: interpolate(t, [end + 0.6, end + 1.5], [0, 520], clamp), background: CRIMSON }} />
+    </AbsoluteFill>
+  );
+};
+
+// YouTube end-screen hold: ink-noir page with marked spaces where the end-screen elements go
+// (video box on the left, subscribe circle on the right) and the episode's closing question.
+const EndScreen: React.FC = () => {
+  const frame = useCurrentFrame();
+  const { fps } = useVideoConfig();
+  const { info } = useEp();
+  const t = frame / fps;
+  const s0 = storyEnd(info);
+  const p = interpolate(t, [s0 - 0.2, s0 + 0.6], [0, 1], clamp);
+  if (p <= 0) return null;
+  const q = info.endscreen!.prompt;
+  const typed = Math.ceil(interpolate(t, [s0 + 0.5, s0 + 0.5 + q.length * 0.045], [0, q.length], clamp));
+  const slot = { border: `5px solid ${CREAM}`, outline: `10px solid ${INK}`, boxShadow: "18px 22px 0 rgba(0,0,0,0.6)", background: "#151515" } as const;
+  return (
+    <AbsoluteFill style={{ background: INK, opacity: p }}>
+      <AbsoluteFill style={{ opacity: 0.18, backgroundImage: "radial-gradient(circle, #fff 1.4px, transparent 1.8px)", backgroundSize: "9px 9px", mixBlendMode: "screen" }} />
+      <div style={{ position: "absolute", top: 80, width: "100%", textAlign: "center", fontFamily: elite, fontSize: 44, letterSpacing: 10, color: CRIMSON }}>DANGEROUSLY YOURS</div>
+      {/* video element: about 47% of the width, as YouTube's editor draws it */}
+      <div style={{ position: "absolute", left: 150, top: 300, width: 900, height: 506, ...slot }} />
+      {/* subscribe element */}
+      <div style={{ position: "absolute", left: 1290, top: 343, width: 420, height: 420, borderRadius: "50%", ...slot }} />
+      <div style={{ position: "absolute", left: 1180, top: 800, width: 640, textAlign: "center", fontFamily: elite, fontSize: 40, color: CREAM }}>more every week</div>
+      <div style={{ position: "absolute", bottom: 90, width: "100%", textAlign: "center", fontFamily: elite, fontSize: 60, color: CREAM }}>
+        {q.slice(0, typed)}
+      </div>
+    </AbsoluteFill>
+  );
 };
