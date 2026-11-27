@@ -100,7 +100,7 @@ Generate the thumbnail (one take) in the ink-noir style with the episode's refer
 - Run `studio.py library` so the next episode can reuse this one's images.
 - If there are 4–6 finished episodes since the last compilation, offer one: `studio.py compile NAME N1 N2 …`.
 - Offer 2–3 Shorts ideas cut from the episode. Shorts need a vertical (9:16) composition, which isn't built yet, so offer to build it the first time.
-- If the project is on GitHub, commit and push. If it isn't, remind the user that this machine is temporary.
+- Commit everything and push to `origin main` (GitHub: jaylenadlington/dangerously-yours). Include the 1080p master `dangerously-yours-epN-video/dangerously-yours-epN.mp4`: it's tracked by Git LFS, so the user can download it as one file from the repo page, and `.lfsconfig` keeps it out of normal clones. Previews and patch files stay ignored. Give the user the file's link: `https://github.com/jaylenadlington/dangerously-yours/blob/main/dangerously-yours-epN-video/dangerously-yours-epN.mp4`. If the push is refused for lack of LFS storage, tell the user; don't delete anything to make room.
 
 ## Rules that never bend
 - One take per generation, and never re-call a generation to retry. Quote costs before anything big.
