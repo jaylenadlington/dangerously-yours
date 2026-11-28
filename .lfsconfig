@@ -1,2 +1,2 @@
 [lfs]
-	fetchexclude = dangerously-yours-*-video/*,dangerously-yours-*-shorts/*
+	fetchexclude = dangerously-yours-*-video/*,dangerously-yours-*-shorts/*,dangerously-yours-*-package.zip

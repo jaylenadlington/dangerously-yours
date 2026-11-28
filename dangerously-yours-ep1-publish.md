@@ -3,9 +3,20 @@
 Everything for YouTube Studio, in the order the upload screen asks for it. Copy each box exactly.
 
 ## Files
+Everything is in one download: **[dangerously-yours-ep1-package.zip](https://github.com/jaylenadlington/dangerously-yours/blob/main/dangerously-yours-ep1-package.zip)** (open it while signed in to GitHub → download icon, then unzip).
 
-| What | File | Where to get it |
-|---|---|---|
+| What | File in the package |
+|---|---|
+| Video (1080p, 8:23 including the end-screen hold) | `dangerously-yours-ep1.mp4` |
+| Thumbnail (1280×720) | `dangerously-yours-ep1-thumbnail.jpg` |
+| Subtitles (English, exact script wording) | `dangerously-yours-ep1-captions.srt` |
+| Every title, description, tag list and pinned comment, ready to copy | `dangerously-yours-ep1-description.txt` |
+| This upload pack | `dangerously-yours-ep1-upload-pack.md` |
+| Short 1: "There he is" (50 s) | `shorts/dangerously-yours-ep1-short-there-he-is.mp4` |
+| Short 2: "Vampire guest" (34 s) | `shorts/dangerously-yours-ep1-short-vampire-guest.mp4` |
+| Short 3: "No heartbeat" (42 s) | `shorts/dangerously-yours-ep1-short-no-heartbeat.mp4` |
+
+---|---|---|
 | Video (1080p, 8:23 including the end-screen hold) | `dangerously-yours-ep1.mp4` | [GitHub](https://github.com/jaylenadlington/dangerously-yours/blob/main/dangerously-yours-ep1-video/dangerously-yours-ep1.mp4) → download icon |
 | Thumbnail (1280×720, 0.3 MB) | `dangerously-yours-ep1-thumbnail.jpg` | sent in chat, and in the repo |
 | Subtitles (English, exact script wording) | `dangerously-yours-ep1-captions.srt` | sent in chat, and in the repo |

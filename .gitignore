@@ -9,8 +9,9 @@ whisperx-env/
 whisperx-test/
 
 # rendered videos are too large for git; keep them in the episode folders
+# videos live in each episode's package zip (one LFS copy); episode 1's earlier files stay tracked
 dangerously-yours-*-video/*
-!dangerously-yours-*-video/dangerously-yours-ep*[0-9].mp4
+dangerously-yours-*-shorts/*
 dangerously-yours-compilations/
 dangerously-yours-*-review/_*/
 __pycache__/

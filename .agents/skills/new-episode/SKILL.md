@@ -114,7 +114,15 @@ Model it on `dangerously-yours-ep1-publish.md`: every YouTube Studio field in up
 - Tick every stage and log the credits in the status file.
 - Run `studio.py library` so the next episode can reuse this one's images.
 - If there are 4–6 finished episodes since the last compilation, offer one: `studio.py compile NAME N1 N2 …`.
-- Commit everything and push to `origin main` (GitHub: jaylenadlington/dangerously-yours). Include the 1080p master `dangerously-yours-epN-video/dangerously-yours-epN.mp4` and the Shorts in `dangerously-yours-epN-shorts/`: they're tracked by Git LFS, so the user can download it as one file from the repo page, and `.lfsconfig` keeps it out of normal clones. Previews and patch files stay ignored. Give the user the file's link: `https://github.com/jaylenadlington/dangerously-yours/blob/main/dangerously-yours-epN-video/dangerously-yours-epN.mp4`. If the push is refused for lack of LFS storage, tell the user; don't delete anything to make room.
+- **Download package:** run `studio.py package N`. It builds `dangerously-yours-epN-package.zip`, one file holding:
+  - the 1080p master, thumbnail and captions
+  - `dangerously-yours-epN-description.txt` (every paste box from the upload pack, labelled)
+  - the upload pack and the 3 Shorts
+- Make sure the upload pack's "Files" section points at the package (copy episode 1's).
+- Commit everything and push to `origin main` (GitHub: jaylenadlington/dangerously-yours).
+  - The zip is tracked by Git LFS and is the **only** stored copy of the videos: master and Shorts folders are git-ignored, so videos are never stored twice. `.lfsconfig` keeps the zip out of normal clones.
+  - Give the user the single link: `https://github.com/jaylenadlington/dangerously-yours/blob/main/dangerously-yours-epN-package.zip`.
+  - If the push is refused for lack of LFS storage, tell the user; don't delete anything to make room.
 
 ## Rules that never bend
 - One take per generation, and never re-call a generation to retry. Quote costs before anything big.
