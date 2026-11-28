@@ -17,3 +17,6 @@ dangerously-yours-*-review/_*/
 __pycache__/
 *.pyc
 /dangerously-yours/
+# style-test clips were drafts; the code in src/dangerously-yours/ep1-tests re-renders them
+dangerously-yours-*-style-tests/*.mp4
+# package zips are rebuilt by studio.py package and committed explicitly

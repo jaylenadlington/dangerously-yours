@@ -12,7 +12,7 @@
 | 6 | All images | dangerously-yours-ep1-review/images-*.jpg | [x] |
 | 7 | Storyboard | dangerously-yours-ep1-review/storyboard-*.jpg | [x] |
 | 8 | Final video (rendered, glitch-scanned, previewed) | dangerously-yours-ep1-video/dangerously-yours-ep1-preview-720p.mp4 | [x] |
-| 9 | YouTube upload pack: title, description, chapters, tags, captions, thumbnail, settings | dangerously-yours-ep1-publish.md, dangerously-yours-ep1-thumbnail.jpg, dangerously-yours-ep1-captions.srt | [ ] |
+| 9 | YouTube upload pack: title, description, chapters, tags, captions, thumbnail, settings | dangerously-yours-ep1-publish.json → dangerously-yours-ep1-upload-guide.html, dangerously-yours-ep1-thumbnail.jpg, dangerously-yours-ep1-captions.srt | [ ] |
 | 10 | 3 Shorts with titles and descriptions | dangerously-yours-ep1-shorts/ | [ ] |
 
 ## Credits used

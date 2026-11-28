@@ -19,8 +19,10 @@ Run from the project folder:  python3 dangerously-yours-tools/studio.py <command
   render-short N NAME      render a Short, then the same glitch/loudness QC → dangerously-yours-epN-shorts/
   thumbnail N              render src/dangerously-yours/epN/thumbnail.json → dangerously-yours-epN-thumbnail.jpg
   captions N               write dangerously-yours-epN-captions.srt (upload to YouTube as English subtitles)
+  guide N                  from dangerously-yours-epN-publish.json: the big-text, click-by-click upload guide
+                           (dangerously-yours-epN-upload-guide.html, Brisbane times, Copy buttons) + description .txt
   package N                one-file download: dangerously-yours-epN-package.zip (video, thumbnail, captions,
-                           paste-ready description/titles file, upload pack, Shorts)
+                           upload guide, description .txt, Shorts)
   library                  rebuild dangerously-yours-library.md: every reusable image and sound, with descriptions
   status N                 show the episode's checklist
 
@@ -80,7 +82,7 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | 6 | All images | {s}-review/images-*.jpg | [ ] |
 | 7 | Storyboard (one still per line) | {s}-review/storyboard-*.jpg | [ ] |
 | 8 | Final video (rendered, glitch-scanned, previewed) | {s}-video/{s}-preview-720p.mp4 | [ ] |
-| 9 | YouTube upload pack: title, description, chapters, tags, captions, thumbnail, settings | {s}-publish.md, {s}-thumbnail.jpg, {s}-captions.srt | [ ] |
+| 9 | YouTube upload pack: title, description, chapters, tags, captions, thumbnail, settings | {s}-publish.json → {s}-upload-guide.html, {s}-thumbnail.jpg, {s}-captions.srt | [ ] |
 | 10 | 3 Shorts with titles and descriptions | {s}-shorts/ | [ ] |
 
 ## Concept
@@ -554,40 +556,24 @@ def cmd_captions(n, max_chars=42, max_dur=5.5):
     print(f"{path}: {len(cues)} cues")
 
 
-def description_txt(md_path):
-    """Plain-text copy of every paste box in the upload pack, labelled by its heading, for easy copying on a phone."""
-    out, heading, label = [], "", ""
-    lines = open(md_path).read().split("\n")
-    i = 0
-    while i < len(lines):
-        l = lines[i]
-        if l.startswith("## ") or l.startswith("### "):
-            heading = l.lstrip("# ").strip()
-            label = ""
-        elif l.startswith("- ") and l.rstrip().endswith(":"):
-            label = re.sub(r"\s*\(.*?\)", "", l[2:].rstrip(":")).strip()
-        elif l.startswith("```"):
-            j = i + 1
-            block = []
-            while j < len(lines) and not lines[j].startswith("```"):
-                block.append(lines[j])
-                j += 1
-            name = heading + (f": {label}" if label else "")
-            out.append("=" * 60 + f"\n{name.upper()}\n" + "=" * 60 + "\n" + "\n".join(block).strip() + "\n")
-            i = j
-        i += 1
-    return "\n".join(out)
+def cmd_guide(n):
+    sys.path.insert(0, TOOLS)
+    import guide
+    h, t = guide.build(n, ROOT)
+    print(f"{os.path.relpath(h, ROOT)}\n{os.path.relpath(t, ROOT)}")
 
 
 def cmd_package(n):
     """Zip everything needed to publish episode N into one file (stored, not compressed: videos don't shrink)."""
     import zipfile
     s = slug(n)
+    cmd_guide(n)  # always rebuild the guide from the publish data
     files = {
         f"{s}.mp4": master(n),
         f"{s}-thumbnail.jpg": f"{s}-thumbnail.jpg",
         f"{s}-captions.srt": f"{s}-captions.srt",
-        f"{s}-upload-pack.md": f"{s}-publish.md",
+        f"{s}-upload-guide.html": f"{s}-upload-guide.html",
+        f"{s}-description.txt": f"{s}-description.txt",
     }
     import glob
     for f in sorted(glob.glob(f"{s}-shorts/*.mp4")):
@@ -597,22 +583,16 @@ def cmd_package(n):
         sys.exit("Missing, make these first:\n  " + "\n  ".join(missing))
     if not glob.glob(f"{s}-shorts/*.mp4"):
         sys.exit(f"No Shorts in {s}-shorts/; render them first (studio.py render-short).")
-    desc = description_txt(f"{s}-publish.md")
     readme = f"""DANGEROUSLY YOURS, EPISODE {n}: UPLOAD PACKAGE
 
-1. Open {s}-upload-pack.md and follow it top to bottom in YouTube Studio.
-2. Copy titles, descriptions, tags and pinned comments from {s}-description.txt.
-3. Files:
-   {s}.mp4                  the episode (1080p, glitch-checked, with end screen)
-   {s}-thumbnail.jpg        custom thumbnail (1280x720)
-   {s}-captions.srt         subtitles: Subtitles > Add > Upload file > With timing
-   shorts/                  the 3 vertical Shorts, posted on the days in the pack
+Open {s}-upload-guide.html (double-click it; it opens in your web browser) and follow it step by step.
+It has a Copy button for every title, description and tag list, and all times are Brisbane time.
+{s}-description.txt has the same text to copy, in case you prefer a plain file.
 """
     out = f"{s}-package.zip"
     with zipfile.ZipFile(out, "w", compression=zipfile.ZIP_STORED) as z:
         root = f"{s}-package/"
         z.writestr(root + "READ-ME-FIRST.txt", readme)
-        z.writestr(root + f"{s}-description.txt", desc)
         for name, src in files.items():
             z.write(src, root + name)
     with zipfile.ZipFile(out) as z:
@@ -699,6 +679,8 @@ if __name__ == "__main__":
         cmd_thumbnail(int(a[1]))
     elif c == "captions":
         cmd_captions(int(a[1]))
+    elif c == "guide":
+        cmd_guide(int(a[1]))
     elif c == "package":
         cmd_package(int(a[1]))
     elif c == "library":

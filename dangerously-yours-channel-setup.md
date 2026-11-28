@@ -62,7 +62,7 @@ dangerously yours, what if your crush, vampire romance, monster romance, dark ro
 - **Sections:** 1) Popular videos 2) the playlist **Dangerously Yours: What If Your Crush Was…** 3) Shorts.
 
 ## 6. Uploading (manual, about 10 minutes per video)
-vidIQ stays connected to NASHVAR (the plan allows one channel), so uploads happen in YouTube Studio. Keyword research, title scoring and competitor research in vidIQ work regardless. Every episode's `dangerously-yours-epN-publish.md` lists each field to paste, in order. In short:
+vidIQ stays connected to NASHVAR (the plan allows one channel), so uploads happen in YouTube Studio. Keyword research, title scoring and competitor research in vidIQ work regardless. Every episode's package contains `dangerously-yours-epN-upload-guide.html`: open it in your browser for big-text, click-by-click steps with Copy buttons and Brisbane times. In short:
 
 1. **YouTube Studio → Create → Upload videos** → the episode's 1080p file (download it from GitHub; the link is in the pack).
 2. **Details:** paste the title and description; upload the thumbnail; add it to the playlist **Dangerously Yours: What If Your Crush Was…**; "not made for kids" is already set channel-wide. Under **Show more**: paste the tags (the category, language and comment settings come from your upload defaults).

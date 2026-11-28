@@ -87,7 +87,10 @@ All technical steps go through `python3 dangerously-yours-tools/studio.py <comma
 - If the user spots something, fix it in the plan, then re-render or patch just that section, and rerun `qc`.
 
 ### 9. YouTube upload pack 🛑
-Model it on `dangerously-yours-ep1-publish.md`: every YouTube Studio field in upload order, ready to paste.
+Write `dangerously-yours-epN-publish.json` (copy `dangerously-yours-ep1-publish.json`'s shape) and run `studio.py guide N`. That builds `dangerously-yours-epN-upload-guide.html`, the user's step-by-step guide, plus a plain-text copy file.
+- **The user is new to YouTube Studio.** The guide must stay beginner-clear, with large text, numbered click-by-click steps, a Copy button per paste box and tick-boxes. Change the template in `dangerously-yours-tools/guide.py`, never hand-write a pack.
+- **Times are always Brisbane time** (AEST, UTC+10, no daylight saving): `schedule_brisbane` fields like `2026-12-04T10:00`. The default slot is Thursday 7 pm US Eastern, which is **Friday 10:00 am Brisbane** while the US is on standard time (Nov–Mar) and **9:00 am** while it's on daylight time (Mar–Nov). The guide prints the matching New York time.
+- Shorts go live 1, 3 and 5 days after the episode, at the same Brisbane time.
 - **Title:** the series formula first. Score it and 2 backups with `vidiq_score_title` (5 credits each), and keep the best at 90 or above.
 - **Description:** the first two lines are the hook (they show above "more"). Then the chapters, a "real folklore in this story" section with the fact-checked facts from stage 2, a subscribe line, "This is a work of fiction. All characters are adults.", and 3 hashtags (the first 3 show above the title).
 - **Chapters:** taken from the plan's story sections. They start at 0:00, there are at least 3, each is at least 10 s long, and the names avoid spoilers.
@@ -101,14 +104,14 @@ Model it on `dangerously-yours-ep1-publish.md`: every YouTube Studio field in up
 - **End screen:** every episode ends with a 15 s hold (the `endscreen` setting: seconds plus the closing question). The pack says where to place the video and subscribe elements.
 - **Pinned comment:** the closing question, as a YES/NO, plus a tease of the next crush.
 - **Schedule:** Thursday or Friday at 7 pm US Eastern until Analytics shows the real best time.
-- Send the thumbnail, the captions and the pack. **Stop for approval.**
+- Send the thumbnail, the captions and the upload guide (.html). **Stop for approval.**
 
 ### 10. Shorts 🛑
 - Pick 3 moments of 30–55 s each. Each needs a hook in the first line and must end on a cliffhanger or punchline, and the three should show different sides of the story (the hook, the banter or rules, the spicy moment). **Never spoil the twist.**
 - For each one, run `studio.py short N NAME FIRST LAST "The full story is on the channel."`, using beat numbers from the plan .md minus 1. Render stills to check the 9:16 layout, then run `studio.py render-short N NAME` (render plus QC, a few minutes each).
-- Write each Short's title (with `#shorts`; score it with `vidiq_score_title type=short`), description and hashtags into the upload pack, with "Related video → the full episode" and a posting schedule (1–2 days apart, after the episode is live).
+- Add each Short's title (with `#shorts`; score it with `vidiq_score_title type=short`), description with hashtags and `schedule_brisbane` to the `shorts` list in the publish JSON, then re-run `studio.py guide N`.
 - Send the 3 Shorts. **Stop for approval.**
-- **Uploading:** the user uploads in YouTube Studio themselves; vidIQ is connected to another channel (NASHVAR), so never upload or schedule through vidIQ unless the user says Dangerously Yours has been connected (check with `vidiq_user_channels`). The upload pack must therefore be a complete, paste-ready checklist, with the GitHub download link for the 1080p master.
+- **Uploading:** the user uploads in YouTube Studio themselves; vidIQ is connected to another channel (NASHVAR), so never upload or schedule through vidIQ unless the user says Dangerously Yours has been connected (check with `vidiq_user_channels`). The upload guide must therefore be complete enough for a first-timer.
 
 ### 11. Wrap up
 - Tick every stage and log the credits in the status file.
@@ -116,9 +119,8 @@ Model it on `dangerously-yours-ep1-publish.md`: every YouTube Studio field in up
 - If there are 4–6 finished episodes since the last compilation, offer one: `studio.py compile NAME N1 N2 …`.
 - **Download package:** run `studio.py package N`. It builds `dangerously-yours-epN-package.zip`, one file holding:
   - the 1080p master, thumbnail and captions
-  - `dangerously-yours-epN-description.txt` (every paste box from the upload pack, labelled)
-  - the upload pack and the 3 Shorts
-- Make sure the upload pack's "Files" section points at the package (copy episode 1's).
+  - `dangerously-yours-epN-upload-guide.html` and `dangerously-yours-epN-description.txt` (rebuilt from the publish JSON automatically)
+  - the 3 Shorts
 - Commit everything and push to `origin main` (GitHub: jaylenadlington/dangerously-yours).
   - The zip is tracked by Git LFS and is the **only** stored copy of the videos: master and Shorts folders are git-ignored, so videos are never stored twice. `.lfsconfig` keeps the zip out of normal clones.
   - Give the user the single link: `https://github.com/jaylenadlington/dangerously-yours/blob/main/dangerously-yours-epN-package.zip`.
