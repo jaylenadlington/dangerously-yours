@@ -2,7 +2,7 @@ import { Composition, Folder } from "remotion";
 import { MyComposition } from "./Composition";
 import { EPISODES } from "./dangerously-yours/episodes";
 import { SHORTS, THUMBNAILS } from "./dangerously-yours/extras.generated";
-import { ChannelBanner, Watermark } from "./dangerously-yours/engine/Branding";
+import { Avatar, ChannelBanner, Watermark } from "./dangerously-yours/engine/Branding";
 import { InkNoirComic } from "./dangerously-yours/ep1-tests/InkNoirComic";
 import { PaintedStorybook } from "./dangerously-yours/ep1-tests/PaintedStorybook";
 import { PaperShadowTheatre } from "./dangerously-yours/ep1-tests/PaperShadowTheatre";
@@ -23,6 +23,7 @@ export const RemotionRoot: React.FC = () => {
       </Folder>
       <Folder name="dangerously-yours-channel">
         <Composition id="dangerously-yours-banner" component={ChannelBanner} durationInFrames={1} fps={30} width={2560} height={1440} />
+        <Composition id="dangerously-yours-avatar" component={Avatar} durationInFrames={1} fps={30} width={800} height={800} />
         <Composition id="dangerously-yours-watermark" component={Watermark} durationInFrames={1} fps={30} width={150} height={150} />
       </Folder>
       <Folder name="dangerously-yours-thumbnails">

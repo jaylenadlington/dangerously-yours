@@ -14,7 +14,7 @@ Use the same Google account as your NASHVAR channel. YouTube lets one account ru
 ## 2. Branding (YouTube Studio → Customization → Branding)
 | Slot | File | YouTube's spec |
 |---|---|---|
-| Picture | `dangerously-yours-branding/dangerously-yours-profile-800.png` | 800×800, shown as a circle |
+| Picture | `dangerously-yours-branding/dangerously-yours-profile-800.png` (the ink-noir bitten heart) | 800×800, shown as a circle |
 | Banner image | `dangerously-yours-branding/dangerously-yours-banner-2560x1440.jpg` | 2560×1440, under 6 MB. Keep YouTube's default crop: the title sits in the area every device shows |
 | Video watermark | `dangerously-yours-branding/dangerously-yours-watermark-150.png` | 150×150. Display time: **Entire video** (it's a subscribe button on every video) |
 

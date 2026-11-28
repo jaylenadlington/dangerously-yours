@@ -94,3 +94,18 @@ export const Watermark: React.FC = () => (
     <Img src={staticFile("dangerously-yours-branding/profile-800.png")} style={{ width: "112%", height: "112%", objectFit: "cover" }} />
   </AbsoluteFill>
 );
+
+// Profile picture (800x800, YouTube shows it as a circle): the ink-noir bitten heart.
+// The generated art is 16:9 with a grey glow and its own thin cream ring (radius about 318 px,
+// centred near (630, 355)). Scaled 1.1x, that ring becomes the logo's frame; everything
+// outside it is masked to pure ink black.
+const AV_SCALE = 1.1;
+export const Avatar: React.FC = () => (
+  <AbsoluteFill style={{ background: INK }}>
+    <Img
+      src={staticFile("dangerously-yours-branding/avatar-ink-raw.png")}
+      style={{ position: "absolute", width: 1280 * AV_SCALE, height: 720 * AV_SCALE, left: 400 - 630 * AV_SCALE, top: 400 - 355 * AV_SCALE }}
+    />
+    <AbsoluteFill style={{ background: `radial-gradient(circle 400px at 50% 50%, rgba(11,11,11,0) 360px, ${INK} 378px)` }} />
+  </AbsoluteFill>
+);
