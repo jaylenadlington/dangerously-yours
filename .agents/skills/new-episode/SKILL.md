@@ -108,6 +108,7 @@ Model it on `dangerously-yours-ep1-publish.md`: every YouTube Studio field in up
 - For each one, run `studio.py short N NAME FIRST LAST "The full story is on the channel."`, using beat numbers from the plan .md minus 1. Render stills to check the 9:16 layout, then run `studio.py render-short N NAME` (render plus QC, a few minutes each).
 - Write each Short's title (with `#shorts`; score it with `vidiq_score_title type=short`), description and hashtags into the upload pack, with "Related video → the full episode" and a posting schedule (1–2 days apart, after the episode is live).
 - Send the 3 Shorts. **Stop for approval.**
+- **Uploading:** the user uploads in YouTube Studio themselves; vidIQ is connected to another channel (NASHVAR), so never upload or schedule through vidIQ unless the user says Dangerously Yours has been connected (check with `vidiq_user_channels`). The upload pack must therefore be a complete, paste-ready checklist, with the GitHub download link for the 1080p master.
 
 ### 11. Wrap up
 - Tick every stage and log the credits in the status file.

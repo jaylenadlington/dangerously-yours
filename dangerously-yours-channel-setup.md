@@ -61,18 +61,14 @@ dangerously yours, what if your crush, vampire romance, monster romance, dark ro
 - **Featured video for returning subscribers:** the newest episode.
 - **Sections:** 1) Popular videos 2) the playlist **Dangerously Yours: What If Your Crush Was…** 3) Shorts.
 
-## 6. Connect to vidIQ (you click one link; I do the rest)
-Tell me once the channel exists. I'll send vidIQ's connect link, and you sign in and pick **Dangerously Yours**, not NASHVAR. vidIQ then lists both channels, and I always upload to Dangerously Yours.
+## 6. Uploading (manual, about 10 minutes per video)
+vidIQ stays connected to NASHVAR (the plan allows one channel), so uploads happen in YouTube Studio. Keyword research, title scoring and competitor research in vidIQ work regardless. Every episode's `dangerously-yours-epN-publish.md` lists each field to paste, in order. In short:
 
-## What vidIQ does for each video (me)
-1. Uploads the video file (the full 1080p master, or a Short).
-2. Sets the title, description with chapters, tags, category, custom thumbnail, and Private with a **scheduled publish time**.
-3. Shows you the draft. **Nothing goes live until you say "post it".**
+1. **YouTube Studio → Create → Upload videos** → the episode's 1080p file (download it from GitHub; the link is in the pack).
+2. **Details:** paste the title and description; upload the thumbnail; add it to the playlist **Dangerously Yours: What If Your Crush Was…**; "not made for kids" is already set channel-wide. Under **Show more**: paste the tags (the category, language and comment settings come from your upload defaults).
+3. **Video elements:** Subtitles → upload the `.srt` "with timing". End screen → video element over the left box and subscribe over the circle (from episode 2: **Import from video**).
+4. **Visibility → Schedule:** the date and time in the pack.
+5. **Shorts** (on their own days): upload the 9:16 file, paste the title and description, and set **Related video** to the full episode.
+6. When each one goes live, post the pinned comment from the pack and pin it.
 
-## What stays with you in YouTube Studio (about 3 min per video)
-YouTube doesn't let vidIQ do these, so the upload pack lists them for each video:
-- **Subtitles:** upload the episode's `.srt` (Subtitles → Add → Upload file → With timing).
-- **End screen:** the video slot and subscribe circle. From episode 2, use **Import from video**, which copies the last one's layout in one click.
-- **Playlist:** add the episode to "Dangerously Yours: What If Your Crush Was…".
-- **Shorts → Related video:** link each Short to its full episode.
-- **Pinned comment:** post the question and pin it once the video is live.
+If you later move vidIQ to a plan with more channels (or swap NASHVAR out), I can take over steps 1, 2 and 4: tell me and I'll connect it.
