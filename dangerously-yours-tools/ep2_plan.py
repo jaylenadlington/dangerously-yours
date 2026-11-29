@@ -183,8 +183,8 @@ beat(101, img("N23", "close:0.45,0.5"), accent=["constantly.\""])
 beat(102, img("N24"), at=[(0, g("calendar", {"month": "AUGUST", "day": 8, "left": "6 days left"}), "inset")], sfx=[(0, "low-swell", 0.35)], accent=["cracks", "\"morning.\""])
 beat(103, g("waveform", 0.6), at=[(0, g("calendar", {"month": "AUGUST", "day": 9, "left": "5 days left"}), "inset")], accent=["rasps."])
 beat(104, g("phone", {"app": "Mail", "from": "Dana · producer", "text": "Love the new texture. Very sultry. Keep it."}), accent=["sultry,"])
-beat(105, img("N25"), at=[(0, g("calendar", {"month": "AUGUST", "day": 10, "left": "4 days left"}), "inset")], accent=["twenty", "silence."])
-beat(106, img("N25", "close:0.5,0.6"), accent=["Nothing"])
+beat(105, img("N25", "close:0.25,0.8"), at=[(0, g("calendar", {"month": "AUGUST", "day": 10, "left": "4 days left"}), "inset")], accent=["twenty", "silence."])
+beat(106, img("N25", "close:0.7,0.8"), accent=["Nothing"])
 beat(107, g("waveform", 0.18), at=[(0, g("calendar", {"month": "AUGUST", "day": 11, "left": "3 days left"}), "inset")], accent=["whisper."])
 beat(108, g("phone", {"app": "Incoming call", "from": "Mia (sister)", "text": "Calling…", "kind": "call"}), accent=["sister"])
 beat(109, img("N26"), accent=["ring."])
@@ -296,7 +296,12 @@ ep.settings(
     endscreen={"seconds": 15, "prompt": "Would you let him stay?"},
     outdoor=["N04", "N10", "N11", "N35"],   # exteriors and the rooftop: louder city
     snow=[],
-    plates={},                              # door "6B" and sign "ON AIR" plates are placed after the images exist
+    # lettering drawn in code over the generated art (% of the image), measured from the images
+    plates={**{k: [{"left": l, "top": t, "w": w, "h": h, "text": "ON AIR", "size": round(w * 18 / 4.3), "spacing": 2}]
+               for k, (l, t, w, h) in {"N05": (55.0, 2.9, 10.5, 9.6), "N06": (84.3, 3.5, 6.4, 8.9), "N19": (84.6, 1.8, 6.2, 6.1),
+                                       "N21": (68.1, 5.6, 7.5, 8.8), "N24": (60.2, 5.8, 14.8, 11.0), "N29": (75.9, 3.1, 7.6, 6.9),
+                                       "N38": (78.8, 7.2, 8.8, 6.7)}.items()},
+            "N12": [{"left": 70.6, "top": 9.2, "w": 6.6, "h": 5.8, "text": "6B", "size": 40, "bg": "transparent", "color": "#141414", "border": False, "spacing": 4}]},
     sound={
         "ambience": {"name": "city-heat", "outdoor": 0.24, "indoor": 0.09},
         "beds": [],

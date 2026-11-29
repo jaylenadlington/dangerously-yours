@@ -29,7 +29,8 @@ export type Beat = {
   sfx: { word: number; time: number; name: string; volume: number }[];
   words: Word[];
 };
-export type Plate = { left: number; top: number; w: number; h: number; text: string; size?: number };
+// bg/color/border default to the crimson room-number plate; pass bg "transparent" for engraved text on brass etc.
+export type Plate = { left: number; top: number; w: number; h: number; text: string; size?: number; bg?: string; color?: string; border?: boolean; spacing?: number };
 export type EpisodeInfo = {
   id: string;
   title: string;

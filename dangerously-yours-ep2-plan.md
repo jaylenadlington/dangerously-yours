@@ -5,12 +5,10 @@
 ## Summary
 
 - **Length:** 7:31.4, 184 lines with their own panel plus 20 extra cut-ins on key words.
-- **Images:** 39 new (39 still to generate), 1 reused from the library; the rest are framings or code-drawn ink graphics.
-- **Sound effects:** 21 kinds, 5 new to generate.
-- **Credit estimate for what's left:** about 11,937 ElevenLabs credits (39 images ≈ 11,852, 5 sounds ≈ 85).
+- **Images:** 39 new (0 still to generate), 1 reused from the library; the rest are framings or code-drawn ink graphics.
+- **Sound effects:** 21 kinds, 0 new to generate.
+- **Credit estimate for what's left:** about 0 ElevenLabs credits (0 images ≈ 0, 0 sounds ≈ 0).
 - **Always on:** panel slam on every cut, typed caption box for every line, halftone, snow streaks outdoors.
-
-**Missing files:** image N01, image N02, image N03, image N04, image N05, image N06, image N07, image N08, image N09, image N10, image N11, image N12, image N13, image N14, image N15, image N16, image N17, image N18, image N19, image N20, image N21, image N22, image N23, image N24, image N25, image N26, image N27, image N28, image N29, image N30, image N31, image N32, image N33, image N34, image N35, image N36, image N37, image N38, image N39, sound city-heat, sound elevator-ding, sound on-air-buzz, sound thunder, sound wall-knock
 
 ## Scene by scene
 
@@ -123,7 +121,7 @@ Every row starts on the first word of its line; extra cuts, sounds and effects l
 | 103 | 4:10.81 | Day seven, your voice cracks on the word "morning." | N24: A woman with dark hair in a loose bun seen in three-quarter back view at a microphone, one hand pressed to her throat, script pages trembling; crimson light from a small light box<br>on **Day** → inset G calendar: month=AUGUST, day=8, left=6 days left | cracks, morning | low swell on **Day** |
 | 104 | 4:15.35 | Day eight, it rasps. | G waveform 0.6<br>on **Day** → inset G calendar: month=AUGUST, day=9, left=5 days left | rasps |  |
 | 105 | 4:17.81 | Your producer emails: love the new texture, very sultry, keep it. | G phone: app=Mail, from=Dana · producer, text=Love the new texture. Very sultry. Keep it. | sultry |  |
-| 106 | 4:22.98 | Day nine, honey, steam, and twenty hours of total silence. | N25: A desk at night with a jar of honey, a steaming mug, a scattered packet of lozenges and an untouched microphone, total stillness; the mug is crimson<br>on **Day** → inset G calendar: month=AUGUST, day=10, left=4 days left | twenty, silence |  |
+| 106 | 4:22.98 | Day nine, honey, steam, and twenty hours of total silence. | N25 (close-up): A desk at night with a jar of honey, a steaming mug, a scattered packet of lozenges and an untouched microphone, total stillness; the mug is crimson<br>on **Day** → inset G calendar: month=AUGUST, day=10, left=4 days left | twenty, silence |  |
 | 107 | 4:28.67 | Nothing helps. | N25 (close-up): A desk at night with a jar of honey, a steaming mug, a scattered packet of lozenges and an untouched microphone, total stillness; the mug is crimson | Nothing |  |
 | 108 | 4:30.04 | Day ten, you can only whisper. | G waveform 0.18<br>on **Day** → inset G calendar: month=AUGUST, day=11, left=3 days left | whisper |  |
 | 109 | 4:32.93 | Your sister calls. | G phone: app=Incoming call, from=Mia (sister), text=Calling…, kind=call | sister |  |
@@ -207,42 +205,3 @@ Every row starts on the first word of its line; extra cuts, sounds and effects l
 
 | ID | Prompt | Character refs |
 |---|---|---|
-| N01 | Inside a cramped old brass-panelled apartment elevator in a summer heatwave, a small dusty fan in the top corner, a woman with dark hair in a loose bun seen from behind standing beside a tall man in a black shirt with rolled sleeves who looks down at his phone; the only crimson is the glowing floor-indicator light above the doors | HER HIM |
-| N02 | Close-up of a tall dark-haired man in his mid-thirties in profile in an elevator, black shirt with sleeves rolled to the elbow, looking down at a phone, a faint knowing smile, sweat-damp heat, the phone screen glow is the crimson accent | HIM |
-| N03 | Extreme close-up of a man's eyes, the irises glowing ember red like coals for one second, heavy ink shadows, sweat on the brow; the eyes are the crimson accent | HIM |
-| N04 | Exterior of an old six-storey brick apartment building at night in a heatwave, iron fire escapes, open windows with box fans, heat haze over the street, one crimson neon sign glowing on the corner | — |
-| N05 | A tiny closet recording booth at night lined with grey acoustic foam, a microphone with a pop filter on a boom arm, a laptop, headphones on a hook, and a small blank rectangular warning light box above the door glowing crimson | — |
-| N06 | A woman with dark wavy hair in a loose bun seen from behind sitting at a microphone in a foam-lined closet booth at night, headphones on, script pages on a stand, a small glowing crimson light box above her | HER |
-| N07 | A man's knuckles knocking softly on a cracked plaster wall in a dark apartment at night, his black shirt sleeve rolled, a thin line of crimson light under a door behind him | HIM |
-| N08 | An old apartment lobby in the morning with rows of brass mailboxes, a tall dark-haired man walking past holding a paper coffee cup, a woman with dark hair in a loose bun in the foreground seen from behind; the coffee cup sleeve is crimson | HER HIM |
-| N09 | A tall dark-haired man stopping mid-step in an apartment hallway and turning his head back over his shoulder, his eyes glowing ember red, unsettling and amused; the eyes are the crimson accent | HIM |
-| N10 | A tar-paper apartment rooftop at night in a heatwave, dozens of people asleep on deck chairs and blankets, a wooden water tower, the city skyline glowing in hot haze; one crimson aircraft light on a distant tower | — |
-| N11 | On a crowded night rooftop, a tall dark-haired man on a deck chair three chairs away choking on a bottle of water and glancing sideways, a woman with dark hair in a loose bun in the foreground deck chair seen from behind; the bottle cap is crimson | HER HIM |
-| N12 | An apartment hallway at night with a dark wooden door and a blank brass number plate, a woman's hand raised to knock, the hallway light flickering; the only crimson is the glow under the door | HER |
-| N13 | Inside a sparse dark apartment at night, a tall dark-haired man in a black shirt leaning back against a kitchen counter, arms folded, calmly explaining, a ceiling fan above, crimson neon light from the window striping the wall | HIM |
-| N14 | Close-up of the dark-haired man's slow dangerous smile, face half in shadow, a faint ember glow on his cheekbone as if from a fire below; the glow is the crimson accent | HIM |
-| N15 | A medieval friar-scholar in a hooded robe writing in a large manuscript by candlelight at a wooden desk in the 1260s, face hidden in the hood's shadow, only his hand and quill visible clearly, the ink is crimson | — |
-| N16 | Extreme close-up of a woman's neck and jaw in profile in hot night light, a visible pulse at the throat, a bead of sweat, lips just out of frame, flushed skin rendered in crimson; face not shown | HER |
-| N17 | By the brass mailboxes in an old lobby, a tall dark-haired man smiling down at a woman with dark hair in a loose bun seen from behind, close and charged; a single crimson envelope in her hand | HER HIM |
-| N18 | A man's hand setting a tall glass of iced lemon water beside a microphone and script pages in a foam booth, condensation on the glass, a box fan turned toward the chair; the ice glints crimson from a warning light | HIM |
-| N19 | A tall dark-haired man sitting on the floor of a tiny foam-lined recording booth with the door open, back against the wall, head tilted, listening, a woman at the microphone seen from behind; crimson light from a small light box above | HER HIM |
-| N20 | Close-up of a man's relaxed hands, long fingers, rolled black sleeves, resting on his knee in low crimson light | HIM |
-| N21 | In a dark foam-lined booth, a woman with dark hair in a loose bun seen from behind, a tall man very close behind her not touching, his face near her hair, eyes lowered, the air charged; the only light is a small crimson light box | HER HIM |
-| N22 | A recording booth door swinging closed, crimson light spilling through the narrowing gap into a dark apartment | — |
-| N23 | Afterwards in the dark, a rumpled bed by an open window with city light, a tall man's silhouette sitting up, his eyes faintly glowing ember red, a woman lying with her back to the viewer, sheet pulled up, fully modest; the eyes are the crimson accent | HER HIM |
-| N24 | A woman with dark hair in a loose bun seen in three-quarter back view at a microphone, one hand pressed to her throat, script pages trembling; crimson light from a small light box | HER |
-| N25 | A desk at night with a jar of honey, a steaming mug, a scattered packet of lozenges and an untouched microphone, total stillness; the mug is crimson | — |
-| N26 | A phone buzzing face-up on a desk, ignored, a woman's hand pulled back from it, a man's hand resting on her shoulder from behind; the phone screen glow is crimson | HER HIM |
-| N27 | A tall dark-haired man laughing softly at a kitchen counter, looking at a silent woman seen from behind who hasn't spoken, intimate and wrong; a crimson glass of wine on the counter | HER HIM |
-| N28 | An ancient leather grimoire lying open on a table, pages covered in occult circle seals and sigils drawn in ink, no readable letters, one seal inked in crimson | — |
-| N29 | A tiny dark recording booth at 3 a.m., a woman with dark hair in a loose bun sitting alone seen from behind, head bowed, only lit by a small crimson light box | HER |
-| N30 | A man's silhouette on the other side of a thin plaster wall, his mouth close to the wall as if whispering through it, dark apartment; crimson light behind him | HIM |
-| N31 | Extreme close-up of a woman's mouth open in a silent scream and her hand clutching her throat, upper face cut off by deep shadow; her lips are the crimson accent | HER |
-| N32 | A dark apartment hallway at night, the door opposite opening and spilling hot crimson light across the floorboards | — |
-| N33 | Seen from inside a tiny booth looking out, a tall dark-haired man kneeling in the doorway, looking up with ember red eyes, tender and terrible, lit from above by crimson light | HIM |
-| N34 | Close-up of a man's hand taking a woman's hand in the dark, fingers interlacing, warm crimson light on the skin | HER HIM |
-| N35 | A violent summer thunderstorm breaking over a city skyline at night, rain sheeting down, lightning forking between towers; one crimson neon sign below | — |
-| N36 | A doctor in a white coat with a head lamp examining a seated woman's throat, the woman seen from behind with dark hair in a loose bun, clinical cold light; the only crimson is the light on the doctor's head lamp | HER |
-| N37 | Inside the same old brass apartment elevator on a cool rainy night, a tall dark-haired man taking the hand of a woman with dark hair in a loose bun seen from behind; the crimson floor-indicator light glows above the doors | HER HIM |
-| N38 | An empty foam-lined recording booth at night, headphones resting on the chair, nobody there, the small light box above the door glowing crimson by itself | — |
-| N39 | In the doorway of a dark booth, a tall man standing close behind a woman with dark hair in a loose bun seen from behind as she faces a microphone, his ember red eyes looking straight at the viewer over her shoulder; the eyes are the crimson accent | HER HIM |

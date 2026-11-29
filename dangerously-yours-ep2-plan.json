@@ -14,7 +14,99 @@
    "N35"
   ],
   "snow": [],
-  "plates": {},
+  "plates": {
+   "N05": [
+    {
+     "left": 55.0,
+     "top": 2.9,
+     "w": 10.5,
+     "h": 9.6,
+     "text": "ON AIR",
+     "size": 44,
+     "spacing": 2
+    }
+   ],
+   "N06": [
+    {
+     "left": 84.3,
+     "top": 3.5,
+     "w": 6.4,
+     "h": 8.9,
+     "text": "ON AIR",
+     "size": 27,
+     "spacing": 2
+    }
+   ],
+   "N19": [
+    {
+     "left": 84.6,
+     "top": 1.8,
+     "w": 6.2,
+     "h": 6.1,
+     "text": "ON AIR",
+     "size": 26,
+     "spacing": 2
+    }
+   ],
+   "N21": [
+    {
+     "left": 68.1,
+     "top": 5.6,
+     "w": 7.5,
+     "h": 8.8,
+     "text": "ON AIR",
+     "size": 31,
+     "spacing": 2
+    }
+   ],
+   "N24": [
+    {
+     "left": 60.2,
+     "top": 5.8,
+     "w": 14.8,
+     "h": 11.0,
+     "text": "ON AIR",
+     "size": 62,
+     "spacing": 2
+    }
+   ],
+   "N29": [
+    {
+     "left": 75.9,
+     "top": 3.1,
+     "w": 7.6,
+     "h": 6.9,
+     "text": "ON AIR",
+     "size": 32,
+     "spacing": 2
+    }
+   ],
+   "N38": [
+    {
+     "left": 78.8,
+     "top": 7.2,
+     "w": 8.8,
+     "h": 6.7,
+     "text": "ON AIR",
+     "size": 37,
+     "spacing": 2
+    }
+   ],
+   "N12": [
+    {
+     "left": 70.6,
+     "top": 9.2,
+     "w": 6.6,
+     "h": 5.8,
+     "text": "6B",
+     "size": 40,
+     "bg": "transparent",
+     "color": "#141414",
+     "border": false,
+     "spacing": 4
+    }
+   ]
+  },
   "sound": {
    "voiceover": "dangerously-yours-ep2/voiceover.mp3",
    "ambience": {
@@ -34,25 +126,69 @@
    ]
   },
   "imageFiles": {
+   "N01": "dangerously-yours-ep2/img/N01.png",
+   "N02": "dangerously-yours-ep2/img/N02.png",
+   "N03": "dangerously-yours-ep2/img/N03.png",
+   "N04": "dangerously-yours-ep2/img/N04.png",
+   "N05": "dangerously-yours-ep2/img/N05.png",
+   "N06": "dangerously-yours-ep2/img/N06.png",
+   "N07": "dangerously-yours-ep2/img/N07.png",
+   "N08": "dangerously-yours-ep2/img/N08.png",
+   "N09": "dangerously-yours-ep2/img/N09.png",
+   "N10": "dangerously-yours-ep2/img/N10.png",
+   "N11": "dangerously-yours-ep2/img/N11.png",
+   "N12": "dangerously-yours-ep2/img/N12.png",
+   "N13": "dangerously-yours-ep2/img/N13.png",
+   "N14": "dangerously-yours-ep2/img/N14.png",
+   "N15": "dangerously-yours-ep2/img/N15.png",
+   "N16": "dangerously-yours-ep2/img/N16.png",
+   "N17": "dangerously-yours-ep2/img/N17.png",
+   "N18": "dangerously-yours-ep2/img/N18.png",
+   "N19": "dangerously-yours-ep2/img/N19.png",
+   "N20": "dangerously-yours-ep2/img/N20.png",
+   "N21": "dangerously-yours-ep2/img/N21.png",
+   "N22": "dangerously-yours-ep2/img/N22.png",
+   "N23": "dangerously-yours-ep2/img/N23.png",
+   "N24": "dangerously-yours-ep2/img/N24.png",
+   "N25": "dangerously-yours-ep2/img/N25.png",
+   "N26": "dangerously-yours-ep2/img/N26.png",
+   "N27": "dangerously-yours-ep2/img/N27.png",
+   "N28": "dangerously-yours-ep2/img/N28.png",
+   "N29": "dangerously-yours-ep2/img/N29.png",
+   "N30": "dangerously-yours-ep2/img/N30.png",
+   "N31": "dangerously-yours-ep2/img/N31.png",
+   "N32": "dangerously-yours-ep2/img/N32.png",
+   "N33": "dangerously-yours-ep2/img/N33.png",
+   "N34": "dangerously-yours-ep2/img/N34.png",
+   "N35": "dangerously-yours-ep2/img/N35.png",
+   "N36": "dangerously-yours-ep2/img/N36.png",
+   "N37": "dangerously-yours-ep2/img/N37.png",
+   "N38": "dangerously-yours-ep2/img/N38.png",
+   "N39": "dangerously-yours-ep2/img/N39.png",
    "ep1/N33": "dangerously-yours-ep1/img/N33.png"
   },
   "sfxFiles": {
    "book-open": "dangerously-yours-library/sfx/book-open.mp3",
    "breath-in": "dangerously-yours-library/sfx/breath-in.mp3",
+   "city-heat": "dangerously-yours-library/sfx/city-heat.mp3",
    "clock-tick": "dangerously-yours-library/sfx/clock-tick.mp3",
    "creak": "dangerously-yours-library/sfx/creak.mp3",
    "door-open": "dangerously-yours-library/sfx/door-open.mp3",
    "drone-hit": "dangerously-yours-library/sfx/drone-hit.mp3",
+   "elevator-ding": "dangerously-yours-library/sfx/elevator-ding.mp3",
    "footsteps": "dangerously-yours-library/sfx/footsteps.mp3",
    "glass-shimmer": "dangerously-yours-library/sfx/glass-shimmer.mp3",
    "heartbeat": "dangerously-yours-library/sfx/heartbeat.mp3",
    "heartbeat-slow": "dangerously-yours-library/sfx/heartbeat-slow.mp3",
    "kneel": "dangerously-yours-library/sfx/kneel.mp3",
    "low-swell": "dangerously-yours-library/sfx/low-swell.mp3",
+   "on-air-buzz": "dangerously-yours-library/sfx/on-air-buzz.mp3",
    "page-riffle": "dangerously-yours-library/sfx/page-riffle.mp3",
    "page-turn": "dangerously-yours-library/sfx/page-turn.mp3",
    "quill": "dangerously-yours-library/sfx/quill.mp3",
    "sting": "dangerously-yours-library/sfx/sting.mp3",
+   "thunder": "dangerously-yours-library/sfx/thunder.mp3",
+   "wall-knock": "dangerously-yours-library/sfx/wall-knock.mp3",
    "whoosh-dark": "dangerously-yours-library/sfx/whoosh-dark.mp3"
   }
  },
@@ -6343,7 +6479,7 @@
    "visual": [
     "img",
     "N25",
-    "full"
+    "close:0.25,0.8"
    ],
    "layout": null,
    "accent": [
@@ -6430,7 +6566,7 @@
    "visual": [
     "img",
     "N25",
-    "close:0.5,0.6"
+    "close:0.7,0.8"
    ],
    "layout": null,
    "accent": [
@@ -10746,50 +10882,5 @@
   }
  ],
  "unused_images": [],
- "missing": [
-  "image N01",
-  "image N02",
-  "image N03",
-  "image N04",
-  "image N05",
-  "image N06",
-  "image N07",
-  "image N08",
-  "image N09",
-  "image N10",
-  "image N11",
-  "image N12",
-  "image N13",
-  "image N14",
-  "image N15",
-  "image N16",
-  "image N17",
-  "image N18",
-  "image N19",
-  "image N20",
-  "image N21",
-  "image N22",
-  "image N23",
-  "image N24",
-  "image N25",
-  "image N26",
-  "image N27",
-  "image N28",
-  "image N29",
-  "image N30",
-  "image N31",
-  "image N32",
-  "image N33",
-  "image N34",
-  "image N35",
-  "image N36",
-  "image N37",
-  "image N38",
-  "image N39",
-  "sound city-heat",
-  "sound elevator-ding",
-  "sound on-air-buzz",
-  "sound thunder",
-  "sound wall-knock"
- ]
+ "missing": []
 }

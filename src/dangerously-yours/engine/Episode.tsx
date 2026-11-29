@@ -204,15 +204,17 @@ const PlateOverlay: React.FC<{ p: Plate }> = ({ p }) => (
       top: `${p.top}%`,
       width: `${p.w}%`,
       height: `${p.h}%`,
-      background: CRIMSON,
-      border: `4px solid ${INK}`,
+      background: p.bg ?? CRIMSON,
+      border: p.border === false ? "none" : `4px solid ${INK}`,
       borderRadius: 6,
       display: "flex",
       alignItems: "center",
       justifyContent: "center",
       fontFamily: elite,
       fontSize: p.size ?? 58,
-      color: CREAM,
+      letterSpacing: p.spacing ?? 0,
+      whiteSpace: "nowrap",
+      color: p.color ?? CREAM,
     }}
   >
     {p.text}
