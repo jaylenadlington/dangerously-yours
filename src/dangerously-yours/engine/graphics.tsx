@@ -57,6 +57,8 @@ export const Graphic: React.FC<GProps> = ({ kind, value, t }) => {
       return <OnAir state={String(value ?? "on")} t={t} />;
     case "waveform":
       return <Waveform level={Number(value)} t={t} />;
+    case "monitor":
+      return <Monitor {...(value as MonitorSpec)} t={t} />;
     case "phone":
       return <Phone {...(value as { app: string; from: string; text: string; kind?: string })} t={t} />;
     default:
@@ -429,6 +431,55 @@ const Waveform: React.FC<{ level: number; t: number }> = ({ level, t }) => {
         })}
         <circle cx={150} cy={130} r={30} fill={CRIMSON} opacity={0.5 + 0.5 * Math.abs(Math.sin(t * 3))} />
         <text x={200} y={146} fontFamily={elite} fontSize={52} fill={CREAM}>REC</text>
+      </svg>
+    </Paper>
+  );
+};
+
+/* ---------- sleep-lab heart monitor (one or two ECG traces) ---------- */
+// value: { label: "ROOM 4 · ECG", lines: [{ name: "HR", bpm: 52 }, { name: "ARTIFACT", bpm: 78, offbeat: true, crimson: true }] }
+// a line with flat: true draws a flat line; bpm "--" shows no reading
+type MonitorLine = { name: string; bpm: number | string; flat?: boolean; offbeat?: boolean; crimson?: boolean };
+type MonitorSpec = { label: string; lines: MonitorLine[] };
+const ecg = (x: number, period: number, phase: number) => {
+  // one heartbeat shape per period: small P bump, sharp QRS spike, T bump
+  const u = (((x + phase) % period) + period) % period / period;
+  const bump = (c: number, w: number, a: number) => a * Math.exp(-((u - c) ** 2) / (2 * w * w));
+  return bump(0.18, 0.025, 0.12) - bump(0.33, 0.008, 0.18) + bump(0.36, 0.01, 1) - bump(0.39, 0.01, 0.3) + bump(0.6, 0.04, 0.22);
+};
+const Monitor: React.FC<MonitorSpec & { t: number }> = ({ label, lines, t }) => {
+  const W0 = 160, W1 = 1300;
+  const sweep = interpolate(t, [0, 2.2], [0, 1], clamp);
+  const rows = lines.length;
+  return (
+    <Paper dark>
+      <svg viewBox="0 0 1600 900" style={{ width: "100%", height: "100%" }} preserveAspectRatio="xMidYMid meet">
+        <rect x={60} y={60} width={1480} height={780} rx={28} fill="none" stroke="#4a4038" strokeWidth={6} />
+        {new Array(13).fill(0).map((_, i) => (
+          <line key={i} x1={W0 + i * ((W1 - W0) / 12)} y1={150} x2={W0 + i * ((W1 - W0) / 12)} y2={800} stroke="#2a2420" strokeWidth={2} />
+        ))}
+        <text x={110} y={128} fontFamily={elite} fontSize={44} fill="#9a8f80" letterSpacing={4}>{label}</text>
+        {lines.map((ln, r) => {
+          const cy = rows === 1 ? 480 : 340 + r * 300;
+          const colour = ln.crimson ? CRIMSON : CREAM;
+          const bpm = typeof ln.bpm === "number" ? ln.bpm : 60;
+          const period = (W1 - W0) / Math.max(2, bpm / 18);
+          const pts: string[] = [];
+          const end = W0 + (W1 - W0) * sweep;
+          for (let x = W0; x <= end; x += 3) {
+            const jitter = ln.offbeat ? 0.12 * period * Math.sin(Math.floor((x - W0) / period) * 2.7) : 0;
+            const y = ln.flat ? 0 : ecg(x - W0, period, jitter);
+            pts.push(`${x},${cy - y * 150}`);
+          }
+          return (
+            <g key={r}>
+              <text x={110} y={cy - 170} fontFamily={elite} fontSize={36} fill={colour} opacity={0.85} letterSpacing={3}>{ln.name}</text>
+              <polyline points={pts.join(" ")} fill="none" stroke={colour} strokeWidth={7} strokeLinejoin="round" strokeLinecap="round" />
+              {sweep < 1 ? <circle cx={end} cy={Number(pts[pts.length - 1]?.split(",")[1] ?? cy)} r={10} fill={colour} /> : null}
+              <text x={1500} y={cy + 30} textAnchor="end" fontFamily={elite} fontSize={96} fill={colour}>{String(ln.bpm)}</text>
+            </g>
+          );
+        })}
       </svg>
     </Paper>
   );

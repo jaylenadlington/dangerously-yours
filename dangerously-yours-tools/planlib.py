@@ -55,6 +55,7 @@ GRAPHICS = {
     "calendar": "tear-off calendar page: {'month': 'AUGUST', 'day': 9, 'left': '5 days left'}",
     "onair": "recording-booth ON AIR sign: 'on' (buzzes on), 'off', 'flicker' (turns on by itself)",
     "waveform": "voice waveform on a dark recording screen: loudness 0..1 (0 = flat line)",
+    "monitor": "sleep-lab heart monitor: {'label': 'ROOM 4 · ECG', 'lines': [{'name': 'HR', 'bpm': 52}, {'name': 'ARTIFACT', 'bpm': 78, 'offbeat': True, 'crimson': True}]}; flat: True draws a flat line",
     "phone": "phone notification: {'app': 'Mail', 'from': 'Dana, producer', 'text': '...', 'kind': 'call'|'review'}",
 }
 
