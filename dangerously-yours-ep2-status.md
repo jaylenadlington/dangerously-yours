@@ -10,7 +10,7 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | 1 | Concept: title, creature, setting, hook, twist, keyword check | this file, Concept section | [x] |
 | 2 | Script | dangerously-yours-ep2-script.md | [x] |
 | 3 | Voiceover | dangerously-yours-ep2-voiceover.mp3 | [x] |
-| 4 | Scene plan and image list (with credit estimate) | dangerously-yours-ep2-plan.md | [ ] |
+| 4 | Scene plan and image list (with credit estimate) | dangerously-yours-ep2-plan.md | [x] |
 | 5 | Character reference images | dangerously-yours-ep2-review/images-*.jpg | [ ] |
 | 6 | All images | dangerously-yours-ep2-review/images-*.jpg | [ ] |
 | 7 | Storyboard (one still per line) | dangerously-yours-ep2-review/storyboard-*.jpg | [ ] |
