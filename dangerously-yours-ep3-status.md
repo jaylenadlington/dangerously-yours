@@ -8,8 +8,10 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | # | Stage | Output | Approved |
 |---|---|---|---|
 | 1 Concept | 0 | 10 |
+| 2 Script | 0 | 0 |
+| 3 Voiceover | 7,281 | 0 |
 | 1 | Concept: title, creature, setting, hook, twist, keyword check | this file, Concept section | [x] |
-| 2 | Script | dangerously-yours-ep3-script.md | [ ] |
+| 2 | Script | dangerously-yours-ep3-script.md | [x] |
 | 3 | Voiceover | dangerously-yours-ep3-voiceover.mp3 | [ ] |
 | 4 | Scene plan and image list (with credit estimate) | dangerously-yours-ep3-plan.md | [ ] |
 | 5 | Character reference images | dangerously-yours-ep3-review/images-*.jpg | [ ] |
