@@ -1,0 +1,12 @@
+{
+  "id": "dangerously-yours-ep2-thumbnail",
+  "image": "dangerously-yours-ep2/img/T01.png",
+  "focus": [0.6, 0.4],
+  "zoom": 1.0,
+  "side": "left",
+  "lines": [
+    { "text": "HE", "color": "cream", "size": 112 },
+    { "text": "HEARD", "color": "cream", "size": 112 },
+    { "text": "THAT.", "color": "crimson", "size": 124 }
+  ]
+}

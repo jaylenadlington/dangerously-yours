@@ -6,9 +6,10 @@ import ep1_shorts_no_heartbeat from "./ep1/shorts/no-heartbeat.json";
 import ep1_shorts_there_he_is from "./ep1/shorts/there-he-is.json";
 import ep1_shorts_vampire_guest from "./ep1/shorts/vampire-guest.json";
 import ep1_thumbnail from "./ep1/thumbnail.json";
+import ep2_thumbnail from "./ep2/thumbnail.json";
 
 const SHORT_PLANS: Plan[] = [ep1_shorts_no_heartbeat as unknown as Plan, ep1_shorts_there_he_is as unknown as Plan, ep1_shorts_vampire_guest as unknown as Plan];
-const THUMB_SPECS: ThumbSpec[] = [ep1_thumbnail as unknown as ThumbSpec];
+const THUMB_SPECS: ThumbSpec[] = [ep1_thumbnail as unknown as ThumbSpec, ep2_thumbnail as unknown as ThumbSpec];
 
 export const SHORTS = SHORT_PLANS.map((plan) => ({
   id: plan.episode.id,

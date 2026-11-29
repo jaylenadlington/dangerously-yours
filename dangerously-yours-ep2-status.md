@@ -41,5 +41,6 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | Caius character reference | 265 | 0 |
 | 38 scene images + 5 new sounds | 11,673 | 0 |
 | Redos: N25 (snow in window), N39 (eyes not red) | 604 | 0 |
+| Thumbnail art; title scores | 339 | 15 |
 
 ## Notes
