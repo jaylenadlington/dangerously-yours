@@ -16,7 +16,7 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | 7 | Storyboard (one still per line) | dangerously-yours-ep2-review/storyboard-*.jpg | [x] |
 | 8 | Final video (rendered, glitch-scanned, previewed) | dangerously-yours-ep2-video/dangerously-yours-ep2-preview-720p.mp4 | [x] |
 | 9 | YouTube upload pack: title, description, chapters, tags, captions, thumbnail, settings | dangerously-yours-ep2-publish.json → dangerously-yours-ep2-upload-guide.html, dangerously-yours-ep2-thumbnail.jpg, dangerously-yours-ep2-captions.srt | [x] |
-| 10 | 3 Shorts with titles and descriptions | dangerously-yours-ep2-shorts/ | [ ] |
+| 10 | 3 Shorts with titles and descriptions | dangerously-yours-ep2-shorts/ | [x] |
 
 ## Concept
 - **Crush:** Caius Thorne, the new neighbour in 6B, mid-thirties; tall, dark, warm voice. Tell: his eyes flick ember-red for one second when your thought is about him.
@@ -42,5 +42,7 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | 38 scene images + 5 new sounds | 11,673 | 0 |
 | Redos: N25 (snow in window), N39 (eyes not red) | 604 | 0 |
 | Thumbnail art; title scores | 339 | 15 |
+| Shorts title scores | 0 | 15 |
+| **Total** | **19,555** | **40** |
 
 ## Notes
