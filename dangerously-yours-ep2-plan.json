@@ -384,7 +384,7 @@
   },
   "N25": {
    "status": "new",
-   "prompt": "A desk at night with a jar of honey, a steaming mug, a scattered packet of lozenges and an untouched microphone, total stillness; the mug is crimson",
+   "prompt": "A desk at night in a heatwave: honey, a steaming mug, lozenges, an untouched microphone, a box fan in the window and a hazy city skyline; the mug is crimson",
    "refs": []
   },
   "N26": {
@@ -6479,7 +6479,7 @@
    "visual": [
     "img",
     "N25",
-    "close:0.25,0.8"
+    "full"
    ],
    "layout": null,
    "accent": [

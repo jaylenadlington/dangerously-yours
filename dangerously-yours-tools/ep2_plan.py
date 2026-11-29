@@ -46,7 +46,7 @@ IMAGES = {
     "N22": ("new", "A recording booth door swinging closed, crimson light spilling through the narrowing gap into a dark apartment", ""),
     "N23": ("new", "Afterwards in the dark, a rumpled bed by an open window with city light, a tall man's silhouette sitting up, his eyes faintly glowing ember red, a woman lying with her back to the viewer, sheet pulled up, fully modest; the eyes are the crimson accent", "HER HIM"),
     "N24": ("new", "A woman with dark hair in a loose bun seen in three-quarter back view at a microphone, one hand pressed to her throat, script pages trembling; crimson light from a small light box", "HER"),
-    "N25": ("new", "A desk at night with a jar of honey, a steaming mug, a scattered packet of lozenges and an untouched microphone, total stillness; the mug is crimson", ""),
+    "N25": ("new", "A desk at night in a heatwave: honey, a steaming mug, lozenges, an untouched microphone, a box fan in the window and a hazy city skyline; the mug is crimson", ""),
     "N26": ("new", "A phone buzzing face-up on a desk, ignored, a woman's hand pulled back from it, a man's hand resting on her shoulder from behind; the phone screen glow is crimson", "HER HIM"),
     "N27": ("new", "A tall dark-haired man laughing softly at a kitchen counter, looking at a silent woman seen from behind who hasn't spoken, intimate and wrong; a crimson glass of wine on the counter", "HER HIM"),
     "N28": ("new", "An ancient leather grimoire lying open on a table, pages covered in occult circle seals and sigils drawn in ink, no readable letters, one seal inked in crimson", ""),
@@ -183,7 +183,7 @@ beat(101, img("N23", "close:0.45,0.5"), accent=["constantly.\""])
 beat(102, img("N24"), at=[(0, g("calendar", {"month": "AUGUST", "day": 8, "left": "6 days left"}), "inset")], sfx=[(0, "low-swell", 0.35)], accent=["cracks", "\"morning.\""])
 beat(103, g("waveform", 0.6), at=[(0, g("calendar", {"month": "AUGUST", "day": 9, "left": "5 days left"}), "inset")], accent=["rasps."])
 beat(104, g("phone", {"app": "Mail", "from": "Dana · producer", "text": "Love the new texture. Very sultry. Keep it."}), accent=["sultry,"])
-beat(105, img("N25", "close:0.25,0.8"), at=[(0, g("calendar", {"month": "AUGUST", "day": 10, "left": "4 days left"}), "inset")], accent=["twenty", "silence."])
+beat(105, img("N25"), at=[(0, g("calendar", {"month": "AUGUST", "day": 10, "left": "4 days left"}), "inset")], accent=["twenty", "silence."])
 beat(106, img("N25", "close:0.7,0.8"), accent=["Nothing"])
 beat(107, g("waveform", 0.18), at=[(0, g("calendar", {"month": "AUGUST", "day": 11, "left": "3 days left"}), "inset")], accent=["whisper."])
 beat(108, g("phone", {"app": "Incoming call", "from": "Mia (sister)", "text": "Calling…", "kind": "call"}), accent=["sister"])

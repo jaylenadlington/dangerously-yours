@@ -40,5 +40,6 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | Voiceover (Rosie, Eleven v4, 2 parts, 7:31) | 6,670 | 0 |
 | Caius character reference | 265 | 0 |
 | 38 scene images + 5 new sounds | 11,673 | 0 |
+| Redos: N25 (snow in window), N39 (eyes not red) | 604 | 0 |
 
 ## Notes
