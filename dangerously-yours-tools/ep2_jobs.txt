@@ -1,1 +1,3 @@
 # Episode 2: image ID or sfx:name -> ElevenLabs session id, one per line
+voice:part1 jk5c7n79HcanxsoLRmxH
+voice:part2 e449PP3G7E9XtrUNEQzC

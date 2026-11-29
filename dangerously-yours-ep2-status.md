@@ -37,5 +37,6 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | Stage | ElevenLabs | vidIQ |
 |---|---|---|
 | Concept keyword checks | 0 | 10 |
+| Voiceover (Rosie, Eleven v4, 2 parts, 7:31) | 6,670 | 0 |
 
 ## Notes
