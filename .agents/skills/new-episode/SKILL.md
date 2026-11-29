@@ -18,6 +18,10 @@ All technical steps go through `python3 dangerously-yours-tools/studio.py <comma
 
 ### 1. Concept 🛑
 - Pull the episode's title and keywords from the season table, then check them with vidIQ `vidiq_keyword_research` (about 5 credits a term; keep it to 1–3 terms).
+- **Keyword bar: the episode's main search phrase (its theme) must score an overall 70 or higher** in `vidiq_keyword_research`, checked live, because scores move. Report each term's searches, competition and overall score in the concept.
+  - If the planned phrase scores under 70, don't use it as is: research 2–3 close variants or a different scenario phrase, and propose the best one that scores 70+. The creature can stay; the phrase it's paired with changes.
+  - Secondary keywords (the creature, e.g. "demon romance") may score lower, but say so.
+  - If nothing reaches 70 within about 30 vidIQ credits, show the user the best options found and let them decide.
 - Propose a one-screen concept: title, the creature, the setting, the "you" situation, the hook in the first 15 seconds, the escalation, the twist, the ending, and why it's **genuinely different** from every earlier episode (the inauthentic-content rule): a new setting, a new creature mechanic and a new twist.
 - **Pick the setting from the rotation** in `dangerously-yours-production.md` ("Settings rotation and the shared world"): never the previous episode's setting, and a returning setting must look different (season, weather, time of day, room). Say which establishing shots come from the library; everything else is new. Every story is set in Vesper County.
 - Add a budget forecast: credits per stage and what the library already covers.

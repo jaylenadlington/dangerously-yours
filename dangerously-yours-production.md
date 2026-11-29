@@ -14,6 +14,7 @@ How we plan, budget and publish. **The look never changes:** every video follows
 ## Channel-safety rules (non-negotiable)
 - **YouTube's "inauthentic content" rule** demonetises mass-produced, repetitive AI channels. Every episode needs a **genuinely different story and script**: a new crush, setting, twist and ending. Never publish near-copies, re-skins or template stories with swapped names. Reused art and sound must support a new story, never replace one.
 - **Sexual themes get limited ads.** Titles and thumbnails stay **suggestive, not sexual**: danger plus intimacy (a hand on a wrist, a bite mark, a look), never nudity, explicit wording or sexual poses. The spice stays implied, and everyone is an adult.
+- **Keyword bar:** every episode's main search phrase (its theme) scores an **overall 70+** in vidIQ keyword research, checked live at the concept stage. Under 70, find a better phrase before writing anything.
 - Keep following `dangerously-yours-script-rules.md` and fact-check every real fact.
 
 ## Settings rotation and the shared world
