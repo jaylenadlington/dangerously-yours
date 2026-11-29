@@ -24,7 +24,11 @@ He can't touch you back. Not while you're awake.
 
 And when the study ends, so does this. Fourteen nights. Then he has to go.
 
-So you test him. You press an ice cube to the inside of your wrist and hold it there.
+On night three, you test the second rule. You stand at his glass, and he stands on the other side, palms lined up with yours. He can feel your hand. You can't feel his.
+
+"That's the unfair part," he says.
+
+So you test the first rule. You press an ice cube to the inside of your wrist and hold it there.
 
 Behind the glass, he shivers. All the way down.
 
@@ -68,13 +72,17 @@ And for a few nights, it's kind of perfect.
 
 On night ten, you hum a song in the car on the way in, and he's humming it when you arrive. On night eleven, you take a long, hot shower before your shift. When you walk past Room 4, his glass is so fogged you can't see him at all.
 
+On night twelve, you fall asleep on purpose. You tell yourself it's research.
+
+In the fog, he's waiting where the hallway ends. "You came early," he says. He sounds like a man who's been counting the minutes. Nine years of them.
+
 Then you start sleeping eleven hours a day. And waking up tired.
 
 You stop dreaming about anything but him. No falling. No teeth. No exes. Just the fog, and his hands, and his voice.
 
 You fall asleep in your car at a red light. Twice. Your sister calls, and you drift off mid-sentence, and she says your name four times before you answer.
 
-Your resting heart rate drops to forty-one.
+Your resting heart rate drops to forty-one. Then your watch stops finding it at all. "No reading," it says. Twice in one night.
 
 In 1781, the painter Henry Fuseli finished The Nightmare: a woman asleep across a bed, and a demon crouched on her chest. When it hung at the Royal Academy in London the next year, the writer Horace Walpole summed it up in one word. "Shocking." You know exactly how she feels. Heavy. Pinned. And not entirely sorry.
 
@@ -84,7 +92,11 @@ Every night, from 3 to 4 am, Room 4's bed is empty.
 
 And every night, from 3 to 4 am, you're asleep at the desk.
 
-"Where is he?" she asks.
+She slides a printout across the desk. Room 4, night one, 3:12 am. Two hearts in one room.
+
+"Artifact," she says. "Right?"
+
+Then she looks at you properly. "Where is he?" she asks.
 
 You don't answer. You can feel exactly where he is.
 
@@ -113,6 +125,10 @@ It was always yours. Since night one, he hasn't just felt what you feel. He's be
 Every hour you slept was an hour with him. Every dream was his. The exception that kept you safe, the one person he can feel, is the only thing he's ever been able to live on.
 
 He isn't leaving. He never had to stay.
+
+"Do you want me to give it back?" he asks.
+
+The worst part is how long it takes you to answer.
 
 The study closes. Fourteen nights, one patient, no abnormal findings. Dr. Okafor signs it off. Room 4 gets new sheets. Lucan walks out into the fog at sunrise, and you feel every step he takes down the coast road.
 
