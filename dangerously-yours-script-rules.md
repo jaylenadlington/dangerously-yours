@@ -32,7 +32,7 @@ These rules describe *how* those scripts work, in my own words. None of their li
 
 ---
 
-## 2. Structure and timing (target: 8:00, about 1,150–1,200 words)
+## 2. Structure and timing (target: at least 8:00 of narration, about 1,300–1,350 words)
 
 All three follow the same spine: **hook → rules of the creature → escalation in rounds → it gets good → it costs something → deadline crisis → climax + twist → aftermath → private ending + button.** The yandere video does it in 8:04, which is our length.
 
@@ -143,4 +143,4 @@ All three follow the same spine: **hook → rules of the creature → escalation
 - [ ] Horror-sting button + one question to the viewer
 - [ ] All second person, present tense, mostly short sentences, numbers over adjectives
 - [ ] Everyone clearly an adult; spice implied only
-- [ ] About 1,150–1,200 words
+- [ ] About 1,300–1,350 words (at least 8:00 of narration)

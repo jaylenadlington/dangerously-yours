@@ -28,7 +28,7 @@ All technical steps go through `python3 dangerously-yours-tools/studio.py <comma
 - **Stop for approval.** Then run `studio.py new N "Title"` and write the approved concept into the status file.
 
 ### 2. Script 🛑
-- Write it to `dangerously-yours-script-rules.md`: about 1,200 words (about 8 minutes at 150 words a minute), narrator words only, second person. Everyone is an adult, the spice stays implied, and the heroine's face is never described as seen in full.
+- Write it to `dangerously-yours-script-rules.md`: **at least 8:00 of narration: about 1,300–1,350 words** (Rosie reads about 153 words a minute; episode 2 was 1,151 words for 7:31, which was too short), narrator words only, second person. Everyone is an adult, the spice stays implied, and the heroine's face is never described as seen in full.
 - **Fact-check** every real-world fact (web search) and list the sources at checkpoint.
 - Save it as `dangerously-yours-epN-script.md`, then show it in full. **Stop for approval.**
 
