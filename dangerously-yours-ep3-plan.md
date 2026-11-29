@@ -5,7 +5,7 @@
 ## Summary
 
 - **Length:** 8:43.4, 195 lines with their own panel plus 15 extra cut-ins on key words.
-- **Images:** 37 new (0 still to generate), 1 reused from the library; the rest are framings or code-drawn ink graphics.
+- **Images:** 38 new (0 still to generate), 1 reused from the library; the rest are framings or code-drawn ink graphics.
 - **Sound effects:** 19 kinds, 0 new to generate.
 - **Credit estimate for what's left:** about 0 ElevenLabs credits (0 images ≈ 0, 0 sounds ≈ 0).
 - **Always on:** panel slam on every cut, typed caption box for every line, halftone, snow streaks outdoors.
@@ -69,7 +69,7 @@ Every row starts on the first word of its line; extra cuts, sounds and effects l
 | 49 | 2:01.74 | You can't feel his. | N12 (close-up): Close-up of two hands pressed flat on either side of a pane of glass, palm to palm, a woman's small hand and a man's larger hand, a soft bloom of fog spreading on the glass around his palm; the only crimson is a thin red light reflected in the glass | can't, feel |  |
 | 50 | 2:03.58 | "That's the unfair part," he says. | N09 (close-up): Close-up portrait of a man in his mid-thirties, black hair falling over his forehead, a thin pale scar cutting through one eyebrow, face half in shadow, a slow knowing look; the only crimson is a faint glint in his eyes | unfair |  |
 | 51 | 2:06.43 | So you test the first rule. | N16 (close-up): A paper cup of black coffee on a cluttered night-shift desk beside a keyboard and clipboard, a thin curl of steam, monitor glow; the cup sleeve is crimson | first, rule |  |
-| 52 | 2:08.51 | You press an ice cube to the inside of your wrist and hold it there. | N16 (close-up): A paper cup of black coffee on a cluttered night-shift desk beside a keyboard and clipboard, a thin curl of steam, monitor glow; the cup sleeve is crimson | ice, wrist | glass-shimmer on **ice** |
+| 52 | 2:08.51 | You press an ice cube to the inside of your wrist and hold it there. | N13: Close-up on a night-shift desk: a woman's fingertips lifting a single glistening ice cube out of a paper cup full of ice, cold droplets falling, desk lamp light and monitor glow behind; the paper cup is crimson. Only her hand is in frame | ice, wrist | glass-shimmer on **ice** |
 | 53 | 2:12.41 | Behind the glass, he shivers. | N14: A shirtless man in a sleep lab bed behind glass shivering hard, bare shoulders and chest tense, eyes shut, jaw clenched, gripping the sheet at his waist, electrode wires on his chest trembling; crimson standby light beside the bed<br>FX: panel shivers | shivers |  |
 | 54 | 2:15.04 | All the way down. | N14 (close-up): A shirtless man in a sleep lab bed behind glass shivering hard, bare shoulders and chest tense, eyes shut, jaw clenched, gripping the sheet at his waist, electrode wires on his chest trembling; crimson standby light beside the bed | All, down |  |
 | 55 | 2:16.52 | "Cruel," he says. | N09 (close-up): Close-up portrait of a man in his mid-thirties, black hair falling over his forehead, a thin pale scar cutting through one eyebrow, face half in shadow, a slow knowing look; the only crimson is a faint glint in his eyes | Cruel |  |

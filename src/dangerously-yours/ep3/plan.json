@@ -45,6 +45,7 @@
    "N10": "dangerously-yours-ep3/img/N10.png",
    "N11": "dangerously-yours-ep3/img/N11.png",
    "N12": "dangerously-yours-ep3/img/N12.png",
+   "N13": "dangerously-yours-ep3/img/N13.png",
    "N14": "dangerously-yours-ep3/img/N14.png",
    "N15": "dangerously-yours-ep3/img/N15.png",
    "N16": "dangerously-yours-ep3/img/N16.png",
@@ -180,6 +181,13 @@
    "refs": [
     "HER",
     "HIM"
+   ]
+  },
+  "N13": {
+   "status": "new",
+   "prompt": "Close-up on a night-shift desk: a woman's fingertips lifting a single glistening ice cube out of a paper cup full of ice, cold droplets falling, desk lamp light and monitor glow behind; the paper cup is crimson. Only her hand is in frame",
+   "refs": [
+    "HER"
    ]
   },
   "N14": {
@@ -3196,8 +3204,8 @@
    "end": 132.413,
    "visual": [
     "img",
-    "N16",
-    "close:0.3,0.55"
+    "N13",
+    "full"
    ],
    "layout": null,
    "accent": [
