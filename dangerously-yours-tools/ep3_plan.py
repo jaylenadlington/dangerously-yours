@@ -48,6 +48,7 @@ IMAGES = {
     "N10": ("new", "Close-up of a woman's finger pressing the talk button on an old desk intercom speaker at night, the button glowing crimson", "HER"),
     "N11": ("new", "Seen from behind a woman with dark hair in a loose bun standing at a large observation window in a dark corridor, looking into a dim sleep lab bedroom where a man sits up in bed watching her; crimson standby light inside", "HER HIM"),
     "N12": ("new", "Close-up of two hands pressed flat on either side of a pane of glass, palm to palm, a woman's small hand and a man's larger hand, a soft bloom of fog spreading on the glass around his palm; the only crimson is a thin red light reflected in the glass", "HER HIM"),
+    "N13": ("new", "Close-up on a night-shift desk: a woman's fingertips lifting a single glistening ice cube out of a paper cup full of ice, cold droplets falling, desk lamp light and monitor glow behind; the paper cup is crimson. Only her hand is in frame", "HER"),
     "N14": ("new", "A shirtless man in a sleep lab bed behind glass shivering hard, bare shoulders and chest tense, eyes shut, jaw clenched, gripping the sheet at his waist, electrode wires on his chest trembling; crimson standby light beside the bed", "HIM"),
     "N15": ("new", "Woodcut-style medieval book illustration in ink: a horned shadowy demon figure leaning over a sleeping woman in a canopy bed at night, a candle on the floor, old engraving cross-hatching, no text; the candle flame is crimson", ""),
     "N16": ("new", "A paper cup of black coffee on a cluttered night-shift desk beside a keyboard and clipboard, a thin curl of steam, monitor glow; the cup sleeve is crimson", ""),
@@ -135,7 +136,7 @@ beat(47, img("N12", "close:0.65,0.5"), accent=["can", "feel"])
 beat(48, img("N12", "close:0.35,0.5"), accent=["can't", "feel"])
 beat(49, img("N09", "close:0.5,0.5"), accent=["unfair"])
 beat(50, img("N16", "close:0.5,0.5"), accent=["first", "rule."])
-beat(51, img("N16", "close:0.3,0.55"), sfx=[(W(51, "ice"), "glass-shimmer", 0.35)], accent=["ice", "wrist"])
+beat(51, img("N13"), sfx=[(W(51, "ice"), "glass-shimmer", 0.35)], accent=["ice", "wrist"])
 beat(52, img("N14"), accent=["shivers."])
 beat(53, img("N14", "close:0.5,0.55"), accent=["All", "down."])
 beat(54, img("N09", "close:0.5,0.55"), accent=["\"Cruel,\""])
