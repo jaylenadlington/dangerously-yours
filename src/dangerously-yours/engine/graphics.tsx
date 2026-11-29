@@ -51,6 +51,14 @@ export const Graphic: React.FC<GProps> = ({ kind, value, t }) => {
       return <BookLine text={String(value)} t={t} />;
     case "bookblank":
       return <BookBlank text={(value as { text: string }).text} t={t} />;
+    case "calendar":
+      return <Calendar {...(value as { month: string; day: number; left?: string })} t={t} />;
+    case "onair":
+      return <OnAir state={String(value ?? "on")} t={t} />;
+    case "waveform":
+      return <Waveform level={Number(value)} t={t} />;
+    case "phone":
+      return <Phone {...(value as { app: string; from: string; text: string; kind?: string })} t={t} />;
     default:
       return <AbsoluteFill style={{ background: CREAM }} />;
   }
@@ -115,8 +123,10 @@ const Clock: React.FC<{ value: string; t: number }> = ({ value, t }) => {
 
 /* ---------- thermometer ---------- */
 const Thermo: React.FC<{ value: number; t: number }> = ({ value, t }) => {
-  const lo = -20, hi = 80;
-  const p = interpolate(t, [0.05, 0.9], [hi, value], { ...clamp, easing: Easing.out(Easing.cubic) });
+  // cold scale for snow, hot scale for a heatwave
+  const hot = value > 80;
+  const lo = hot ? 40 : -20, hi = hot ? 110 : 80;
+  const p = interpolate(t, [0.05, 0.9], [hot ? lo : hi, value], { ...clamp, easing: Easing.out(Easing.cubic) });
   const y = (v: number) => 860 - ((v - lo) / (hi - lo)) * 680;
   return (
     <Paper>
@@ -126,7 +136,7 @@ const Thermo: React.FC<{ value: number; t: number }> = ({ value, t }) => {
         <circle cx={385} cy={890} r={80} fill={INK} />
         <circle cx={385} cy={890} r={60} fill={CRIMSON} />
         <rect x={368} y={y(p)} width={34} height={890 - y(p)} fill={CRIMSON} />
-        {[-20, 0, 20, 40, 60, 80].map((v) => (
+        {(hot ? [40, 60, 80, 100] : [-20, 0, 20, 40, 60, 80]).map((v) => (
           <g key={v}>
             <rect x={300} y={y(v) - 3} width={40} height={6} fill={INK} />
             <text x={285} y={y(v) + 14} textAnchor="end" fontFamily={elite} fontSize={42} fill={INK}>
@@ -350,3 +360,99 @@ const BookBlank: React.FC<{ text: string; t: number }> = ({ text, t }) => (
     <div style={{ position: "absolute", left: "19%", top: "16%", fontFamily: HANDS[3], fontSize: 74, color: "#3a2a20" }}>{text}</div>
   </Ledger>
 );
+
+/* ---------- tear-off calendar (countdowns) ---------- */
+// value: { month: "AUGUST", day: 9, left: "5 days left" }
+const Calendar: React.FC<{ month: string; day: number; left?: string; t: number }> = ({ month, day, left, t }) => {
+  const p = interpolate(t, [0, 0.18], [0, 1], { ...clamp, easing: Easing.out(Easing.back(1.6)) });
+  return (
+    <Paper>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
+        <div style={{ width: "74%", height: "80%", background: "#fffdf6", border: `10px solid ${INK}`, boxShadow: `14px 16px 0 ${INK}`, rotate: "-2deg", display: "flex", flexDirection: "column", scale: String(0.85 + 0.15 * p) }}>
+          <div style={{ background: CRIMSON, color: CREAM, fontFamily: elite, fontSize: 78, letterSpacing: 10, textAlign: "center", padding: "18px 0 10px", borderBottom: `10px solid ${INK}` }}>{month}</div>
+          <div style={{ flex: 1, minHeight: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: elite, fontSize: left ? 250 : 320, lineHeight: 1, color: INK }}>{day}</div>
+          {left ? (
+            <div style={{ height: "24%", display: "flex", alignItems: "center", justifyContent: "center", borderTop: `4px dashed ${INK}` }}>
+              <Written text={left} t={t} delay={0.25} dur={0.6} size={58} color={CRIMSON} />
+            </div>
+          ) : null}
+        </div>
+      </AbsoluteFill>
+    </Paper>
+  );
+};
+
+/* ---------- recording-booth On Air sign ---------- */
+// value: "on" (buzzes on), "off" (dark), "flicker" (turns on by itself, unsteady)
+const OnAir: React.FC<{ state: string; t: number }> = ({ state, t }) => {
+  let lit = state === "off" ? 0 : interpolate(t, [0.1, 0.16, 0.22, 0.3, 0.36], [0, 1, 0.25, 1, 1], clamp);
+  if (state === "flicker") lit = t < 0.5 ? 0 : 0.55 + 0.45 * Math.abs(Math.sin(t * 23) * Math.sin(t * 7.3));
+  return (
+    <Paper dark>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
+        <div style={{ position: "absolute", width: "95%", height: "70%", borderRadius: "50%", background: `radial-gradient(ellipse, rgba(179,18,29,${0.55 * lit}), rgba(179,18,29,0) 65%)` }} />
+        <div
+          style={{
+            border: `12px solid ${INK}`,
+            outline: `5px solid ${CREAM}`,
+            background: lit > 0.05 ? CRIMSON : "#2a1214",
+            color: lit > 0.05 ? "#fff3ee" : "#5a3a3c",
+            fontFamily: elite,
+            fontSize: 190,
+            letterSpacing: 18,
+            padding: "40px 70px 26px",
+            textShadow: lit > 0.05 ? `0 0 ${30 * lit}px rgba(255,220,210,${0.9 * lit})` : "none",
+            opacity: 0.35 + 0.65 * Math.max(lit, 0.15),
+          }}
+        >
+          ON AIR
+        </div>
+      </AbsoluteFill>
+    </Paper>
+  );
+};
+
+/* ---------- voice waveform on a dark recording screen (her voice going) ---------- */
+// value: 0..1 loudness; 0 draws a flat line
+const Waveform: React.FC<{ level: number; t: number }> = ({ level, t }) => {
+  const bars = 64;
+  return (
+    <Paper dark>
+      <svg viewBox="0 0 1600 900" style={{ width: "100%", height: "100%" }} preserveAspectRatio="xMidYMid meet">
+        <line x1={80} y1={450} x2={1520} y2={450} stroke="#4a4038" strokeWidth={4} />
+        {new Array(bars).fill(0).map((_, i) => {
+          const r = Math.abs(Math.sin(i * 12.9898) * 43758.5453) % 1;
+          const scroll = interpolate(t, [0, 1.2], [0, 1], clamp);
+          const shown = i / bars <= scroll;
+          const h = shown ? Math.max(4, (60 + r * 320) * level * (0.6 + 0.4 * Math.sin(i * 0.7 + t * 2))) : 0;
+          return <rect key={i} x={100 + i * 22.5} y={450 - h} width={12} height={h * 2} rx={6} fill={CREAM} opacity={0.9} />;
+        })}
+        <circle cx={150} cy={130} r={30} fill={CRIMSON} opacity={0.5 + 0.5 * Math.abs(Math.sin(t * 3))} />
+        <text x={200} y={146} fontFamily={elite} fontSize={52} fill={CREAM}>REC</text>
+      </svg>
+    </Paper>
+  );
+};
+
+/* ---------- phone notification (emails, calls, reviews) ---------- */
+// value: { app: "Mail", from: "Dana, producer", text: "...", kind?: "call" | "review" }
+const Phone: React.FC<{ app: string; from: string; text: string; kind?: string; t: number }> = ({ app, from, text, kind, t }) => {
+  const p = interpolate(t, [0, 0.25], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+  const ring = kind === "call" ? 1 + 0.04 * Math.sin(t * 30) * (Math.floor(t * 2) % 2) : 1;
+  return (
+    <Paper dark>
+      <AbsoluteFill style={{ alignItems: "center", justifyContent: "center" }}>
+        <div style={{ width: "46%", height: "92%", background: "#111", border: `14px solid ${CREAM}`, borderRadius: 60, padding: "70px 34px", display: "flex", flexDirection: "column", gap: 24, scale: String(ring) }}>
+          <div style={{ fontFamily: elite, fontSize: 34, color: "#9a8f80", textAlign: "center", letterSpacing: 4 }}>{app.toUpperCase()}</div>
+          <div style={{ background: "#f1e8d2", borderRadius: 26, padding: "24px 26px", translate: `0 ${(1 - p) * -120}px`, opacity: p }}>
+            <div style={{ fontFamily: elite, fontSize: 40, color: kind === "call" ? CRIMSON : INK, fontWeight: 700 }}>{from}</div>
+            <div style={{ fontFamily: elite, fontSize: 38, color: "#222", marginTop: 10, lineHeight: 1.25 }}>{text}</div>
+          </div>
+          {kind === "review" ? (
+            <div style={{ fontFamily: elite, fontSize: 64, color: CRIMSON, textAlign: "center", opacity: p }}>★★★★★</div>
+          ) : null}
+        </div>
+      </AbsoluteFill>
+    </Paper>
+  );
+};

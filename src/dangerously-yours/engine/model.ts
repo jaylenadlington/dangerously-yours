@@ -62,7 +62,7 @@ export type PanelEvent = { t: number; visual: Visual; layout: Layout; beat: numb
 const layoutFor = (v: Visual, l: string | null | undefined): Layout => {
   if (v[0] === "g" && v[1] === "title") return "title";
   if (l === "wide" || l === "reveal" || l === "inset") return l;
-  if (v[0] === "g" && ["clock", "thermo", "tally", "year"].includes(v[1])) return "graphic";
+  if (v[0] === "g" && ["clock", "thermo", "tally", "year", "calendar", "onair"].includes(v[1])) return "graphic";
   return "full";
 };
 

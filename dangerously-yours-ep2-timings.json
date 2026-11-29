@@ -1,0 +1,7601 @@
+{
+ "audio": "dangerously-yours-ep2-voiceover.mp3",
+ "duration": 451.44,
+ "sentences": [
+  {
+   "index": 0,
+   "para": 0,
+   "text": "You're thinking about him in the elevator when it happens.",
+   "start": 0.1,
+   "end": 2.874,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You're",
+     "start": 0.1,
+     "end": 0.301
+    },
+    {
+     "word": "thinking",
+     "start": 0.342,
+     "end": 0.703
+    },
+    {
+     "word": "about",
+     "start": 0.764,
+     "end": 1.025
+    },
+    {
+     "word": "him",
+     "start": 1.065,
+     "end": 1.165
+    },
+    {
+     "word": "in",
+     "start": 1.206,
+     "end": 1.266
+    },
+    {
+     "word": "the",
+     "start": 1.306,
+     "end": 1.387
+    },
+    {
+     "word": "elevator",
+     "start": 1.507,
+     "end": 2.03
+    },
+    {
+     "word": "when",
+     "start": 2.09,
+     "end": 2.231
+    },
+    {
+     "word": "it",
+     "start": 2.271,
+     "end": 2.331
+    },
+    {
+     "word": "happens.",
+     "start": 2.391,
+     "end": 2.874
+    }
+   ]
+  },
+  {
+   "index": 1,
+   "para": 1,
+   "text": "Caius Thorne.",
+   "start": 3.581,
+   "end": 4.49,
+   "missed_by_whisper": true,
+   "words": [
+    {
+     "word": "Caius",
+     "start": 3.581,
+     "end": 4.025
+    },
+    {
+     "word": "Thorne.",
+     "start": 4.086,
+     "end": 4.49
+    }
+   ]
+  },
+  {
+   "index": 2,
+   "para": 1,
+   "text": "Apartment 6B.",
+   "start": 5.056,
+   "end": 5.742,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Apartment",
+     "start": 5.056,
+     "end": 5.52
+    },
+    {
+     "word": "6B.",
+     "start": 5.6,
+     "end": 5.742
+    }
+   ]
+  },
+  {
+   "index": 3,
+   "para": 1,
+   "text": "Moved in nine days ago.",
+   "start": 6.75,
+   "end": 8.106,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Moved",
+     "start": 6.75,
+     "end": 7.033
+    },
+    {
+     "word": "in",
+     "start": 7.114,
+     "end": 7.215
+    },
+    {
+     "word": "nine",
+     "start": 7.337,
+     "end": 7.559
+    },
+    {
+     "word": "days",
+     "start": 7.62,
+     "end": 7.843
+    },
+    {
+     "word": "ago.",
+     "start": 7.883,
+     "end": 8.106
+    }
+   ]
+  },
+  {
+   "index": 4,
+   "para": 1,
+   "text": "Black shirt, sleeves rolled, smells like cedar and struck matches.",
+   "start": 8.829,
+   "end": 13.354,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Black",
+     "start": 8.829,
+     "end": 9.089
+    },
+    {
+     "word": "shirt,",
+     "start": 9.15,
+     "end": 9.43
+    },
+    {
+     "word": "sleeves",
+     "start": 9.85,
+     "end": 10.231
+    },
+    {
+     "word": "rolled,",
+     "start": 10.311,
+     "end": 10.651
+    },
+    {
+     "word": "smells",
+     "start": 11.152,
+     "end": 11.432
+    },
+    {
+     "word": "like",
+     "start": 11.472,
+     "end": 11.632
+    },
+    {
+     "word": "cedar",
+     "start": 11.772,
+     "end": 12.173
+    },
+    {
+     "word": "and",
+     "start": 12.313,
+     "end": 12.413
+    },
+    {
+     "word": "struck",
+     "start": 12.513,
+     "end": 12.833
+    },
+    {
+     "word": "matches.",
+     "start": 12.893,
+     "end": 13.354
+    }
+   ]
+  },
+  {
+   "index": 5,
+   "para": 2,
+   "text": "The elevator is a hundred and three degrees.",
+   "start": 14.176,
+   "end": 16.474,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "The",
+     "start": 14.176,
+     "end": 14.277
+    },
+    {
+     "word": "elevator",
+     "start": 14.378,
+     "end": 14.841
+    },
+    {
+     "word": "is",
+     "start": 14.922,
+     "end": 15.002
+    },
+    {
+     "word": "a",
+     "start": 15.043,
+     "end": 15.103
+    },
+    {
+     "word": "hundred",
+     "start": 15.204,
+     "end": 15.567
+    },
+    {
+     "word": "and",
+     "start": 15.587,
+     "end": 15.668
+    },
+    {
+     "word": "three",
+     "start": 15.789,
+     "end": 16.071
+    },
+    {
+     "word": "degrees.",
+     "start": 16.111,
+     "end": 16.474
+    }
+   ]
+  },
+  {
+   "index": 6,
+   "para": 2,
+   "text": "The fan in the corner just pushes the heat around.",
+   "start": 17.139,
+   "end": 19.557,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "The",
+     "start": 17.139,
+     "end": 17.24
+    },
+    {
+     "word": "fan",
+     "start": 17.28,
+     "end": 17.522
+    },
+    {
+     "word": "in",
+     "start": 17.542,
+     "end": 17.622
+    },
+    {
+     "word": "the",
+     "start": 17.643,
+     "end": 17.723
+    },
+    {
+     "word": "corner",
+     "start": 17.763,
+     "end": 18.106
+    },
+    {
+     "word": "just",
+     "start": 18.187,
+     "end": 18.368
+    },
+    {
+     "word": "pushes",
+     "start": 18.469,
+     "end": 18.831
+    },
+    {
+     "word": "the",
+     "start": 18.892,
+     "end": 18.972
+    },
+    {
+     "word": "heat",
+     "start": 19.013,
+     "end": 19.194
+    },
+    {
+     "word": "around.",
+     "start": 19.255,
+     "end": 19.557
+    }
+   ]
+  },
+  {
+   "index": 7,
+   "para": 3,
+   "text": "And you think, very clearly: God, he smells good.",
+   "start": 20.181,
+   "end": 23.909,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "And",
+     "start": 20.181,
+     "end": 20.261
+    },
+    {
+     "word": "you",
+     "start": 20.301,
+     "end": 20.441
+    },
+    {
+     "word": "think,",
+     "start": 20.501,
+     "end": 20.802
+    },
+    {
+     "word": "very",
+     "start": 21.223,
+     "end": 21.503
+    },
+    {
+     "word": "clearly:",
+     "start": 21.604,
+     "end": 22.045
+    },
+    {
+     "word": "God,",
+     "start": 22.626,
+     "end": 23.027
+    },
+    {
+     "word": "he",
+     "start": 23.047,
+     "end": 23.187
+    },
+    {
+     "word": "smells",
+     "start": 23.227,
+     "end": 23.568
+    },
+    {
+     "word": "good.",
+     "start": 23.608,
+     "end": 23.909
+    }
+   ]
+  },
+  {
+   "index": 8,
+   "para": 4,
+   "text": "He doesn't look up from his phone.",
+   "start": 24.603,
+   "end": 25.999,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 24.603,
+     "end": 24.684
+    },
+    {
+     "word": "doesn't",
+     "start": 24.724,
+     "end": 24.967
+    },
+    {
+     "word": "look",
+     "start": 25.007,
+     "end": 25.19
+    },
+    {
+     "word": "up",
+     "start": 25.23,
+     "end": 25.331
+    },
+    {
+     "word": "from",
+     "start": 25.372,
+     "end": 25.513
+    },
+    {
+     "word": "his",
+     "start": 25.554,
+     "end": 25.655
+    },
+    {
+     "word": "phone.",
+     "start": 25.716,
+     "end": 25.999
+    }
+   ]
+  },
+  {
+   "index": 9,
+   "para": 4,
+   "text": "\"Thank you,\" he says.",
+   "start": 26.605,
+   "end": 27.9,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Thank",
+     "start": 26.605,
+     "end": 26.827
+    },
+    {
+     "word": "you,\"",
+     "start": 26.848,
+     "end": 27.05
+    },
+    {
+     "word": "he",
+     "start": 27.475,
+     "end": 27.576
+    },
+    {
+     "word": "says.",
+     "start": 27.637,
+     "end": 27.9
+    }
+   ]
+  },
+  {
+   "index": 10,
+   "para": 5,
+   "text": "You never said it out loud.",
+   "start": 28.807,
+   "end": 30.123,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 28.807,
+     "end": 28.929
+    },
+    {
+     "word": "never",
+     "start": 28.969,
+     "end": 29.192
+    },
+    {
+     "word": "said",
+     "start": 29.273,
+     "end": 29.475
+    },
+    {
+     "word": "it",
+     "start": 29.516,
+     "end": 29.577
+    },
+    {
+     "word": "out",
+     "start": 29.637,
+     "end": 29.739
+    },
+    {
+     "word": "loud.",
+     "start": 29.799,
+     "end": 30.123
+    }
+   ]
+  },
+  {
+   "index": 11,
+   "para": 6,
+   "text": "The doors open on six.",
+   "start": 30.749,
+   "end": 32.165,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "The",
+     "start": 30.749,
+     "end": 30.85
+    },
+    {
+     "word": "doors",
+     "start": 30.89,
+     "end": 31.214
+    },
+    {
+     "word": "open",
+     "start": 31.336,
+     "end": 31.558
+    },
+    {
+     "word": "on",
+     "start": 31.619,
+     "end": 31.72
+    },
+    {
+     "word": "six.",
+     "start": 31.821,
+     "end": 32.165
+    }
+   ]
+  },
+  {
+   "index": 12,
+   "para": 6,
+   "text": "He holds them for you.",
+   "start": 32.672,
+   "end": 33.626,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 32.672,
+     "end": 32.774
+    },
+    {
+     "word": "holds",
+     "start": 32.835,
+     "end": 33.078
+    },
+    {
+     "word": "them",
+     "start": 33.119,
+     "end": 33.24
+    },
+    {
+     "word": "for",
+     "start": 33.301,
+     "end": 33.484
+    },
+    {
+     "word": "you.",
+     "start": 33.524,
+     "end": 33.626
+    }
+   ]
+  },
+  {
+   "index": 13,
+   "para": 6,
+   "text": "For one second, his eyes catch the light wrong.",
+   "start": 34.292,
+   "end": 36.991,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "For",
+     "start": 34.292,
+     "end": 34.433
+    },
+    {
+     "word": "one",
+     "start": 34.594,
+     "end": 34.755
+    },
+    {
+     "word": "second,",
+     "start": 34.856,
+     "end": 35.279
+    },
+    {
+     "word": "his",
+     "start": 35.42,
+     "end": 35.541
+    },
+    {
+     "word": "eyes",
+     "start": 35.742,
+     "end": 35.903
+    },
+    {
+     "word": "catch",
+     "start": 35.984,
+     "end": 36.286
+    },
+    {
+     "word": "the",
+     "start": 36.326,
+     "end": 36.407
+    },
+    {
+     "word": "light",
+     "start": 36.467,
+     "end": 36.689
+    },
+    {
+     "word": "wrong.",
+     "start": 36.729,
+     "end": 36.991
+    }
+   ]
+  },
+  {
+   "index": 14,
+   "para": 6,
+   "text": "Not brown.",
+   "start": 37.498,
+   "end": 38.088,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Not",
+     "start": 37.498,
+     "end": 37.681
+    },
+    {
+     "word": "brown.",
+     "start": 37.763,
+     "end": 38.088
+    }
+   ]
+  },
+  {
+   "index": 15,
+   "para": 6,
+   "text": "Ember red.",
+   "start": 38.759,
+   "end": 39.532,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Ember",
+     "start": 38.759,
+     "end": 39.084
+    },
+    {
+     "word": "red.",
+     "start": 39.207,
+     "end": 39.532
+    }
+   ]
+  },
+  {
+   "index": 16,
+   "para": 6,
+   "text": "Then they're brown again.",
+   "start": 40.14,
+   "end": 40.973,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Then",
+     "start": 40.14,
+     "end": 40.282
+    },
+    {
+     "word": "they're",
+     "start": 40.302,
+     "end": 40.485
+    },
+    {
+     "word": "brown",
+     "start": 40.505,
+     "end": 40.729
+    },
+    {
+     "word": "again.",
+     "start": 40.769,
+     "end": 40.973
+    }
+   ]
+  },
+  {
+   "index": 17,
+   "para": 7,
+   "text": "\"Goodnight, neighbor,\" he says.",
+   "start": 41.65,
+   "end": 43.098,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Goodnight,",
+     "start": 41.65,
+     "end": 41.972
+    },
+    {
+     "word": "neighbor,\"",
+     "start": 42.012,
+     "end": 42.314
+    },
+    {
+     "word": "he",
+     "start": 42.716,
+     "end": 42.816
+    },
+    {
+     "word": "says.",
+     "start": 42.856,
+     "end": 43.098
+    }
+   ]
+  },
+  {
+   "index": 18,
+   "para": 8,
+   "text": "You're twenty-seven.",
+   "start": 43.802,
+   "end": 44.668,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You're",
+     "start": 43.802,
+     "end": 43.963
+    },
+    {
+     "word": "twenty-seven.",
+     "start": 44.023,
+     "end": 44.668
+    }
+   ]
+  },
+  {
+   "index": 19,
+   "para": 8,
+   "text": "You narrate audiobooks for a living, in a closet you lined with foam, because the city only goes quiet after two a.m. You have twelve days to finish a four-hundred-page novel.",
+   "start": 45.161,
+   "end": 55.426,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 45.161,
+     "end": 45.281
+    },
+    {
+     "word": "narrate",
+     "start": 45.341,
+     "end": 45.681
+    },
+    {
+     "word": "audiobooks",
+     "start": 45.781,
+     "end": 46.302
+    },
+    {
+     "word": "for",
+     "start": 46.362,
+     "end": 46.502
+    },
+    {
+     "word": "a",
+     "start": 46.522,
+     "end": 46.562
+    },
+    {
+     "word": "living,",
+     "start": 46.602,
+     "end": 46.922
+    },
+    {
+     "word": "in",
+     "start": 47.182,
+     "end": 47.262
+    },
+    {
+     "word": "a",
+     "start": 47.282,
+     "end": 47.322
+    },
+    {
+     "word": "closet",
+     "start": 47.382,
+     "end": 47.782
+    },
+    {
+     "word": "you",
+     "start": 47.822,
+     "end": 47.942
+    },
+    {
+     "word": "lined",
+     "start": 47.982,
+     "end": 48.223
+    },
+    {
+     "word": "with",
+     "start": 48.263,
+     "end": 48.383
+    },
+    {
+     "word": "foam,",
+     "start": 48.483,
+     "end": 48.843
+    },
+    {
+     "word": "because",
+     "start": 48.963,
+     "end": 49.203
+    },
+    {
+     "word": "the",
+     "start": 49.263,
+     "end": 49.363
+    },
+    {
+     "word": "city",
+     "start": 49.423,
+     "end": 49.683
+    },
+    {
+     "word": "only",
+     "start": 49.823,
+     "end": 50.043
+    },
+    {
+     "word": "goes",
+     "start": 50.083,
+     "end": 50.283
+    },
+    {
+     "word": "quiet",
+     "start": 50.364,
+     "end": 50.724
+    },
+    {
+     "word": "after",
+     "start": 50.824,
+     "end": 51.024
+    },
+    {
+     "word": "two",
+     "start": 51.104,
+     "end": 51.304
+    },
+    {
+     "word": "a.m.",
+     "start": 51.404,
+     "end": 51.704
+    },
+    {
+     "word": "You",
+     "start": 52.284,
+     "end": 52.404
+    },
+    {
+     "word": "have",
+     "start": 52.444,
+     "end": 52.585
+    },
+    {
+     "word": "twelve",
+     "start": 52.685,
+     "end": 53.065
+    },
+    {
+     "word": "days",
+     "start": 53.125,
+     "end": 53.405
+    },
+    {
+     "word": "to",
+     "start": 53.485,
+     "end": 53.565
+    },
+    {
+     "word": "finish",
+     "start": 53.605,
+     "end": 53.865
+    },
+    {
+     "word": "a",
+     "start": 53.905,
+     "end": 53.945
+    },
+    {
+     "word": "four-hundred-page",
+     "start": 54.085,
+     "end": 55.066
+    },
+    {
+     "word": "novel.",
+     "start": 55.126,
+     "end": 55.426
+    }
+   ]
+  },
+  {
+   "index": 20,
+   "para": 9,
+   "text": "And every night, before you press record, you think the same thing.",
+   "start": 55.908,
+   "end": 59.708,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "And",
+     "start": 55.908,
+     "end": 56.029
+    },
+    {
+     "word": "every",
+     "start": 56.19,
+     "end": 56.431
+    },
+    {
+     "word": "night,",
+     "start": 56.491,
+     "end": 56.753
+    },
+    {
+     "word": "before",
+     "start": 56.913,
+     "end": 57.255
+    },
+    {
+     "word": "you",
+     "start": 57.275,
+     "end": 57.396
+    },
+    {
+     "word": "press",
+     "start": 57.436,
+     "end": 57.657
+    },
+    {
+     "word": "record,",
+     "start": 57.697,
+     "end": 58.18
+    },
+    {
+     "word": "you",
+     "start": 58.461,
+     "end": 58.582
+    },
+    {
+     "word": "think",
+     "start": 58.622,
+     "end": 58.823
+    },
+    {
+     "word": "the",
+     "start": 58.863,
+     "end": 58.984
+    },
+    {
+     "word": "same",
+     "start": 59.084,
+     "end": 59.366
+    },
+    {
+     "word": "thing.",
+     "start": 59.466,
+     "end": 59.708
+    }
+   ]
+  },
+  {
+   "index": 21,
+   "para": 9,
+   "text": "You've thought it for three years.",
+   "start": 60.271,
+   "end": 61.987,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You've",
+     "start": 60.271,
+     "end": 60.473
+    },
+    {
+     "word": "thought",
+     "start": 60.514,
+     "end": 60.756
+    },
+    {
+     "word": "it",
+     "start": 60.796,
+     "end": 60.857
+    },
+    {
+     "word": "for",
+     "start": 60.917,
+     "end": 61.059
+    },
+    {
+     "word": "three",
+     "start": 61.22,
+     "end": 61.563
+    },
+    {
+     "word": "years.",
+     "start": 61.644,
+     "end": 61.987
+    }
+   ]
+  },
+  {
+   "index": 22,
+   "para": 10,
+   "text": "Please.",
+   "start": 62.616,
+   "end": 63.065,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Please.",
+     "start": 62.616,
+     "end": 63.065
+    }
+   ]
+  },
+  {
+   "index": 23,
+   "para": 10,
+   "text": "Someone actually listen to me.",
+   "start": 63.593,
+   "end": 65.41,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Someone",
+     "start": 63.593,
+     "end": 63.977
+    },
+    {
+     "word": "actually",
+     "start": 64.279,
+     "end": 64.744
+    },
+    {
+     "word": "listen",
+     "start": 64.804,
+     "end": 65.147
+    },
+    {
+     "word": "to",
+     "start": 65.188,
+     "end": 65.248
+    },
+    {
+     "word": "me.",
+     "start": 65.309,
+     "end": 65.41
+    }
+   ]
+  },
+  {
+   "index": 24,
+   "para": 11,
+   "text": "Night one, the red On Air light buzzes on, and someone knocks on your wall.",
+   "start": 66.133,
+   "end": 70.533,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Night",
+     "start": 66.133,
+     "end": 66.334
+    },
+    {
+     "word": "one,",
+     "start": 66.495,
+     "end": 66.635
+    },
+    {
+     "word": "the",
+     "start": 67.198,
+     "end": 67.298
+    },
+    {
+     "word": "red",
+     "start": 67.359,
+     "end": 67.56
+    },
+    {
+     "word": "On",
+     "start": 67.74,
+     "end": 67.861
+    },
+    {
+     "word": "Air",
+     "start": 67.961,
+     "end": 68.102
+    },
+    {
+     "word": "light",
+     "start": 68.162,
+     "end": 68.383
+    },
+    {
+     "word": "buzzes",
+     "start": 68.443,
+     "end": 68.765
+    },
+    {
+     "word": "on,",
+     "start": 68.926,
+     "end": 69.046
+    },
+    {
+     "word": "and",
+     "start": 69.207,
+     "end": 69.307
+    },
+    {
+     "word": "someone",
+     "start": 69.388,
+     "end": 69.669
+    },
+    {
+     "word": "knocks",
+     "start": 69.709,
+     "end": 69.97
+    },
+    {
+     "word": "on",
+     "start": 70.031,
+     "end": 70.091
+    },
+    {
+     "word": "your",
+     "start": 70.111,
+     "end": 70.251
+    },
+    {
+     "word": "wall.",
+     "start": 70.292,
+     "end": 70.533
+    }
+   ]
+  },
+  {
+   "index": 25,
+   "para": 11,
+   "text": "Three soft knocks.",
+   "start": 71.178,
+   "end": 72.332,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Three",
+     "start": 71.178,
+     "end": 71.461
+    },
+    {
+     "word": "soft",
+     "start": 71.583,
+     "end": 71.927
+    },
+    {
+     "word": "knocks.",
+     "start": 71.988,
+     "end": 72.332
+    }
+   ]
+  },
+  {
+   "index": 26,
+   "para": 11,
+   "text": "From 6B.",
+   "start": 72.8,
+   "end": 73.044,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "From",
+     "start": 72.8,
+     "end": 72.922
+    },
+    {
+     "word": "6B.",
+     "start": 72.942,
+     "end": 73.044
+    }
+   ]
+  },
+  {
+   "index": 27,
+   "para": 12,
+   "text": "You think: who knocks on a wall at two in the morning?",
+   "start": 74.138,
+   "end": 77.016,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 74.138,
+     "end": 74.278
+    },
+    {
+     "word": "think:",
+     "start": 74.319,
+     "end": 74.54
+    },
+    {
+     "word": "who",
+     "start": 74.963,
+     "end": 75.144
+    },
+    {
+     "word": "knocks",
+     "start": 75.184,
+     "end": 75.446
+    },
+    {
+     "word": "on",
+     "start": 75.506,
+     "end": 75.587
+    },
+    {
+     "word": "a",
+     "start": 75.627,
+     "end": 75.667
+    },
+    {
+     "word": "wall",
+     "start": 75.728,
+     "end": 76.01
+    },
+    {
+     "word": "at",
+     "start": 76.07,
+     "end": 76.151
+    },
+    {
+     "word": "two",
+     "start": 76.231,
+     "end": 76.412
+    },
+    {
+     "word": "in",
+     "start": 76.453,
+     "end": 76.513
+    },
+    {
+     "word": "the",
+     "start": 76.553,
+     "end": 76.614
+    },
+    {
+     "word": "morning?",
+     "start": 76.674,
+     "end": 77.016
+    }
+   ]
+  },
+  {
+   "index": 28,
+   "para": 13,
+   "text": "His voice comes through the plaster.",
+   "start": 77.7,
+   "end": 79.296,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "His",
+     "start": 77.7,
+     "end": 77.822
+    },
+    {
+     "word": "voice",
+     "start": 77.882,
+     "end": 78.145
+    },
+    {
+     "word": "comes",
+     "start": 78.205,
+     "end": 78.407
+    },
+    {
+     "word": "through",
+     "start": 78.468,
+     "end": 78.67
+    },
+    {
+     "word": "the",
+     "start": 78.69,
+     "end": 78.771
+    },
+    {
+     "word": "plaster.",
+     "start": 78.791,
+     "end": 79.296
+    }
+   ]
+  },
+  {
+   "index": 29,
+   "para": 13,
+   "text": "\"Someone who's trying to sleep.",
+   "start": 79.862,
+   "end": 81.077,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Someone",
+     "start": 79.862,
+     "end": 80.125
+    },
+    {
+     "word": "who's",
+     "start": 80.145,
+     "end": 80.328
+    },
+    {
+     "word": "trying",
+     "start": 80.348,
+     "end": 80.591
+    },
+    {
+     "word": "to",
+     "start": 80.611,
+     "end": 80.692
+    },
+    {
+     "word": "sleep.",
+     "start": 80.733,
+     "end": 81.077
+    }
+   ]
+  },
+  {
+   "index": 30,
+   "para": 13,
+   "text": "You read beautifully, though.\"",
+   "start": 81.603,
+   "end": 82.718,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 81.603,
+     "end": 81.725
+    },
+    {
+     "word": "read",
+     "start": 81.765,
+     "end": 81.948
+    },
+    {
+     "word": "beautifully,",
+     "start": 81.988,
+     "end": 82.474
+    },
+    {
+     "word": "though.\"",
+     "start": 82.495,
+     "end": 82.718
+    }
+   ]
+  },
+  {
+   "index": 31,
+   "para": 14,
+   "text": "You hadn't started reading yet.",
+   "start": 83.344,
+   "end": 84.719,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 83.344,
+     "end": 83.465
+    },
+    {
+     "word": "hadn't",
+     "start": 83.506,
+     "end": 83.769
+    },
+    {
+     "word": "started",
+     "start": 83.829,
+     "end": 84.153
+    },
+    {
+     "word": "reading",
+     "start": 84.214,
+     "end": 84.497
+    },
+    {
+     "word": "yet.",
+     "start": 84.517,
+     "end": 84.719
+    }
+   ]
+  },
+  {
+   "index": 32,
+   "para": 15,
+   "text": "Day two, you test it.",
+   "start": 85.285,
+   "end": 86.8,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Day",
+     "start": 85.285,
+     "end": 85.487
+    },
+    {
+     "word": "two,",
+     "start": 85.547,
+     "end": 85.83
+    },
+    {
+     "word": "you",
+     "start": 86.214,
+     "end": 86.335
+    },
+    {
+     "word": "test",
+     "start": 86.376,
+     "end": 86.679
+    },
+    {
+     "word": "it.",
+     "start": 86.74,
+     "end": 86.8
+    }
+   ]
+  },
+  {
+   "index": 33,
+   "para": 15,
+   "text": "In the lobby, you think a number.",
+   "start": 87.284,
+   "end": 88.81,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "In",
+     "start": 87.284,
+     "end": 87.364
+    },
+    {
+     "word": "the",
+     "start": 87.384,
+     "end": 87.465
+    },
+    {
+     "word": "lobby,",
+     "start": 87.525,
+     "end": 87.866
+    },
+    {
+     "word": "you",
+     "start": 88.027,
+     "end": 88.147
+    },
+    {
+     "word": "think",
+     "start": 88.187,
+     "end": 88.388
+    },
+    {
+     "word": "a",
+     "start": 88.428,
+     "end": 88.469
+    },
+    {
+     "word": "number.",
+     "start": 88.509,
+     "end": 88.81
+    }
+   ]
+  },
+  {
+   "index": 34,
+   "para": 15,
+   "text": "Eight hundred and fourteen.",
+   "start": 89.794,
+   "end": 91.195,
+   "missed_by_whisper": true,
+   "words": [
+    {
+     "word": "Eight",
+     "start": 89.794,
+     "end": 89.896
+    },
+    {
+     "word": "hundred",
+     "start": 89.956,
+     "end": 90.261
+    },
+    {
+     "word": "and",
+     "start": 90.383,
+     "end": 90.484
+    },
+    {
+     "word": "fourteen.",
+     "start": 90.505,
+     "end": 91.195
+    }
+   ]
+  },
+  {
+   "index": 35,
+   "para": 16,
+   "text": "He walks past with his coffee.",
+   "start": 91.115,
+   "end": 92.522,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 91.115,
+     "end": 91.195
+    },
+    {
+     "word": "walks",
+     "start": 91.236,
+     "end": 91.497
+    },
+    {
+     "word": "past",
+     "start": 91.557,
+     "end": 91.838
+    },
+    {
+     "word": "with",
+     "start": 91.879,
+     "end": 91.999
+    },
+    {
+     "word": "his",
+     "start": 92.039,
+     "end": 92.12
+    },
+    {
+     "word": "coffee.",
+     "start": 92.18,
+     "end": 92.522
+    }
+   ]
+  },
+  {
+   "index": 36,
+   "para": 16,
+   "text": "\"Eight-fourteen,\" he says.",
+   "start": 93.256,
+   "end": 94.464,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Eight-fourteen,\"",
+     "start": 93.256,
+     "end": 93.82
+    },
+    {
+     "word": "he",
+     "start": 94.061,
+     "end": 94.162
+    },
+    {
+     "word": "says.",
+     "start": 94.223,
+     "end": 94.464
+    }
+   ]
+  },
+  {
+   "index": 37,
+   "para": 16,
+   "text": "\"Bit random.\"",
+   "start": 95.011,
+   "end": 95.743,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Bit",
+     "start": 95.011,
+     "end": 95.214
+    },
+    {
+     "word": "random.\"",
+     "start": 95.296,
+     "end": 95.743
+    }
+   ]
+  },
+  {
+   "index": 38,
+   "para": 17,
+   "text": "You think: what are you?",
+   "start": 96.249,
+   "end": 97.826,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 96.249,
+     "end": 96.411
+    },
+    {
+     "word": "think:",
+     "start": 96.431,
+     "end": 96.654
+    },
+    {
+     "word": "what",
+     "start": 97.017,
+     "end": 97.219
+    },
+    {
+     "word": "are",
+     "start": 97.442,
+     "end": 97.563
+    },
+    {
+     "word": "you?",
+     "start": 97.644,
+     "end": 97.826
+    }
+   ]
+  },
+  {
+   "index": 39,
+   "para": 18,
+   "text": "He stops.",
+   "start": 98.413,
+   "end": 98.983,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 98.413,
+     "end": 98.514
+    },
+    {
+     "word": "stops.",
+     "start": 98.576,
+     "end": 98.983
+    }
+   ]
+  },
+  {
+   "index": 40,
+   "para": 18,
+   "text": "His eyes flick red.",
+   "start": 99.412,
+   "end": 100.566,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "His",
+     "start": 99.412,
+     "end": 99.554
+    },
+    {
+     "word": "eyes",
+     "start": 99.736,
+     "end": 99.898
+    },
+    {
+     "word": "flick",
+     "start": 100.019,
+     "end": 100.262
+    },
+    {
+     "word": "red.",
+     "start": 100.343,
+     "end": 100.566
+    }
+   ]
+  },
+  {
+   "index": 41,
+   "para": 18,
+   "text": "\"Ask me properly,\" he says, \"and I'll have to answer.\"",
+   "start": 101.151,
+   "end": 104.169,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Ask",
+     "start": 101.151,
+     "end": 101.352
+    },
+    {
+     "word": "me",
+     "start": 101.392,
+     "end": 101.493
+    },
+    {
+     "word": "properly,\"",
+     "start": 101.553,
+     "end": 102.137
+    },
+    {
+     "word": "he",
+     "start": 102.318,
+     "end": 102.398
+    },
+    {
+     "word": "says,",
+     "start": 102.459,
+     "end": 102.72
+    },
+    {
+     "word": "\"and",
+     "start": 102.74,
+     "end": 103.183
+    },
+    {
+     "word": "I'll",
+     "start": 103.223,
+     "end": 103.384
+    },
+    {
+     "word": "have",
+     "start": 103.425,
+     "end": 103.626
+    },
+    {
+     "word": "to",
+     "start": 103.686,
+     "end": 103.767
+    },
+    {
+     "word": "answer.\"",
+     "start": 103.867,
+     "end": 104.169
+    }
+   ]
+  },
+  {
+   "index": 42,
+   "para": 19,
+   "text": "Day three, the whole building sleeps on the roof to escape the heat.",
+   "start": 104.832,
+   "end": 108.832,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Day",
+     "start": 104.832,
+     "end": 105.033
+    },
+    {
+     "word": "three,",
+     "start": 105.114,
+     "end": 105.415
+    },
+    {
+     "word": "the",
+     "start": 105.897,
+     "end": 106.018
+    },
+    {
+     "word": "whole",
+     "start": 106.118,
+     "end": 106.38
+    },
+    {
+     "word": "building",
+     "start": 106.46,
+     "end": 106.842
+    },
+    {
+     "word": "sleeps",
+     "start": 106.943,
+     "end": 107.264
+    },
+    {
+     "word": "on",
+     "start": 107.345,
+     "end": 107.425
+    },
+    {
+     "word": "the",
+     "start": 107.445,
+     "end": 107.525
+    },
+    {
+     "word": "roof",
+     "start": 107.566,
+     "end": 107.807
+    },
+    {
+     "word": "to",
+     "start": 107.867,
+     "end": 107.988
+    },
+    {
+     "word": "escape",
+     "start": 108.048,
+     "end": 108.39
+    },
+    {
+     "word": "the",
+     "start": 108.43,
+     "end": 108.53
+    },
+    {
+     "word": "heat.",
+     "start": 108.591,
+     "end": 108.832
+    }
+   ]
+  },
+  {
+   "index": 43,
+   "para": 19,
+   "text": "Forty people on deck chairs.",
+   "start": 109.365,
+   "end": 110.933,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Forty",
+     "start": 109.365,
+     "end": 109.707
+    },
+    {
+     "word": "people",
+     "start": 109.767,
+     "end": 110.149
+    },
+    {
+     "word": "on",
+     "start": 110.229,
+     "end": 110.31
+    },
+    {
+     "word": "deck",
+     "start": 110.37,
+     "end": 110.571
+    },
+    {
+     "word": "chairs.",
+     "start": 110.611,
+     "end": 110.933
+    }
+   ]
+  },
+  {
+   "index": 44,
+   "para": 19,
+   "text": "He's three chairs away.",
+   "start": 111.497,
+   "end": 112.852,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He's",
+     "start": 111.497,
+     "end": 111.76
+    },
+    {
+     "word": "three",
+     "start": 111.881,
+     "end": 112.144
+    },
+    {
+     "word": "chairs",
+     "start": 112.205,
+     "end": 112.488
+    },
+    {
+     "word": "away.",
+     "start": 112.569,
+     "end": 112.852
+    }
+   ]
+  },
+  {
+   "index": 45,
+   "para": 20,
+   "text": "You think something you would never, ever say out loud.",
+   "start": 113.417,
+   "end": 116.477,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 113.417,
+     "end": 113.578
+    },
+    {
+     "word": "think",
+     "start": 113.618,
+     "end": 113.819
+    },
+    {
+     "word": "something",
+     "start": 113.9,
+     "end": 114.242
+    },
+    {
+     "word": "you",
+     "start": 114.282,
+     "end": 114.383
+    },
+    {
+     "word": "would",
+     "start": 114.423,
+     "end": 114.584
+    },
+    {
+     "word": "never,",
+     "start": 114.765,
+     "end": 115.108
+    },
+    {
+     "word": "ever",
+     "start": 115.389,
+     "end": 115.611
+    },
+    {
+     "word": "say",
+     "start": 115.752,
+     "end": 115.913
+    },
+    {
+     "word": "out",
+     "start": 115.973,
+     "end": 116.114
+    },
+    {
+     "word": "loud.",
+     "start": 116.154,
+     "end": 116.477
+    }
+   ]
+  },
+  {
+   "index": 46,
+   "para": 20,
+   "text": "Just to see.",
+   "start": 116.923,
+   "end": 117.534,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Just",
+     "start": 116.923,
+     "end": 117.126
+    },
+    {
+     "word": "to",
+     "start": 117.167,
+     "end": 117.249
+    },
+    {
+     "word": "see.",
+     "start": 117.31,
+     "end": 117.534
+    }
+   ]
+  },
+  {
+   "index": 47,
+   "para": 21,
+   "text": "He chokes on his water.",
+   "start": 118.142,
+   "end": 119.376,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 118.142,
+     "end": 118.263
+    },
+    {
+     "word": "chokes",
+     "start": 118.364,
+     "end": 118.688
+    },
+    {
+     "word": "on",
+     "start": 118.769,
+     "end": 118.83
+    },
+    {
+     "word": "his",
+     "start": 118.87,
+     "end": 118.992
+    },
+    {
+     "word": "water.",
+     "start": 119.053,
+     "end": 119.376
+    }
+   ]
+  },
+  {
+   "index": 48,
+   "para": 21,
+   "text": "Nobody else notices a thing.",
+   "start": 120.023,
+   "end": 121.6,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Nobody",
+     "start": 120.023,
+     "end": 120.387
+    },
+    {
+     "word": "else",
+     "start": 120.468,
+     "end": 120.65
+    },
+    {
+     "word": "notices",
+     "start": 120.751,
+     "end": 121.175
+    },
+    {
+     "word": "a",
+     "start": 121.236,
+     "end": 121.276
+    },
+    {
+     "word": "thing.",
+     "start": 121.337,
+     "end": 121.6
+    }
+   ]
+  },
+  {
+   "index": 49,
+   "para": 21,
+   "text": "Forty people, and only one of them heard you.",
+   "start": 122.237,
+   "end": 124.714,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Forty",
+     "start": 122.237,
+     "end": 122.579
+    },
+    {
+     "word": "people,",
+     "start": 122.639,
+     "end": 123.042
+    },
+    {
+     "word": "and",
+     "start": 123.224,
+     "end": 123.304
+    },
+    {
+     "word": "only",
+     "start": 123.425,
+     "end": 123.626
+    },
+    {
+     "word": "one",
+     "start": 123.848,
+     "end": 123.949
+    },
+    {
+     "word": "of",
+     "start": 123.989,
+     "end": 124.069
+    },
+    {
+     "word": "them",
+     "start": 124.11,
+     "end": 124.251
+    },
+    {
+     "word": "heard",
+     "start": 124.331,
+     "end": 124.553
+    },
+    {
+     "word": "you.",
+     "start": 124.593,
+     "end": 124.714
+    }
+   ]
+  },
+  {
+   "index": 50,
+   "para": 22,
+   "text": "So that night, you knock on 6B.",
+   "start": 125.338,
+   "end": 126.91,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "So",
+     "start": 125.338,
+     "end": 125.459
+    },
+    {
+     "word": "that",
+     "start": 125.519,
+     "end": 125.701
+    },
+    {
+     "word": "night,",
+     "start": 125.781,
+     "end": 126.023
+    },
+    {
+     "word": "you",
+     "start": 126.205,
+     "end": 126.346
+    },
+    {
+     "word": "knock",
+     "start": 126.386,
+     "end": 126.628
+    },
+    {
+     "word": "on",
+     "start": 126.709,
+     "end": 126.789
+    },
+    {
+     "word": "6B.",
+     "start": 126.809,
+     "end": 126.91
+    }
+   ]
+  },
+  {
+   "index": 51,
+   "para": 23,
+   "text": "He tells you the rules like he's reading the terms and conditions.",
+   "start": 127.877,
+   "end": 130.755,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 127.877,
+     "end": 127.978
+    },
+    {
+     "word": "tells",
+     "start": 128.018,
+     "end": 128.24
+    },
+    {
+     "word": "you",
+     "start": 128.26,
+     "end": 128.381
+    },
+    {
+     "word": "the",
+     "start": 128.421,
+     "end": 128.501
+    },
+    {
+     "word": "rules",
+     "start": 128.542,
+     "end": 128.844
+    },
+    {
+     "word": "like",
+     "start": 128.904,
+     "end": 129.045
+    },
+    {
+     "word": "he's",
+     "start": 129.065,
+     "end": 129.246
+    },
+    {
+     "word": "reading",
+     "start": 129.306,
+     "end": 129.588
+    },
+    {
+     "word": "the",
+     "start": 129.608,
+     "end": 129.689
+    },
+    {
+     "word": "terms",
+     "start": 129.749,
+     "end": 130.031
+    },
+    {
+     "word": "and",
+     "start": 130.071,
+     "end": 130.172
+    },
+    {
+     "word": "conditions.",
+     "start": 130.192,
+     "end": 130.755
+    }
+   ]
+  },
+  {
+   "index": 52,
+   "para": 23,
+   "text": "He hears every thought, but only yours.",
+   "start": 131.339,
+   "end": 133.816,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 131.339,
+     "end": 131.46
+    },
+    {
+     "word": "hears",
+     "start": 131.5,
+     "end": 131.742
+    },
+    {
+     "word": "every",
+     "start": 131.943,
+     "end": 132.185
+    },
+    {
+     "word": "thought,",
+     "start": 132.245,
+     "end": 132.608
+    },
+    {
+     "word": "but",
+     "start": 132.809,
+     "end": 132.95
+    },
+    {
+     "word": "only",
+     "start": 133.172,
+     "end": 133.413
+    },
+    {
+     "word": "yours.",
+     "start": 133.474,
+     "end": 133.816
+    }
+   ]
+  },
+  {
+   "index": 53,
+   "para": 23,
+   "text": "He can't lie.",
+   "start": 134.342,
+   "end": 135.034,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 134.342,
+     "end": 134.444
+    },
+    {
+     "word": "can't",
+     "start": 134.484,
+     "end": 134.729
+    },
+    {
+     "word": "lie.",
+     "start": 134.769,
+     "end": 135.034
+    }
+   ]
+  },
+  {
+   "index": 54,
+   "para": 23,
+   "text": "Not even a little.",
+   "start": 135.381,
+   "end": 136.436,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Not",
+     "start": 135.381,
+     "end": 135.604
+    },
+    {
+     "word": "even",
+     "start": 135.706,
+     "end": 135.929
+    },
+    {
+     "word": "a",
+     "start": 136.05,
+     "end": 136.071
+    },
+    {
+     "word": "little.",
+     "start": 136.152,
+     "end": 136.436
+    }
+   ]
+  },
+  {
+   "index": 55,
+   "para": 23,
+   "text": "And if anyone ever says his true name out loud, he goes back where he came from.",
+   "start": 136.96,
+   "end": 141.519,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "And",
+     "start": 136.96,
+     "end": 137.04
+    },
+    {
+     "word": "if",
+     "start": 137.081,
+     "end": 137.141
+    },
+    {
+     "word": "anyone",
+     "start": 137.301,
+     "end": 137.643
+    },
+    {
+     "word": "ever",
+     "start": 137.864,
+     "end": 138.045
+    },
+    {
+     "word": "says",
+     "start": 138.145,
+     "end": 138.386
+    },
+    {
+     "word": "his",
+     "start": 138.446,
+     "end": 138.567
+    },
+    {
+     "word": "true",
+     "start": 138.687,
+     "end": 138.928
+    },
+    {
+     "word": "name",
+     "start": 138.968,
+     "end": 139.149
+    },
+    {
+     "word": "out",
+     "start": 139.229,
+     "end": 139.33
+    },
+    {
+     "word": "loud,",
+     "start": 139.39,
+     "end": 139.711
+    },
+    {
+     "word": "he",
+     "start": 140.093,
+     "end": 140.193
+    },
+    {
+     "word": "goes",
+     "start": 140.234,
+     "end": 140.414
+    },
+    {
+     "word": "back",
+     "start": 140.495,
+     "end": 140.696
+    },
+    {
+     "word": "where",
+     "start": 140.716,
+     "end": 140.876
+    },
+    {
+     "word": "he",
+     "start": 140.896,
+     "end": 140.977
+    },
+    {
+     "word": "came",
+     "start": 141.017,
+     "end": 141.238
+    },
+    {
+     "word": "from.",
+     "start": 141.298,
+     "end": 141.519
+    }
+   ]
+  },
+  {
+   "index": 56,
+   "para": 24,
+   "text": "\"Back where?\"",
+   "start": 142.084,
+   "end": 142.655,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Back",
+     "start": 142.084,
+     "end": 142.329
+    },
+    {
+     "word": "where?\"",
+     "start": 142.37,
+     "end": 142.655
+    }
+   ]
+  },
+  {
+   "index": 57,
+   "para": 25,
+   "text": "\"Somewhere a lot hotter than this building.\"",
+   "start": 143.182,
+   "end": 145.119,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Somewhere",
+     "start": 143.182,
+     "end": 143.565
+    },
+    {
+     "word": "a",
+     "start": 143.626,
+     "end": 143.646
+    },
+    {
+     "word": "lot",
+     "start": 143.767,
+     "end": 144.029
+    },
+    {
+     "word": "hotter",
+     "start": 144.07,
+     "end": 144.352
+    },
+    {
+     "word": "than",
+     "start": 144.372,
+     "end": 144.514
+    },
+    {
+     "word": "this",
+     "start": 144.534,
+     "end": 144.695
+    },
+    {
+     "word": "building.\"",
+     "start": 144.756,
+     "end": 145.119
+    }
+   ]
+  },
+  {
+   "index": 58,
+   "para": 26,
+   "text": "\"Why only my thoughts?\"",
+   "start": 145.726,
+   "end": 147.002,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Why",
+     "start": 145.726,
+     "end": 145.969
+    },
+    {
+     "word": "only",
+     "start": 146.111,
+     "end": 146.313
+    },
+    {
+     "word": "my",
+     "start": 146.354,
+     "end": 146.495
+    },
+    {
+     "word": "thoughts?\"",
+     "start": 146.556,
+     "end": 147.002
+    }
+   ]
+  },
+  {
+   "index": 59,
+   "para": 27,
+   "text": "He smiles.",
+   "start": 147.588,
+   "end": 148.179,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 147.588,
+     "end": 147.711
+    },
+    {
+     "word": "smiles.",
+     "start": 147.772,
+     "end": 148.179
+    }
+   ]
+  },
+  {
+   "index": 60,
+   "para": 27,
+   "text": "\"That's the right question.",
+   "start": 148.647,
+   "end": 149.662,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"That's",
+     "start": 148.647,
+     "end": 148.871
+    },
+    {
+     "word": "the",
+     "start": 148.911,
+     "end": 148.992
+    },
+    {
+     "word": "right",
+     "start": 149.053,
+     "end": 149.195
+    },
+    {
+     "word": "question.",
+     "start": 149.236,
+     "end": 149.662
+    }
+   ]
+  },
+  {
+   "index": 61,
+   "para": 27,
+   "text": "Ask it later.\"",
+   "start": 150.09,
+   "end": 150.66,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Ask",
+     "start": 150.09,
+     "end": 150.253
+    },
+    {
+     "word": "it",
+     "start": 150.294,
+     "end": 150.355
+    },
+    {
+     "word": "later.\"",
+     "start": 150.396,
+     "end": 150.66
+    }
+   ]
+  },
+  {
+   "index": 62,
+   "para": 28,
+   "text": "Here's a real one.",
+   "start": 151.249,
+   "end": 152.042,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Here's",
+     "start": 151.249,
+     "end": 151.493
+    },
+    {
+     "word": "a",
+     "start": 151.534,
+     "end": 151.574
+    },
+    {
+     "word": "real",
+     "start": 151.615,
+     "end": 151.818
+    },
+    {
+     "word": "one.",
+     "start": 151.94,
+     "end": 152.042
+    }
+   ]
+  },
+  {
+   "index": 63,
+   "para": 28,
+   "text": "In the 1260s, Thomas Aquinas wrote that demons can't read your mind.",
+   "start": 152.547,
+   "end": 156.827,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "In",
+     "start": 152.547,
+     "end": 152.627
+    },
+    {
+     "word": "the",
+     "start": 152.648,
+     "end": 152.728
+    },
+    {
+     "word": "1260s,",
+     "start": 152.889,
+     "end": 153.652
+    },
+    {
+     "word": "Thomas",
+     "start": 153.833,
+     "end": 154.155
+    },
+    {
+     "word": "Aquinas",
+     "start": 154.215,
+     "end": 154.697
+    },
+    {
+     "word": "wrote",
+     "start": 154.737,
+     "end": 154.978
+    },
+    {
+     "word": "that",
+     "start": 155.019,
+     "end": 155.159
+    },
+    {
+     "word": "demons",
+     "start": 155.24,
+     "end": 155.641
+    },
+    {
+     "word": "can't",
+     "start": 155.782,
+     "end": 156.063
+    },
+    {
+     "word": "read",
+     "start": 156.144,
+     "end": 156.325
+    },
+    {
+     "word": "your",
+     "start": 156.345,
+     "end": 156.485
+    },
+    {
+     "word": "mind.",
+     "start": 156.525,
+     "end": 156.827
+    }
+   ]
+  },
+  {
+   "index": 64,
+   "para": 28,
+   "text": "Only God can know your thoughts.",
+   "start": 157.251,
+   "end": 158.786,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Only",
+     "start": 157.251,
+     "end": 157.473
+    },
+    {
+     "word": "God",
+     "start": 157.594,
+     "end": 157.897
+    },
+    {
+     "word": "can",
+     "start": 157.958,
+     "end": 158.079
+    },
+    {
+     "word": "know",
+     "start": 158.12,
+     "end": 158.241
+    },
+    {
+     "word": "your",
+     "start": 158.261,
+     "end": 158.423
+    },
+    {
+     "word": "thoughts.",
+     "start": 158.443,
+     "end": 158.786
+    }
+   ]
+  },
+  {
+   "index": 65,
+   "para": 28,
+   "text": "Demons, he said, read your body instead.",
+   "start": 159.371,
+   "end": 162.048,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Demons,",
+     "start": 159.371,
+     "end": 159.834
+    },
+    {
+     "word": "he",
+     "start": 159.934,
+     "end": 160.035
+    },
+    {
+     "word": "said,",
+     "start": 160.075,
+     "end": 160.337
+    },
+    {
+     "word": "read",
+     "start": 160.699,
+     "end": 160.881
+    },
+    {
+     "word": "your",
+     "start": 160.901,
+     "end": 161.042
+    },
+    {
+     "word": "body",
+     "start": 161.122,
+     "end": 161.485
+    },
+    {
+     "word": "instead.",
+     "start": 161.585,
+     "end": 162.048
+    }
+   ]
+  },
+  {
+   "index": 66,
+   "para": 28,
+   "text": "Your pulse.",
+   "start": 162.515,
+   "end": 163.126,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Your",
+     "start": 162.515,
+     "end": 162.678
+    },
+    {
+     "word": "pulse.",
+     "start": 162.739,
+     "end": 163.126
+    }
+   ]
+  },
+  {
+   "index": 67,
+   "para": 28,
+   "text": "Your breath.",
+   "start": 163.436,
+   "end": 163.986,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Your",
+     "start": 163.436,
+     "end": 163.619
+    },
+    {
+     "word": "breath.",
+     "start": 163.68,
+     "end": 163.986
+    }
+   ]
+  },
+  {
+   "index": 68,
+   "para": 28,
+   "text": "The color in your face.",
+   "start": 164.374,
+   "end": 165.528,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "The",
+     "start": 164.374,
+     "end": 164.495
+    },
+    {
+     "word": "color",
+     "start": 164.556,
+     "end": 164.88
+    },
+    {
+     "word": "in",
+     "start": 164.921,
+     "end": 164.981
+    },
+    {
+     "word": "your",
+     "start": 165.022,
+     "end": 165.164
+    },
+    {
+     "word": "face.",
+     "start": 165.204,
+     "end": 165.528
+    }
+   ]
+  },
+  {
+   "index": 69,
+   "para": 29,
+   "text": "So either Aquinas was wrong, or Caius is listening to something else.",
+   "start": 166.113,
+   "end": 170.813,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "So",
+     "start": 166.113,
+     "end": 166.274
+    },
+    {
+     "word": "either",
+     "start": 166.434,
+     "end": 166.695
+    },
+    {
+     "word": "Aquinas",
+     "start": 166.756,
+     "end": 167.298
+    },
+    {
+     "word": "was",
+     "start": 167.338,
+     "end": 167.479
+    },
+    {
+     "word": "wrong,",
+     "start": 167.619,
+     "end": 168.061
+    },
+    {
+     "word": "or",
+     "start": 168.604,
+     "end": 168.684
+    },
+    {
+     "word": "Caius",
+     "start": 168.784,
+     "end": 169.266
+    },
+    {
+     "word": "is",
+     "start": 169.347,
+     "end": 169.427
+    },
+    {
+     "word": "listening",
+     "start": 169.528,
+     "end": 169.929
+    },
+    {
+     "word": "to",
+     "start": 169.969,
+     "end": 170.07
+    },
+    {
+     "word": "something",
+     "start": 170.15,
+     "end": 170.492
+    },
+    {
+     "word": "else.",
+     "start": 170.612,
+     "end": 170.813
+    }
+   ]
+  },
+  {
+   "index": 70,
+   "para": 30,
+   "text": "Day four, he starts finishing your sentences.",
+   "start": 171.676,
+   "end": 174.655,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Day",
+     "start": 171.676,
+     "end": 171.857
+    },
+    {
+     "word": "four,",
+     "start": 171.978,
+     "end": 172.259
+    },
+    {
+     "word": "he",
+     "start": 172.783,
+     "end": 172.904
+    },
+    {
+     "word": "starts",
+     "start": 172.964,
+     "end": 173.286
+    },
+    {
+     "word": "finishing",
+     "start": 173.367,
+     "end": 173.77
+    },
+    {
+     "word": "your",
+     "start": 173.81,
+     "end": 173.971
+    },
+    {
+     "word": "sentences.",
+     "start": 174.031,
+     "end": 174.655
+    }
+   ]
+  },
+  {
+   "index": 71,
+   "para": 30,
+   "text": "Then your thoughts.",
+   "start": 175.24,
+   "end": 176.395,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Then",
+     "start": 175.24,
+     "end": 175.524
+    },
+    {
+     "word": "your",
+     "start": 175.726,
+     "end": 175.929
+    },
+    {
+     "word": "thoughts.",
+     "start": 175.99,
+     "end": 176.395
+    }
+   ]
+  },
+  {
+   "index": 72,
+   "para": 31,
+   "text": "At the mailboxes, you think: I should not be this happy to see him.",
+   "start": 177.059,
+   "end": 180.961,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "At",
+     "start": 177.059,
+     "end": 177.14
+    },
+    {
+     "word": "the",
+     "start": 177.16,
+     "end": 177.24
+    },
+    {
+     "word": "mailboxes,",
+     "start": 177.281,
+     "end": 177.944
+    },
+    {
+     "word": "you",
+     "start": 178.005,
+     "end": 178.125
+    },
+    {
+     "word": "think:",
+     "start": 178.165,
+     "end": 178.427
+    },
+    {
+     "word": "I",
+     "start": 178.97,
+     "end": 179.03
+    },
+    {
+     "word": "should",
+     "start": 179.07,
+     "end": 179.271
+    },
+    {
+     "word": "not",
+     "start": 179.392,
+     "end": 179.613
+    },
+    {
+     "word": "be",
+     "start": 179.653,
+     "end": 179.774
+    },
+    {
+     "word": "this",
+     "start": 179.814,
+     "end": 179.975
+    },
+    {
+     "word": "happy",
+     "start": 180.036,
+     "end": 180.317
+    },
+    {
+     "word": "to",
+     "start": 180.357,
+     "end": 180.438
+    },
+    {
+     "word": "see",
+     "start": 180.498,
+     "end": 180.719
+    },
+    {
+     "word": "him.",
+     "start": 180.8,
+     "end": 180.961
+    }
+   ]
+  },
+  {
+   "index": 73,
+   "para": 32,
+   "text": "\"Probably not,\" he says.",
+   "start": 181.565,
+   "end": 182.9,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Probably",
+     "start": 181.565,
+     "end": 181.969
+    },
+    {
+     "word": "not,\"",
+     "start": 182.03,
+     "end": 182.273
+    },
+    {
+     "word": "he",
+     "start": 182.536,
+     "end": 182.637
+    },
+    {
+     "word": "says.",
+     "start": 182.677,
+     "end": 182.9
+    }
+   ]
+  },
+  {
+   "index": 74,
+   "para": 32,
+   "text": "\"Do it anyway.\"",
+   "start": 183.488,
+   "end": 184.2,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Do",
+     "start": 183.488,
+     "end": 183.651
+    },
+    {
+     "word": "it",
+     "start": 183.691,
+     "end": 183.752
+    },
+    {
+     "word": "anyway.\"",
+     "start": 183.834,
+     "end": 184.2
+    }
+   ]
+  },
+  {
+   "index": 75,
+   "para": 33,
+   "text": "Day five, he brings you iced lemon water before you've decided you're thirsty.",
+   "start": 184.846,
+   "end": 189.467,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Day",
+     "start": 184.846,
+     "end": 185.047
+    },
+    {
+     "word": "five,",
+     "start": 185.127,
+     "end": 185.529
+    },
+    {
+     "word": "he",
+     "start": 185.991,
+     "end": 186.112
+    },
+    {
+     "word": "brings",
+     "start": 186.152,
+     "end": 186.393
+    },
+    {
+     "word": "you",
+     "start": 186.433,
+     "end": 186.554
+    },
+    {
+     "word": "iced",
+     "start": 186.694,
+     "end": 186.895
+    },
+    {
+     "word": "lemon",
+     "start": 186.976,
+     "end": 187.237
+    },
+    {
+     "word": "water",
+     "start": 187.277,
+     "end": 187.558
+    },
+    {
+     "word": "before",
+     "start": 187.639,
+     "end": 188.061
+    },
+    {
+     "word": "you've",
+     "start": 188.101,
+     "end": 188.282
+    },
+    {
+     "word": "decided",
+     "start": 188.302,
+     "end": 188.764
+    },
+    {
+     "word": "you're",
+     "start": 188.804,
+     "end": 188.965
+    },
+    {
+     "word": "thirsty.",
+     "start": 189.005,
+     "end": 189.467
+    }
+   ]
+  },
+  {
+   "index": 76,
+   "para": 33,
+   "text": "He turns the fan toward you before you've decided you're hot.",
+   "start": 189.99,
+   "end": 193.029,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 189.99,
+     "end": 190.071
+    },
+    {
+     "word": "turns",
+     "start": 190.111,
+     "end": 190.393
+    },
+    {
+     "word": "the",
+     "start": 190.433,
+     "end": 190.534
+    },
+    {
+     "word": "fan",
+     "start": 190.594,
+     "end": 190.836
+    },
+    {
+     "word": "toward",
+     "start": 190.876,
+     "end": 191.138
+    },
+    {
+     "word": "you",
+     "start": 191.178,
+     "end": 191.299
+    },
+    {
+     "word": "before",
+     "start": 191.379,
+     "end": 191.802
+    },
+    {
+     "word": "you've",
+     "start": 191.842,
+     "end": 192.023
+    },
+    {
+     "word": "decided",
+     "start": 192.043,
+     "end": 192.506
+    },
+    {
+     "word": "you're",
+     "start": 192.526,
+     "end": 192.707
+    },
+    {
+     "word": "hot.",
+     "start": 192.748,
+     "end": 193.029
+    }
+   ]
+  },
+  {
+   "index": 77,
+   "para": 34,
+   "text": "It's the most anyone has ever paid attention to you.",
+   "start": 193.593,
+   "end": 196.472,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "It's",
+     "start": 193.593,
+     "end": 193.754
+    },
+    {
+     "word": "the",
+     "start": 193.795,
+     "end": 193.875
+    },
+    {
+     "word": "most",
+     "start": 193.936,
+     "end": 194.218
+    },
+    {
+     "word": "anyone",
+     "start": 194.459,
+     "end": 194.801
+    },
+    {
+     "word": "has",
+     "start": 194.842,
+     "end": 194.982
+    },
+    {
+     "word": "ever",
+     "start": 195.244,
+     "end": 195.425
+    },
+    {
+     "word": "paid",
+     "start": 195.486,
+     "end": 195.687
+    },
+    {
+     "word": "attention",
+     "start": 195.727,
+     "end": 196.15
+    },
+    {
+     "word": "to",
+     "start": 196.19,
+     "end": 196.271
+    },
+    {
+     "word": "you.",
+     "start": 196.331,
+     "end": 196.472
+    }
+   ]
+  },
+  {
+   "index": 78,
+   "para": 34,
+   "text": "You don't want it to stop.",
+   "start": 196.997,
+   "end": 198.353,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 196.997,
+     "end": 197.139
+    },
+    {
+     "word": "don't",
+     "start": 197.219,
+     "end": 197.442
+    },
+    {
+     "word": "want",
+     "start": 197.483,
+     "end": 197.645
+    },
+    {
+     "word": "it",
+     "start": 197.665,
+     "end": 197.746
+    },
+    {
+     "word": "to",
+     "start": 197.786,
+     "end": 197.867
+    },
+    {
+     "word": "stop.",
+     "start": 197.948,
+     "end": 198.353
+    }
+   ]
+  },
+  {
+   "index": 79,
+   "para": 35,
+   "text": "Day six, the heat breaks a record.",
+   "start": 198.977,
+   "end": 201.345,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Day",
+     "start": 198.977,
+     "end": 199.178
+    },
+    {
+     "word": "six,",
+     "start": 199.278,
+     "end": 199.639
+    },
+    {
+     "word": "the",
+     "start": 200.041,
+     "end": 200.121
+    },
+    {
+     "word": "heat",
+     "start": 200.201,
+     "end": 200.422
+    },
+    {
+     "word": "breaks",
+     "start": 200.502,
+     "end": 200.803
+    },
+    {
+     "word": "a",
+     "start": 200.863,
+     "end": 200.884
+    },
+    {
+     "word": "record.",
+     "start": 200.984,
+     "end": 201.345
+    }
+   ]
+  },
+  {
+   "index": 80,
+   "para": 35,
+   "text": "Ninety-eight degrees at midnight.",
+   "start": 202.249,
+   "end": 203.558,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Ninety-eight",
+     "start": 202.249,
+     "end": 202.632
+    },
+    {
+     "word": "degrees",
+     "start": 202.672,
+     "end": 202.914
+    },
+    {
+     "word": "at",
+     "start": 202.994,
+     "end": 203.055
+    },
+    {
+     "word": "midnight.",
+     "start": 203.135,
+     "end": 203.558
+    }
+   ]
+  },
+  {
+   "index": 81,
+   "para": 36,
+   "text": "He sits on the floor of your booth with the door open, because it's the only room with a fan, and listens to you read chapter twenty-two.",
+   "start": 204.081,
+   "end": 210.735,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 204.081,
+     "end": 204.181
+    },
+    {
+     "word": "sits",
+     "start": 204.241,
+     "end": 204.461
+    },
+    {
+     "word": "on",
+     "start": 204.501,
+     "end": 204.582
+    },
+    {
+     "word": "the",
+     "start": 204.602,
+     "end": 204.702
+    },
+    {
+     "word": "floor",
+     "start": 204.742,
+     "end": 204.982
+    },
+    {
+     "word": "of",
+     "start": 205.023,
+     "end": 205.083
+    },
+    {
+     "word": "your",
+     "start": 205.123,
+     "end": 205.263
+    },
+    {
+     "word": "booth",
+     "start": 205.303,
+     "end": 205.584
+    },
+    {
+     "word": "with",
+     "start": 205.624,
+     "end": 205.764
+    },
+    {
+     "word": "the",
+     "start": 205.784,
+     "end": 205.884
+    },
+    {
+     "word": "door",
+     "start": 205.924,
+     "end": 206.165
+    },
+    {
+     "word": "open,",
+     "start": 206.265,
+     "end": 206.526
+    },
+    {
+     "word": "because",
+     "start": 206.646,
+     "end": 206.887
+    },
+    {
+     "word": "it's",
+     "start": 206.927,
+     "end": 207.047
+    },
+    {
+     "word": "the",
+     "start": 207.087,
+     "end": 207.187
+    },
+    {
+     "word": "only",
+     "start": 207.327,
+     "end": 207.528
+    },
+    {
+     "word": "room",
+     "start": 207.588,
+     "end": 207.748
+    },
+    {
+     "word": "with",
+     "start": 207.768,
+     "end": 207.889
+    },
+    {
+     "word": "a",
+     "start": 207.929,
+     "end": 207.969
+    },
+    {
+     "word": "fan,",
+     "start": 208.029,
+     "end": 208.35
+    },
+    {
+     "word": "and",
+     "start": 208.71,
+     "end": 208.811
+    },
+    {
+     "word": "listens",
+     "start": 208.871,
+     "end": 209.212
+    },
+    {
+     "word": "to",
+     "start": 209.252,
+     "end": 209.352
+    },
+    {
+     "word": "you",
+     "start": 209.372,
+     "end": 209.512
+    },
+    {
+     "word": "read",
+     "start": 209.592,
+     "end": 209.793
+    },
+    {
+     "word": "chapter",
+     "start": 209.873,
+     "end": 210.214
+    },
+    {
+     "word": "twenty-two.",
+     "start": 210.274,
+     "end": 210.735
+    }
+   ]
+  },
+  {
+   "index": 82,
+   "para": 36,
+   "text": "You lose your place.",
+   "start": 211.33,
+   "end": 212.202,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 211.33,
+     "end": 211.472
+    },
+    {
+     "word": "lose",
+     "start": 211.512,
+     "end": 211.675
+    },
+    {
+     "word": "your",
+     "start": 211.715,
+     "end": 211.837
+    },
+    {
+     "word": "place.",
+     "start": 211.877,
+     "end": 212.202
+    }
+   ]
+  },
+  {
+   "index": 83,
+   "para": 36,
+   "text": "Every time.",
+   "start": 212.771,
+   "end": 213.362,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Every",
+     "start": 212.771,
+     "end": 213.016
+    },
+    {
+     "word": "time.",
+     "start": 213.077,
+     "end": 213.362
+    }
+   ]
+  },
+  {
+   "index": 84,
+   "para": 36,
+   "text": "Because you keep thinking about his hands.",
+   "start": 213.83,
+   "end": 215.847,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Because",
+     "start": 213.83,
+     "end": 214.052
+    },
+    {
+     "word": "you",
+     "start": 214.072,
+     "end": 214.213
+    },
+    {
+     "word": "keep",
+     "start": 214.254,
+     "end": 214.496
+    },
+    {
+     "word": "thinking",
+     "start": 214.576,
+     "end": 214.919
+    },
+    {
+     "word": "about",
+     "start": 214.96,
+     "end": 215.181
+    },
+    {
+     "word": "his",
+     "start": 215.222,
+     "end": 215.343
+    },
+    {
+     "word": "hands.",
+     "start": 215.403,
+     "end": 215.847
+    }
+   ]
+  },
+  {
+   "index": 85,
+   "para": 37,
+   "text": "\"Page two-twelve,\" he says.",
+   "start": 216.493,
+   "end": 217.968,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Page",
+     "start": 216.493,
+     "end": 216.735
+    },
+    {
+     "word": "two-twelve,\"",
+     "start": 216.816,
+     "end": 217.402
+    },
+    {
+     "word": "he",
+     "start": 217.604,
+     "end": 217.685
+    },
+    {
+     "word": "says.",
+     "start": 217.746,
+     "end": 217.968
+    }
+   ]
+  },
+  {
+   "index": 86,
+   "para": 37,
+   "text": "\"Third paragraph.",
+   "start": 218.475,
+   "end": 219.308,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Third",
+     "start": 218.475,
+     "end": 218.698
+    },
+    {
+     "word": "paragraph.",
+     "start": 218.739,
+     "end": 219.308
+    }
+   ]
+  },
+  {
+   "index": 87,
+   "para": 37,
+   "text": "And yes.",
+   "start": 219.717,
+   "end": 220.065,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "And",
+     "start": 219.717,
+     "end": 219.819
+    },
+    {
+     "word": "yes.",
+     "start": 219.86,
+     "end": 220.065
+    }
+   ]
+  },
+  {
+   "index": 88,
+   "para": 37,
+   "text": "I noticed.\"",
+   "start": 220.637,
+   "end": 221.189,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "I",
+     "start": 220.637,
+     "end": 220.699
+    },
+    {
+     "word": "noticed.\"",
+     "start": 220.76,
+     "end": 221.189
+    }
+   ]
+  },
+  {
+   "index": 89,
+   "para": 38,
+   "text": "You stop reading.",
+   "start": 221.818,
+   "end": 222.69,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 221.818,
+     "end": 221.98
+    },
+    {
+     "word": "stop",
+     "start": 222.02,
+     "end": 222.305
+    },
+    {
+     "word": "reading.",
+     "start": 222.365,
+     "end": 222.69
+    }
+   ]
+  },
+  {
+   "index": 90,
+   "para": 39,
+   "text": "He doesn't move closer.",
+   "start": 223.418,
+   "end": 224.532,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 223.418,
+     "end": 223.519
+    },
+    {
+     "word": "doesn't",
+     "start": 223.56,
+     "end": 223.864
+    },
+    {
+     "word": "move",
+     "start": 223.884,
+     "end": 224.066
+    },
+    {
+     "word": "closer.",
+     "start": 224.127,
+     "end": 224.532
+    }
+   ]
+  },
+  {
+   "index": 91,
+   "para": 39,
+   "text": "He just waits.",
+   "start": 225.04,
+   "end": 225.753,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 225.04,
+     "end": 225.142
+    },
+    {
+     "word": "just",
+     "start": 225.162,
+     "end": 225.366
+    },
+    {
+     "word": "waits.",
+     "start": 225.427,
+     "end": 225.753
+    }
+   ]
+  },
+  {
+   "index": 92,
+   "para": 39,
+   "text": "That's the thing about a man who can hear you.",
+   "start": 226.34,
+   "end": 228.337,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "That's",
+     "start": 226.34,
+     "end": 226.562
+    },
+    {
+     "word": "the",
+     "start": 226.623,
+     "end": 226.723
+    },
+    {
+     "word": "thing",
+     "start": 226.784,
+     "end": 226.986
+    },
+    {
+     "word": "about",
+     "start": 227.046,
+     "end": 227.268
+    },
+    {
+     "word": "a",
+     "start": 227.308,
+     "end": 227.329
+    },
+    {
+     "word": "man",
+     "start": 227.369,
+     "end": 227.551
+    },
+    {
+     "word": "who",
+     "start": 227.591,
+     "end": 227.712
+    },
+    {
+     "word": "can",
+     "start": 227.732,
+     "end": 227.894
+    },
+    {
+     "word": "hear",
+     "start": 227.954,
+     "end": 228.176
+    },
+    {
+     "word": "you.",
+     "start": 228.216,
+     "end": 228.337
+    }
+   ]
+  },
+  {
+   "index": 93,
+   "para": 39,
+   "text": "You never have to say it.",
+   "start": 228.803,
+   "end": 230.158,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 228.803,
+     "end": 228.965
+    },
+    {
+     "word": "never",
+     "start": 229.066,
+     "end": 229.329
+    },
+    {
+     "word": "have",
+     "start": 229.41,
+     "end": 229.592
+    },
+    {
+     "word": "to",
+     "start": 229.632,
+     "end": 229.713
+    },
+    {
+     "word": "say",
+     "start": 229.774,
+     "end": 229.997
+    },
+    {
+     "word": "it.",
+     "start": 230.077,
+     "end": 230.158
+    }
+   ]
+  },
+  {
+   "index": 94,
+   "para": 40,
+   "text": "He stops exactly where you were going to ask him to stop.",
+   "start": 230.544,
+   "end": 233.562,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 230.544,
+     "end": 230.644
+    },
+    {
+     "word": "stops",
+     "start": 230.725,
+     "end": 231.067
+    },
+    {
+     "word": "exactly",
+     "start": 231.208,
+     "end": 231.791
+    },
+    {
+     "word": "where",
+     "start": 231.852,
+     "end": 231.993
+    },
+    {
+     "word": "you",
+     "start": 232.013,
+     "end": 232.113
+    },
+    {
+     "word": "were",
+     "start": 232.134,
+     "end": 232.254
+    },
+    {
+     "word": "going",
+     "start": 232.295,
+     "end": 232.496
+    },
+    {
+     "word": "to",
+     "start": 232.536,
+     "end": 232.596
+    },
+    {
+     "word": "ask",
+     "start": 232.737,
+     "end": 232.898
+    },
+    {
+     "word": "him",
+     "start": 232.939,
+     "end": 233.039
+    },
+    {
+     "word": "to",
+     "start": 233.1,
+     "end": 233.18
+    },
+    {
+     "word": "stop.",
+     "start": 233.24,
+     "end": 233.562
+    }
+   ]
+  },
+  {
+   "index": 95,
+   "para": 40,
+   "text": "Then he waits for you to change your mind.",
+   "start": 233.987,
+   "end": 235.984,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Then",
+     "start": 233.987,
+     "end": 234.229
+    },
+    {
+     "word": "he",
+     "start": 234.471,
+     "end": 234.592
+    },
+    {
+     "word": "waits",
+     "start": 234.653,
+     "end": 234.874
+    },
+    {
+     "word": "for",
+     "start": 234.935,
+     "end": 235.036
+    },
+    {
+     "word": "you",
+     "start": 235.076,
+     "end": 235.177
+    },
+    {
+     "word": "to",
+     "start": 235.217,
+     "end": 235.278
+    },
+    {
+     "word": "change",
+     "start": 235.318,
+     "end": 235.56
+    },
+    {
+     "word": "your",
+     "start": 235.58,
+     "end": 235.701
+    },
+    {
+     "word": "mind.",
+     "start": 235.742,
+     "end": 235.984
+    }
+   ]
+  },
+  {
+   "index": 96,
+   "para": 41,
+   "text": "You do.",
+   "start": 236.733,
+   "end": 237.101,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 236.733,
+     "end": 236.876
+    },
+    {
+     "word": "do.",
+     "start": 236.897,
+     "end": 237.101
+    }
+   ]
+  },
+  {
+   "index": 97,
+   "para": 42,
+   "text": "He hears it.",
+   "start": 237.862,
+   "end": 238.647,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 237.862,
+     "end": 238.003
+    },
+    {
+     "word": "hears",
+     "start": 238.063,
+     "end": 238.406
+    },
+    {
+     "word": "it.",
+     "start": 238.527,
+     "end": 238.647
+    }
+   ]
+  },
+  {
+   "index": 98,
+   "para": 43,
+   "text": "Afterwards, in the dark, you ask about his eyes.",
+   "start": 239.471,
+   "end": 242.31,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Afterwards,",
+     "start": 239.471,
+     "end": 240.035
+    },
+    {
+     "word": "in",
+     "start": 240.296,
+     "end": 240.357
+    },
+    {
+     "word": "the",
+     "start": 240.397,
+     "end": 240.478
+    },
+    {
+     "word": "dark,",
+     "start": 240.518,
+     "end": 240.86
+    },
+    {
+     "word": "you",
+     "start": 241.182,
+     "end": 241.303
+    },
+    {
+     "word": "ask",
+     "start": 241.384,
+     "end": 241.565
+    },
+    {
+     "word": "about",
+     "start": 241.605,
+     "end": 241.807
+    },
+    {
+     "word": "his",
+     "start": 241.847,
+     "end": 241.948
+    },
+    {
+     "word": "eyes.",
+     "start": 242.129,
+     "end": 242.31
+    }
+   ]
+  },
+  {
+   "index": 99,
+   "para": 44,
+   "text": "\"They do that,\" he says, \"when you think about me.\"",
+   "start": 242.854,
+   "end": 245.433,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"They",
+     "start": 242.854,
+     "end": 243.035
+    },
+    {
+     "word": "do",
+     "start": 243.075,
+     "end": 243.216
+    },
+    {
+     "word": "that,\"",
+     "start": 243.257,
+     "end": 243.499
+    },
+    {
+     "word": "he",
+     "start": 243.72,
+     "end": 243.821
+    },
+    {
+     "word": "says,",
+     "start": 243.881,
+     "end": 244.143
+    },
+    {
+     "word": "\"when",
+     "start": 244.164,
+     "end": 244.647
+    },
+    {
+     "word": "you",
+     "start": 244.667,
+     "end": 244.788
+    },
+    {
+     "word": "think",
+     "start": 244.808,
+     "end": 244.97
+    },
+    {
+     "word": "about",
+     "start": 245.03,
+     "end": 245.252
+    },
+    {
+     "word": "me.\"",
+     "start": 245.292,
+     "end": 245.433
+    }
+   ]
+  },
+  {
+   "index": 100,
+   "para": 45,
+   "text": "\"So, constantly.\"",
+   "start": 245.998,
+   "end": 247.293,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"So,",
+     "start": 245.998,
+     "end": 246.342
+    },
+    {
+     "word": "constantly.\"",
+     "start": 246.645,
+     "end": 247.293
+    }
+   ]
+  },
+  {
+   "index": 101,
+   "para": 46,
+   "text": "\"So, constantly.\"",
+   "start": 247.74,
+   "end": 249.115,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"So,",
+     "start": 247.74,
+     "end": 248.124
+    },
+    {
+     "word": "constantly.\"",
+     "start": 248.407,
+     "end": 249.115
+    }
+   ]
+  },
+  {
+   "index": 102,
+   "para": 47,
+   "text": "Day seven, your voice cracks on the word \"morning.\"",
+   "start": 250.808,
+   "end": 254.609,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Day",
+     "start": 250.808,
+     "end": 251.029
+    },
+    {
+     "word": "seven,",
+     "start": 251.13,
+     "end": 251.572
+    },
+    {
+     "word": "your",
+     "start": 252.196,
+     "end": 252.377
+    },
+    {
+     "word": "voice",
+     "start": 252.437,
+     "end": 252.759
+    },
+    {
+     "word": "cracks",
+     "start": 252.879,
+     "end": 253.302
+    },
+    {
+     "word": "on",
+     "start": 253.422,
+     "end": 253.503
+    },
+    {
+     "word": "the",
+     "start": 253.523,
+     "end": 253.603
+    },
+    {
+     "word": "word",
+     "start": 253.664,
+     "end": 253.905
+    },
+    {
+     "word": "\"morning.\"",
+     "start": 253.925,
+     "end": 254.609
+    }
+   ]
+  },
+  {
+   "index": 103,
+   "para": 48,
+   "text": "Day eight, it rasps.",
+   "start": 255.353,
+   "end": 257.23,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Day",
+     "start": 255.353,
+     "end": 255.575
+    },
+    {
+     "word": "eight,",
+     "start": 255.676,
+     "end": 255.918
+    },
+    {
+     "word": "it",
+     "start": 256.483,
+     "end": 256.564
+    },
+    {
+     "word": "rasps.",
+     "start": 256.685,
+     "end": 257.23
+    }
+   ]
+  },
+  {
+   "index": 104,
+   "para": 48,
+   "text": "Your producer emails: love the new texture, very sultry, keep it.",
+   "start": 257.813,
+   "end": 262.475,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Your",
+     "start": 257.813,
+     "end": 257.954
+    },
+    {
+     "word": "producer",
+     "start": 257.974,
+     "end": 258.416
+    },
+    {
+     "word": "emails:",
+     "start": 258.496,
+     "end": 258.898
+    },
+    {
+     "word": "love",
+     "start": 259.481,
+     "end": 259.742
+    },
+    {
+     "word": "the",
+     "start": 259.782,
+     "end": 259.883
+    },
+    {
+     "word": "new",
+     "start": 259.903,
+     "end": 260.023
+    },
+    {
+     "word": "texture,",
+     "start": 260.064,
+     "end": 260.566
+    },
+    {
+     "word": "very",
+     "start": 260.928,
+     "end": 261.229
+    },
+    {
+     "word": "sultry,",
+     "start": 261.309,
+     "end": 261.792
+    },
+    {
+     "word": "keep",
+     "start": 262.093,
+     "end": 262.334
+    },
+    {
+     "word": "it.",
+     "start": 262.415,
+     "end": 262.475
+    }
+   ]
+  },
+  {
+   "index": 105,
+   "para": 49,
+   "text": "Day nine, honey, steam, and twenty hours of total silence.",
+   "start": 262.977,
+   "end": 267.919,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Day",
+     "start": 262.977,
+     "end": 263.178
+    },
+    {
+     "word": "nine,",
+     "start": 263.238,
+     "end": 263.58
+    },
+    {
+     "word": "honey,",
+     "start": 264.122,
+     "end": 264.464
+    },
+    {
+     "word": "steam,",
+     "start": 264.865,
+     "end": 265.307
+    },
+    {
+     "word": "and",
+     "start": 265.609,
+     "end": 265.709
+    },
+    {
+     "word": "twenty",
+     "start": 265.85,
+     "end": 266.211
+    },
+    {
+     "word": "hours",
+     "start": 266.272,
+     "end": 266.673
+    },
+    {
+     "word": "of",
+     "start": 266.754,
+     "end": 266.834
+    },
+    {
+     "word": "total",
+     "start": 266.975,
+     "end": 267.356
+    },
+    {
+     "word": "silence.",
+     "start": 267.417,
+     "end": 267.919
+    }
+   ]
+  },
+  {
+   "index": 106,
+   "para": 49,
+   "text": "Nothing helps.",
+   "start": 268.665,
+   "end": 269.417,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Nothing",
+     "start": 268.665,
+     "end": 269.011
+    },
+    {
+     "word": "helps.",
+     "start": 269.072,
+     "end": 269.417
+    }
+   ]
+  },
+  {
+   "index": 107,
+   "para": 50,
+   "text": "Day ten, you can only whisper.",
+   "start": 270.044,
+   "end": 272.322,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Day",
+     "start": 270.044,
+     "end": 270.246
+    },
+    {
+     "word": "ten,",
+     "start": 270.286,
+     "end": 270.649
+    },
+    {
+     "word": "you",
+     "start": 271.092,
+     "end": 271.213
+    },
+    {
+     "word": "can",
+     "start": 271.253,
+     "end": 271.415
+    },
+    {
+     "word": "only",
+     "start": 271.556,
+     "end": 271.798
+    },
+    {
+     "word": "whisper.",
+     "start": 271.899,
+     "end": 272.322
+    }
+   ]
+  },
+  {
+   "index": 108,
+   "para": 51,
+   "text": "Your sister calls.",
+   "start": 272.928,
+   "end": 273.821,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Your",
+     "start": 272.928,
+     "end": 273.07
+    },
+    {
+     "word": "sister",
+     "start": 273.11,
+     "end": 273.435
+    },
+    {
+     "word": "calls.",
+     "start": 273.496,
+     "end": 273.821
+    }
+   ]
+  },
+  {
+   "index": 109,
+   "para": 51,
+   "text": "You let it ring.",
+   "start": 274.389,
+   "end": 275.101,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 274.389,
+     "end": 274.552
+    },
+    {
+     "word": "let",
+     "start": 274.592,
+     "end": 274.694
+    },
+    {
+     "word": "it",
+     "start": 274.755,
+     "end": 274.816
+    },
+    {
+     "word": "ring.",
+     "start": 274.898,
+     "end": 275.101
+    }
+   ]
+  },
+  {
+   "index": 110,
+   "para": 51,
+   "text": "Talking hurts, and he's right there, already knowing.",
+   "start": 275.64,
+   "end": 279.059,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Talking",
+     "start": 275.64,
+     "end": 276.063
+    },
+    {
+     "word": "hurts,",
+     "start": 276.183,
+     "end": 276.565
+    },
+    {
+     "word": "and",
+     "start": 276.927,
+     "end": 277.008
+    },
+    {
+     "word": "he's",
+     "start": 277.048,
+     "end": 277.209
+    },
+    {
+     "word": "right",
+     "start": 277.329,
+     "end": 277.551
+    },
+    {
+     "word": "there,",
+     "start": 277.611,
+     "end": 277.933
+    },
+    {
+     "word": "already",
+     "start": 278.274,
+     "end": 278.636
+    },
+    {
+     "word": "knowing.",
+     "start": 278.697,
+     "end": 279.059
+    }
+   ]
+  },
+  {
+   "index": 111,
+   "para": 52,
+   "text": "You stop thinking \"please, someone listen\" before you record.",
+   "start": 279.481,
+   "end": 283.46,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 279.481,
+     "end": 279.622
+    },
+    {
+     "word": "stop",
+     "start": 279.662,
+     "end": 279.923
+    },
+    {
+     "word": "thinking",
+     "start": 279.963,
+     "end": 280.345
+    },
+    {
+     "word": "\"please,",
+     "start": 280.365,
+     "end": 281.169
+    },
+    {
+     "word": "someone",
+     "start": 281.39,
+     "end": 281.812
+    },
+    {
+     "word": "listen\"",
+     "start": 281.872,
+     "end": 282.315
+    },
+    {
+     "word": "before",
+     "start": 282.515,
+     "end": 282.837
+    },
+    {
+     "word": "you",
+     "start": 282.857,
+     "end": 282.978
+    },
+    {
+     "word": "record.",
+     "start": 283.038,
+     "end": 283.46
+    }
+   ]
+  },
+  {
+   "index": 112,
+   "para": 52,
+   "text": "Someone always is.",
+   "start": 283.944,
+   "end": 284.999,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Someone",
+     "start": 283.944,
+     "end": 284.309
+    },
+    {
+     "word": "always",
+     "start": 284.39,
+     "end": 284.715
+    },
+    {
+     "word": "is.",
+     "start": 284.857,
+     "end": 284.999
+    }
+   ]
+  },
+  {
+   "index": 113,
+   "para": 53,
+   "text": "And the quieter you get, the more he hears.",
+   "start": 285.484,
+   "end": 287.899,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "And",
+     "start": 285.484,
+     "end": 285.584
+    },
+    {
+     "word": "the",
+     "start": 285.604,
+     "end": 285.685
+    },
+    {
+     "word": "quieter",
+     "start": 285.745,
+     "end": 286.208
+    },
+    {
+     "word": "you",
+     "start": 286.249,
+     "end": 286.41
+    },
+    {
+     "word": "get,",
+     "start": 286.43,
+     "end": 286.692
+    },
+    {
+     "word": "the",
+     "start": 287.054,
+     "end": 287.155
+    },
+    {
+     "word": "more",
+     "start": 287.195,
+     "end": 287.416
+    },
+    {
+     "word": "he",
+     "start": 287.477,
+     "end": 287.618
+    },
+    {
+     "word": "hears.",
+     "start": 287.658,
+     "end": 287.899
+    }
+   ]
+  },
+  {
+   "index": 114,
+   "para": 53,
+   "text": "He answers questions before you've finished thinking them.",
+   "start": 288.565,
+   "end": 291.061,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 288.565,
+     "end": 288.665
+    },
+    {
+     "word": "answers",
+     "start": 288.766,
+     "end": 289.048
+    },
+    {
+     "word": "questions",
+     "start": 289.128,
+     "end": 289.612
+    },
+    {
+     "word": "before",
+     "start": 289.672,
+     "end": 289.954
+    },
+    {
+     "word": "you've",
+     "start": 289.994,
+     "end": 290.155
+    },
+    {
+     "word": "finished",
+     "start": 290.175,
+     "end": 290.497
+    },
+    {
+     "word": "thinking",
+     "start": 290.558,
+     "end": 290.88
+    },
+    {
+     "word": "them.",
+     "start": 290.92,
+     "end": 291.061
+    }
+   ]
+  },
+  {
+   "index": 115,
+   "para": 53,
+   "text": "He laughs at jokes you haven't decided to make.",
+   "start": 291.505,
+   "end": 293.702,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 291.505,
+     "end": 291.606
+    },
+    {
+     "word": "laughs",
+     "start": 291.666,
+     "end": 291.928
+    },
+    {
+     "word": "at",
+     "start": 291.989,
+     "end": 292.069
+    },
+    {
+     "word": "jokes",
+     "start": 292.13,
+     "end": 292.452
+    },
+    {
+     "word": "you",
+     "start": 292.492,
+     "end": 292.593
+    },
+    {
+     "word": "haven't",
+     "start": 292.634,
+     "end": 292.875
+    },
+    {
+     "word": "decided",
+     "start": 292.896,
+     "end": 293.299
+    },
+    {
+     "word": "to",
+     "start": 293.339,
+     "end": 293.42
+    },
+    {
+     "word": "make.",
+     "start": 293.46,
+     "end": 293.702
+    }
+   ]
+  },
+  {
+   "index": 116,
+   "para": 54,
+   "text": "You realize you haven't said a single word out loud in forty hours.",
+   "start": 294.125,
+   "end": 298.324,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 294.125,
+     "end": 294.266
+    },
+    {
+     "word": "realize",
+     "start": 294.306,
+     "end": 294.788
+    },
+    {
+     "word": "you",
+     "start": 294.848,
+     "end": 294.989
+    },
+    {
+     "word": "haven't",
+     "start": 295.029,
+     "end": 295.351
+    },
+    {
+     "word": "said",
+     "start": 295.391,
+     "end": 295.592
+    },
+    {
+     "word": "a",
+     "start": 295.672,
+     "end": 295.712
+    },
+    {
+     "word": "single",
+     "start": 295.873,
+     "end": 296.255
+    },
+    {
+     "word": "word",
+     "start": 296.335,
+     "end": 296.556
+    },
+    {
+     "word": "out",
+     "start": 296.656,
+     "end": 296.757
+    },
+    {
+     "word": "loud",
+     "start": 296.817,
+     "end": 297.139
+    },
+    {
+     "word": "in",
+     "start": 297.259,
+     "end": 297.339
+    },
+    {
+     "word": "forty",
+     "start": 297.52,
+     "end": 297.862
+    },
+    {
+     "word": "hours.",
+     "start": 297.922,
+     "end": 298.324
+    }
+   ]
+  },
+  {
+   "index": 117,
+   "para": 54,
+   "text": "You haven't needed to.",
+   "start": 298.949,
+   "end": 299.981,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 298.949,
+     "end": 299.091
+    },
+    {
+     "word": "haven't",
+     "start": 299.151,
+     "end": 299.455
+    },
+    {
+     "word": "needed",
+     "start": 299.556,
+     "end": 299.859
+    },
+    {
+     "word": "to.",
+     "start": 299.88,
+     "end": 299.981
+    }
+   ]
+  },
+  {
+   "index": 118,
+   "para": 55,
+   "text": "Here's another real one.",
+   "start": 300.85,
+   "end": 301.883,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Here's",
+     "start": 300.85,
+     "end": 301.073
+    },
+    {
+     "word": "another",
+     "start": 301.113,
+     "end": 301.417
+    },
+    {
+     "word": "real",
+     "start": 301.478,
+     "end": 301.66
+    },
+    {
+     "word": "one.",
+     "start": 301.782,
+     "end": 301.883
+    }
+   ]
+  },
+  {
+   "index": 119,
+   "para": 55,
+   "text": "In the sixteen hundreds, a spell book called the Lesser Key of Solomon listed seventy-two demons, each with a name and a seal.",
+   "start": 302.348,
+   "end": 309.835,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "In",
+     "start": 302.348,
+     "end": 302.408
+    },
+    {
+     "word": "the",
+     "start": 302.448,
+     "end": 302.528
+    },
+    {
+     "word": "sixteen",
+     "start": 302.568,
+     "end": 302.989
+    },
+    {
+     "word": "hundreds,",
+     "start": 303.029,
+     "end": 303.489
+    },
+    {
+     "word": "a",
+     "start": 303.689,
+     "end": 303.729
+    },
+    {
+     "word": "spell",
+     "start": 303.829,
+     "end": 304.11
+    },
+    {
+     "word": "book",
+     "start": 304.15,
+     "end": 304.35
+    },
+    {
+     "word": "called",
+     "start": 304.43,
+     "end": 304.65
+    },
+    {
+     "word": "the",
+     "start": 304.67,
+     "end": 304.77
+    },
+    {
+     "word": "Lesser",
+     "start": 304.83,
+     "end": 305.171
+    },
+    {
+     "word": "Key",
+     "start": 305.211,
+     "end": 305.411
+    },
+    {
+     "word": "of",
+     "start": 305.451,
+     "end": 305.511
+    },
+    {
+     "word": "Solomon",
+     "start": 305.591,
+     "end": 306.071
+    },
+    {
+     "word": "listed",
+     "start": 306.152,
+     "end": 306.512
+    },
+    {
+     "word": "seventy-two",
+     "start": 306.632,
+     "end": 307.313
+    },
+    {
+     "word": "demons,",
+     "start": 307.393,
+     "end": 307.853
+    },
+    {
+     "word": "each",
+     "start": 308.273,
+     "end": 308.474
+    },
+    {
+     "word": "with",
+     "start": 308.554,
+     "end": 308.714
+    },
+    {
+     "word": "a",
+     "start": 308.754,
+     "end": 308.794
+    },
+    {
+     "word": "name",
+     "start": 308.894,
+     "end": 309.154
+    },
+    {
+     "word": "and",
+     "start": 309.314,
+     "end": 309.414
+    },
+    {
+     "word": "a",
+     "start": 309.454,
+     "end": 309.474
+    },
+    {
+     "word": "seal.",
+     "start": 309.574,
+     "end": 309.835
+    }
+   ]
+  },
+  {
+   "index": 120,
+   "para": 55,
+   "text": "The idea was simple.",
+   "start": 310.338,
+   "end": 311.352,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "The",
+     "start": 310.338,
+     "end": 310.419
+    },
+    {
+     "word": "idea",
+     "start": 310.501,
+     "end": 310.764
+    },
+    {
+     "word": "was",
+     "start": 310.805,
+     "end": 310.926
+    },
+    {
+     "word": "simple.",
+     "start": 310.987,
+     "end": 311.352
+    }
+   ]
+  },
+  {
+   "index": 121,
+   "para": 55,
+   "text": "Know a demon's name, and you have power over him.",
+   "start": 311.859,
+   "end": 314.337,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Know",
+     "start": 311.859,
+     "end": 312.02
+    },
+    {
+     "word": "a",
+     "start": 312.08,
+     "end": 312.101
+    },
+    {
+     "word": "demon's",
+     "start": 312.141,
+     "end": 312.483
+    },
+    {
+     "word": "name,",
+     "start": 312.564,
+     "end": 312.846
+    },
+    {
+     "word": "and",
+     "start": 313.108,
+     "end": 313.189
+    },
+    {
+     "word": "you",
+     "start": 313.229,
+     "end": 313.33
+    },
+    {
+     "word": "have",
+     "start": 313.35,
+     "end": 313.491
+    },
+    {
+     "word": "power",
+     "start": 313.551,
+     "end": 313.874
+    },
+    {
+     "word": "over",
+     "start": 313.954,
+     "end": 314.136
+    },
+    {
+     "word": "him.",
+     "start": 314.196,
+     "end": 314.337
+    }
+   ]
+  },
+  {
+   "index": 122,
+   "para": 56,
+   "text": "Day eleven.",
+   "start": 314.881,
+   "end": 315.526,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Day",
+     "start": 314.881,
+     "end": 315.083
+    },
+    {
+     "word": "eleven.",
+     "start": 315.204,
+     "end": 315.526
+    }
+   ]
+  },
+  {
+   "index": 123,
+   "para": 56,
+   "text": "The book is due at noon tomorrow.",
+   "start": 316.083,
+   "end": 317.76,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "The",
+     "start": 316.083,
+     "end": 316.184
+    },
+    {
+     "word": "book",
+     "start": 316.205,
+     "end": 316.366
+    },
+    {
+     "word": "is",
+     "start": 316.427,
+     "end": 316.507
+    },
+    {
+     "word": "due",
+     "start": 316.568,
+     "end": 316.75
+    },
+    {
+     "word": "at",
+     "start": 316.81,
+     "end": 316.891
+    },
+    {
+     "word": "noon",
+     "start": 316.992,
+     "end": 317.235
+    },
+    {
+     "word": "tomorrow.",
+     "start": 317.275,
+     "end": 317.76
+    }
+   ]
+  },
+  {
+   "index": 124,
+   "para": 56,
+   "text": "Nine chapters left.",
+   "start": 318.246,
+   "end": 319.341,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Nine",
+     "start": 318.246,
+     "end": 318.489
+    },
+    {
+     "word": "chapters",
+     "start": 318.55,
+     "end": 318.976
+    },
+    {
+     "word": "left.",
+     "start": 319.037,
+     "end": 319.341
+    }
+   ]
+  },
+  {
+   "index": 125,
+   "para": 56,
+   "text": "No voice.",
+   "start": 319.929,
+   "end": 320.48,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "No",
+     "start": 319.929,
+     "end": 320.092
+    },
+    {
+     "word": "voice.",
+     "start": 320.153,
+     "end": 320.48
+    }
+   ]
+  },
+  {
+   "index": 126,
+   "para": 57,
+   "text": "At three a.m., you sit in the dark booth and think the question.",
+   "start": 321.046,
+   "end": 324.387,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "At",
+     "start": 321.046,
+     "end": 321.127
+    },
+    {
+     "word": "three",
+     "start": 321.187,
+     "end": 321.429
+    },
+    {
+     "word": "a.m.,",
+     "start": 321.489,
+     "end": 321.831
+    },
+    {
+     "word": "you",
+     "start": 321.972,
+     "end": 322.113
+    },
+    {
+     "word": "sit",
+     "start": 322.193,
+     "end": 322.374
+    },
+    {
+     "word": "in",
+     "start": 322.415,
+     "end": 322.475
+    },
+    {
+     "word": "the",
+     "start": 322.515,
+     "end": 322.596
+    },
+    {
+     "word": "dark",
+     "start": 322.656,
+     "end": 322.918
+    },
+    {
+     "word": "booth",
+     "start": 322.978,
+     "end": 323.28
+    },
+    {
+     "word": "and",
+     "start": 323.36,
+     "end": 323.461
+    },
+    {
+     "word": "think",
+     "start": 323.562,
+     "end": 323.783
+    },
+    {
+     "word": "the",
+     "start": 323.843,
+     "end": 323.924
+    },
+    {
+     "word": "question.",
+     "start": 323.964,
+     "end": 324.387
+    }
+   ]
+  },
+  {
+   "index": 127,
+   "para": 57,
+   "text": "What is your real name?",
+   "start": 325.032,
+   "end": 326.506,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "What",
+     "start": 325.032,
+     "end": 325.254
+    },
+    {
+     "word": "is",
+     "start": 325.395,
+     "end": 325.476
+    },
+    {
+     "word": "your",
+     "start": 325.516,
+     "end": 325.718
+    },
+    {
+     "word": "real",
+     "start": 325.84,
+     "end": 326.123
+    },
+    {
+     "word": "name?",
+     "start": 326.203,
+     "end": 326.506
+    }
+   ]
+  },
+  {
+   "index": 128,
+   "para": 58,
+   "text": "And because he can't lie, he tells you.",
+   "start": 327.012,
+   "end": 329.228,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "And",
+     "start": 327.012,
+     "end": 327.113
+    },
+    {
+     "word": "because",
+     "start": 327.133,
+     "end": 327.455
+    },
+    {
+     "word": "he",
+     "start": 327.495,
+     "end": 327.576
+    },
+    {
+     "word": "can't",
+     "start": 327.616,
+     "end": 327.858
+    },
+    {
+     "word": "lie,",
+     "start": 327.918,
+     "end": 328.201
+    },
+    {
+     "word": "he",
+     "start": 328.624,
+     "end": 328.724
+    },
+    {
+     "word": "tells",
+     "start": 328.785,
+     "end": 329.027
+    },
+    {
+     "word": "you.",
+     "start": 329.087,
+     "end": 329.228
+    }
+   ]
+  },
+  {
+   "index": 129,
+   "para": 58,
+   "text": "Through the wall.",
+   "start": 329.754,
+   "end": 330.486,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Through",
+     "start": 329.754,
+     "end": 330.019
+    },
+    {
+     "word": "the",
+     "start": 330.059,
+     "end": 330.161
+    },
+    {
+     "word": "wall.",
+     "start": 330.202,
+     "end": 330.486
+    }
+   ]
+  },
+  {
+   "index": 130,
+   "para": 58,
+   "text": "Every syllable.",
+   "start": 331.195,
+   "end": 332.047,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Every",
+     "start": 331.195,
+     "end": 331.499
+    },
+    {
+     "word": "syllable.",
+     "start": 331.58,
+     "end": 332.047
+    }
+   ]
+  },
+  {
+   "index": 131,
+   "para": 59,
+   "text": "You open your mouth to say it.",
+   "start": 332.574,
+   "end": 334.009,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 332.574,
+     "end": 332.715
+    },
+    {
+     "word": "open",
+     "start": 332.796,
+     "end": 333.018
+    },
+    {
+     "word": "your",
+     "start": 333.039,
+     "end": 333.18
+    },
+    {
+     "word": "mouth",
+     "start": 333.221,
+     "end": 333.443
+    },
+    {
+     "word": "to",
+     "start": 333.504,
+     "end": 333.605
+    },
+    {
+     "word": "say",
+     "start": 333.686,
+     "end": 333.928
+    },
+    {
+     "word": "it.",
+     "start": 333.948,
+     "end": 334.009
+    }
+   ]
+  },
+  {
+   "index": 132,
+   "para": 60,
+   "text": "Nothing comes out.",
+   "start": 335.116,
+   "end": 335.948,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Nothing",
+     "start": 335.116,
+     "end": 335.42
+    },
+    {
+     "word": "comes",
+     "start": 335.461,
+     "end": 335.684
+    },
+    {
+     "word": "out.",
+     "start": 335.826,
+     "end": 335.948
+    }
+   ]
+  },
+  {
+   "index": 133,
+   "para": 60,
+   "text": "Not a whisper.",
+   "start": 336.576,
+   "end": 337.288,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Not",
+     "start": 336.576,
+     "end": 336.739
+    },
+    {
+     "word": "a",
+     "start": 336.759,
+     "end": 336.8
+    },
+    {
+     "word": "whisper.",
+     "start": 336.881,
+     "end": 337.288
+    }
+   ]
+  },
+  {
+   "index": 134,
+   "para": 60,
+   "text": "Not a breath of a word.",
+   "start": 337.776,
+   "end": 339.05,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Not",
+     "start": 337.776,
+     "end": 337.917
+    },
+    {
+     "word": "a",
+     "start": 337.958,
+     "end": 337.978
+    },
+    {
+     "word": "breath",
+     "start": 338.099,
+     "end": 338.423
+    },
+    {
+     "word": "of",
+     "start": 338.524,
+     "end": 338.605
+    },
+    {
+     "word": "a",
+     "start": 338.646,
+     "end": 338.686
+    },
+    {
+     "word": "word.",
+     "start": 338.747,
+     "end": 339.05
+    }
+   ]
+  },
+  {
+   "index": 135,
+   "para": 61,
+   "text": "You think it.",
+   "start": 339.577,
+   "end": 340.269,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 339.577,
+     "end": 339.761
+    },
+    {
+     "word": "think",
+     "start": 339.822,
+     "end": 340.106
+    },
+    {
+     "word": "it.",
+     "start": 340.188,
+     "end": 340.269
+    }
+   ]
+  },
+  {
+   "index": 136,
+   "para": 61,
+   "text": "You scream it, inside, over and over.",
+   "start": 340.715,
+   "end": 343.813,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 340.715,
+     "end": 340.896
+    },
+    {
+     "word": "scream",
+     "start": 340.997,
+     "end": 341.48
+    },
+    {
+     "word": "it,",
+     "start": 341.56,
+     "end": 341.641
+    },
+    {
+     "word": "inside,",
+     "start": 342.003,
+     "end": 342.566
+    },
+    {
+     "word": "over",
+     "start": 342.968,
+     "end": 343.21
+    },
+    {
+     "word": "and",
+     "start": 343.31,
+     "end": 343.411
+    },
+    {
+     "word": "over.",
+     "start": 343.592,
+     "end": 343.813
+    }
+   ]
+  },
+  {
+   "index": 137,
+   "para": 61,
+   "text": "But names only work out loud.",
+   "start": 344.317,
+   "end": 346.053,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "But",
+     "start": 344.317,
+     "end": 344.438
+    },
+    {
+     "word": "names",
+     "start": 344.539,
+     "end": 344.842
+    },
+    {
+     "word": "only",
+     "start": 345.003,
+     "end": 345.225
+    },
+    {
+     "word": "work",
+     "start": 345.286,
+     "end": 345.508
+    },
+    {
+     "word": "out",
+     "start": 345.588,
+     "end": 345.689
+    },
+    {
+     "word": "loud.",
+     "start": 345.75,
+     "end": 346.053
+    }
+   ]
+  },
+  {
+   "index": 138,
+   "para": 62,
+   "text": "So you think the other question.",
+   "start": 346.518,
+   "end": 347.893,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "So",
+     "start": 346.518,
+     "end": 346.639
+    },
+    {
+     "word": "you",
+     "start": 346.659,
+     "end": 346.781
+    },
+    {
+     "word": "think",
+     "start": 346.801,
+     "end": 346.983
+    },
+    {
+     "word": "the",
+     "start": 347.023,
+     "end": 347.124
+    },
+    {
+     "word": "other",
+     "start": 347.205,
+     "end": 347.387
+    },
+    {
+     "word": "question.",
+     "start": 347.448,
+     "end": 347.893
+    }
+   ]
+  },
+  {
+   "index": 139,
+   "para": 62,
+   "text": "The right one.",
+   "start": 348.261,
+   "end": 348.851,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "The",
+     "start": 348.261,
+     "end": 348.362
+    },
+    {
+     "word": "right",
+     "start": 348.424,
+     "end": 348.607
+    },
+    {
+     "word": "one.",
+     "start": 348.75,
+     "end": 348.851
+    }
+   ]
+  },
+  {
+   "index": 140,
+   "para": 62,
+   "text": "Why only my thoughts?",
+   "start": 349.356,
+   "end": 350.751,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Why",
+     "start": 349.356,
+     "end": 349.619
+    },
+    {
+     "word": "only",
+     "start": 349.801,
+     "end": 350.003
+    },
+    {
+     "word": "my",
+     "start": 350.064,
+     "end": 350.205
+    },
+    {
+     "word": "thoughts?",
+     "start": 350.306,
+     "end": 350.751
+    }
+   ]
+  },
+  {
+   "index": 141,
+   "para": 62,
+   "text": "Why me?",
+   "start": 351.32,
+   "end": 351.829,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Why",
+     "start": 351.32,
+     "end": 351.544
+    },
+    {
+     "word": "me?",
+     "start": 351.666,
+     "end": 351.829
+    }
+   ]
+  },
+  {
+   "index": 142,
+   "para": 63,
+   "text": "The door of 6B opens.",
+   "start": 352.519,
+   "end": 354.196,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "The",
+     "start": 352.519,
+     "end": 352.62
+    },
+    {
+     "word": "door",
+     "start": 352.66,
+     "end": 352.903
+    },
+    {
+     "word": "of",
+     "start": 352.983,
+     "end": 353.064
+    },
+    {
+     "word": "6B",
+     "start": 353.286,
+     "end": 353.69
+    },
+    {
+     "word": "opens.",
+     "start": 353.812,
+     "end": 354.196
+    }
+   ]
+  },
+  {
+   "index": 143,
+   "para": 63,
+   "text": "Then yours.",
+   "start": 354.703,
+   "end": 355.254,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Then",
+     "start": 354.703,
+     "end": 354.866
+    },
+    {
+     "word": "yours.",
+     "start": 354.907,
+     "end": 355.254
+    }
+   ]
+  },
+  {
+   "index": 144,
+   "para": 64,
+   "text": "He kneels in front of the booth, under the red On Air light.",
+   "start": 355.801,
+   "end": 358.84,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 355.801,
+     "end": 355.901
+    },
+    {
+     "word": "kneels",
+     "start": 355.962,
+     "end": 356.243
+    },
+    {
+     "word": "in",
+     "start": 356.304,
+     "end": 356.364
+    },
+    {
+     "word": "front",
+     "start": 356.405,
+     "end": 356.586
+    },
+    {
+     "word": "of",
+     "start": 356.606,
+     "end": 356.666
+    },
+    {
+     "word": "the",
+     "start": 356.706,
+     "end": 356.787
+    },
+    {
+     "word": "booth,",
+     "start": 356.827,
+     "end": 357.129
+    },
+    {
+     "word": "under",
+     "start": 357.512,
+     "end": 357.693
+    },
+    {
+     "word": "the",
+     "start": 357.733,
+     "end": 357.834
+    },
+    {
+     "word": "red",
+     "start": 357.894,
+     "end": 358.096
+    },
+    {
+     "word": "On",
+     "start": 358.236,
+     "end": 358.357
+    },
+    {
+     "word": "Air",
+     "start": 358.438,
+     "end": 358.559
+    },
+    {
+     "word": "light.",
+     "start": 358.599,
+     "end": 358.84
+    }
+   ]
+  },
+  {
+   "index": 145,
+   "para": 65,
+   "text": "\"Aquinas was right,\" he says.",
+   "start": 359.285,
+   "end": 360.961,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Aquinas",
+     "start": 359.285,
+     "end": 359.77
+    },
+    {
+     "word": "was",
+     "start": 359.79,
+     "end": 359.911
+    },
+    {
+     "word": "right,\"",
+     "start": 359.992,
+     "end": 360.275
+    },
+    {
+     "word": "he",
+     "start": 360.578,
+     "end": 360.679
+    },
+    {
+     "word": "says.",
+     "start": 360.719,
+     "end": 360.961
+    }
+   ]
+  },
+  {
+   "index": 146,
+   "para": 65,
+   "text": "\"I can't read minds.",
+   "start": 361.548,
+   "end": 362.522,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"I",
+     "start": 361.548,
+     "end": 361.63
+    },
+    {
+     "word": "can't",
+     "start": 361.67,
+     "end": 361.934
+    },
+    {
+     "word": "read",
+     "start": 361.974,
+     "end": 362.137
+    },
+    {
+     "word": "minds.",
+     "start": 362.177,
+     "end": 362.522
+    }
+   ]
+  },
+  {
+   "index": 147,
+   "para": 65,
+   "text": "I never could.",
+   "start": 362.93,
+   "end": 363.541,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "I",
+     "start": 362.93,
+     "end": 362.992
+    },
+    {
+     "word": "never",
+     "start": 363.053,
+     "end": 363.236
+    },
+    {
+     "word": "could.",
+     "start": 363.297,
+     "end": 363.541
+    }
+   ]
+  },
+  {
+   "index": 148,
+   "para": 65,
+   "text": "I can only hear what's said to me.\"",
+   "start": 364.049,
+   "end": 365.726,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "I",
+     "start": 364.049,
+     "end": 364.09
+    },
+    {
+     "word": "can",
+     "start": 364.13,
+     "end": 364.292
+    },
+    {
+     "word": "only",
+     "start": 364.413,
+     "end": 364.635
+    },
+    {
+     "word": "hear",
+     "start": 364.696,
+     "end": 364.898
+    },
+    {
+     "word": "what's",
+     "start": 364.959,
+     "end": 365.14
+    },
+    {
+     "word": "said",
+     "start": 365.201,
+     "end": 365.423
+    },
+    {
+     "word": "to",
+     "start": 365.464,
+     "end": 365.544
+    },
+    {
+     "word": "me.\"",
+     "start": 365.585,
+     "end": 365.726
+    }
+   ]
+  },
+  {
+   "index": 149,
+   "para": 66,
+   "text": "\"And for three years, every night, before you pressed record, you said the same thing.",
+   "start": 366.189,
+   "end": 371.334,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"And",
+     "start": 366.189,
+     "end": 366.309
+    },
+    {
+     "word": "for",
+     "start": 366.349,
+     "end": 366.489
+    },
+    {
+     "word": "three",
+     "start": 366.61,
+     "end": 366.91
+    },
+    {
+     "word": "years,",
+     "start": 366.97,
+     "end": 367.37
+    },
+    {
+     "word": "every",
+     "start": 367.771,
+     "end": 368.031
+    },
+    {
+     "word": "night,",
+     "start": 368.091,
+     "end": 368.371
+    },
+    {
+     "word": "before",
+     "start": 368.471,
+     "end": 368.832
+    },
+    {
+     "word": "you",
+     "start": 368.852,
+     "end": 368.972
+    },
+    {
+     "word": "pressed",
+     "start": 369.012,
+     "end": 369.272
+    },
+    {
+     "word": "record,",
+     "start": 369.312,
+     "end": 369.772
+    },
+    {
+     "word": "you",
+     "start": 370.113,
+     "end": 370.253
+    },
+    {
+     "word": "said",
+     "start": 370.293,
+     "end": 370.433
+    },
+    {
+     "word": "the",
+     "start": 370.473,
+     "end": 370.593
+    },
+    {
+     "word": "same",
+     "start": 370.673,
+     "end": 370.953
+    },
+    {
+     "word": "thing.",
+     "start": 371.054,
+     "end": 371.334
+    }
+   ]
+  },
+  {
+   "index": 150,
+   "para": 66,
+   "text": "To the dark.",
+   "start": 371.859,
+   "end": 372.531,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "To",
+     "start": 371.859,
+     "end": 371.981
+    },
+    {
+     "word": "the",
+     "start": 372.002,
+     "end": 372.083
+    },
+    {
+     "word": "dark.",
+     "start": 372.164,
+     "end": 372.531
+    }
+   ]
+  },
+  {
+   "index": 151,
+   "para": 66,
+   "text": "To anyone.",
+   "start": 372.9,
+   "end": 373.612,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "To",
+     "start": 372.9,
+     "end": 373.002
+    },
+    {
+     "word": "anyone.",
+     "start": 373.164,
+     "end": 373.612
+    }
+   ]
+  },
+  {
+   "index": 152,
+   "para": 66,
+   "text": "Please.",
+   "start": 374.142,
+   "end": 374.591,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Please.",
+     "start": 374.142,
+     "end": 374.591
+    }
+   ]
+  },
+  {
+   "index": 153,
+   "para": 66,
+   "text": "Someone actually listen to me.\"",
+   "start": 375.119,
+   "end": 376.876,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Someone",
+     "start": 375.119,
+     "end": 375.523
+    },
+    {
+     "word": "actually",
+     "start": 375.725,
+     "end": 376.129
+    },
+    {
+     "word": "listen",
+     "start": 376.209,
+     "end": 376.573
+    },
+    {
+     "word": "to",
+     "start": 376.613,
+     "end": 376.674
+    },
+    {
+     "word": "me.\"",
+     "start": 376.734,
+     "end": 376.876
+    }
+   ]
+  },
+  {
+   "index": 154,
+   "para": 67,
+   "text": "He takes your hand.",
+   "start": 377.362,
+   "end": 378.215,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "He",
+     "start": 377.362,
+     "end": 377.464
+    },
+    {
+     "word": "takes",
+     "start": 377.504,
+     "end": 377.728
+    },
+    {
+     "word": "your",
+     "start": 377.768,
+     "end": 377.91
+    },
+    {
+     "word": "hand.",
+     "start": 377.951,
+     "end": 378.215
+    }
+   ]
+  },
+  {
+   "index": 155,
+   "para": 68,
+   "text": "\"I'm someone.\"",
+   "start": 378.742,
+   "end": 379.636,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"I'm",
+     "start": 378.742,
+     "end": 378.985
+    },
+    {
+     "word": "someone.\"",
+     "start": 379.107,
+     "end": 379.636
+    }
+   ]
+  },
+  {
+   "index": 156,
+   "para": 69,
+   "text": "His eyes are red now.",
+   "start": 380.123,
+   "end": 381.257,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "His",
+     "start": 380.123,
+     "end": 380.265
+    },
+    {
+     "word": "eyes",
+     "start": 380.427,
+     "end": 380.569
+    },
+    {
+     "word": "are",
+     "start": 380.629,
+     "end": 380.73
+    },
+    {
+     "word": "red",
+     "start": 380.791,
+     "end": 380.994
+    },
+    {
+     "word": "now.",
+     "start": 381.054,
+     "end": 381.257
+    }
+   ]
+  },
+  {
+   "index": 157,
+   "para": 69,
+   "text": "They don't go back.",
+   "start": 381.764,
+   "end": 382.617,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "They",
+     "start": 381.764,
+     "end": 381.886
+    },
+    {
+     "word": "don't",
+     "start": 381.927,
+     "end": 382.109
+    },
+    {
+     "word": "go",
+     "start": 382.15,
+     "end": 382.292
+    },
+    {
+     "word": "back.",
+     "start": 382.333,
+     "end": 382.617
+    }
+   ]
+  },
+  {
+   "index": 158,
+   "para": 70,
+   "text": "You did call him.",
+   "start": 383.084,
+   "end": 383.997,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 383.084,
+     "end": 383.226
+    },
+    {
+     "word": "did",
+     "start": 383.308,
+     "end": 383.49
+    },
+    {
+     "word": "call",
+     "start": 383.551,
+     "end": 383.835
+    },
+    {
+     "word": "him.",
+     "start": 383.876,
+     "end": 383.997
+    }
+   ]
+  },
+  {
+   "index": 159,
+   "para": 70,
+   "text": "One thousand and ninety-five times.",
+   "start": 384.613,
+   "end": 386.782,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "One",
+     "start": 384.613,
+     "end": 384.734
+    },
+    {
+     "word": "thousand",
+     "start": 384.814,
+     "end": 385.316
+    },
+    {
+     "word": "and",
+     "start": 385.396,
+     "end": 385.517
+    },
+    {
+     "word": "ninety-five",
+     "start": 385.597,
+     "end": 386.28
+    },
+    {
+     "word": "times.",
+     "start": 386.36,
+     "end": 386.782
+    }
+   ]
+  },
+  {
+   "index": 160,
+   "para": 71,
+   "text": "And the price of being heard, completely, by one person, is that nobody else will ever hear you again.",
+   "start": 387.344,
+   "end": 394.265,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "And",
+     "start": 387.344,
+     "end": 387.444
+    },
+    {
+     "word": "the",
+     "start": 387.464,
+     "end": 387.544
+    },
+    {
+     "word": "price",
+     "start": 387.625,
+     "end": 387.946
+    },
+    {
+     "word": "of",
+     "start": 387.986,
+     "end": 388.046
+    },
+    {
+     "word": "being",
+     "start": 388.126,
+     "end": 388.367
+    },
+    {
+     "word": "heard,",
+     "start": 388.447,
+     "end": 388.768
+    },
+    {
+     "word": "completely,",
+     "start": 389.169,
+     "end": 389.852
+    },
+    {
+     "word": "by",
+     "start": 390.173,
+     "end": 390.313
+    },
+    {
+     "word": "one",
+     "start": 390.494,
+     "end": 390.634
+    },
+    {
+     "word": "person,",
+     "start": 390.714,
+     "end": 391.176
+    },
+    {
+     "word": "is",
+     "start": 391.697,
+     "end": 391.778
+    },
+    {
+     "word": "that",
+     "start": 391.818,
+     "end": 391.958
+    },
+    {
+     "word": "nobody",
+     "start": 392.119,
+     "end": 392.5
+    },
+    {
+     "word": "else",
+     "start": 392.62,
+     "end": 392.821
+    },
+    {
+     "word": "will",
+     "start": 392.881,
+     "end": 393.062
+    },
+    {
+     "word": "ever",
+     "start": 393.302,
+     "end": 393.483
+    },
+    {
+     "word": "hear",
+     "start": 393.583,
+     "end": 393.764
+    },
+    {
+     "word": "you",
+     "start": 393.824,
+     "end": 393.944
+    },
+    {
+     "word": "again.",
+     "start": 394.004,
+     "end": 394.265
+    }
+   ]
+  },
+  {
+   "index": 161,
+   "para": 72,
+   "text": "The book comes out on time.",
+   "start": 394.979,
+   "end": 396.214,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "The",
+     "start": 394.979,
+     "end": 395.06
+    },
+    {
+     "word": "book",
+     "start": 395.101,
+     "end": 395.283
+    },
+    {
+     "word": "comes",
+     "start": 395.343,
+     "end": 395.526
+    },
+    {
+     "word": "out",
+     "start": 395.607,
+     "end": 395.708
+    },
+    {
+     "word": "on",
+     "start": 395.789,
+     "end": 395.87
+    },
+    {
+     "word": "time.",
+     "start": 395.93,
+     "end": 396.214
+    }
+   ]
+  },
+  {
+   "index": 162,
+   "para": 72,
+   "text": "Forty chapters.",
+   "start": 396.71,
+   "end": 397.577,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Forty",
+     "start": 396.71,
+     "end": 397.013
+    },
+    {
+     "word": "chapters.",
+     "start": 397.053,
+     "end": 397.577
+    }
+   ]
+  },
+  {
+   "index": 163,
+   "para": 72,
+   "text": "Fourteen hours.",
+   "start": 397.851,
+   "end": 398.758,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Fourteen",
+     "start": 397.851,
+     "end": 398.335
+    },
+    {
+     "word": "hours.",
+     "start": 398.375,
+     "end": 398.758
+    }
+   ]
+  },
+  {
+   "index": 164,
+   "para": 72,
+   "text": "In your voice.",
+   "start": 399.204,
+   "end": 400.057,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "In",
+     "start": 399.204,
+     "end": 399.285
+    },
+    {
+     "word": "your",
+     "start": 399.387,
+     "end": 399.63
+    },
+    {
+     "word": "voice.",
+     "start": 399.712,
+     "end": 400.057
+    }
+   ]
+  },
+  {
+   "index": 165,
+   "para": 72,
+   "text": "You never recorded the last nine.",
+   "start": 400.563,
+   "end": 402.2,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 400.563,
+     "end": 400.685
+    },
+    {
+     "word": "never",
+     "start": 400.725,
+     "end": 400.947
+    },
+    {
+     "word": "recorded",
+     "start": 401.008,
+     "end": 401.453
+    },
+    {
+     "word": "the",
+     "start": 401.493,
+     "end": 401.574
+    },
+    {
+     "word": "last",
+     "start": 401.614,
+     "end": 401.857
+    },
+    {
+     "word": "nine.",
+     "start": 401.938,
+     "end": 402.2
+    }
+   ]
+  },
+  {
+   "index": 166,
+   "para": 73,
+   "text": "The reviews call it your best performance.",
+   "start": 402.645,
+   "end": 404.759,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "The",
+     "start": 402.645,
+     "end": 402.745
+    },
+    {
+     "word": "reviews",
+     "start": 402.786,
+     "end": 403.148
+    },
+    {
+     "word": "call",
+     "start": 403.208,
+     "end": 403.41
+    },
+    {
+     "word": "it",
+     "start": 403.47,
+     "end": 403.51
+    },
+    {
+     "word": "your",
+     "start": 403.551,
+     "end": 403.692
+    },
+    {
+     "word": "best",
+     "start": 403.792,
+     "end": 404.074
+    },
+    {
+     "word": "performance.",
+     "start": 404.135,
+     "end": 404.759
+    }
+   ]
+  },
+  {
+   "index": 167,
+   "para": 73,
+   "text": "Four point nine stars.",
+   "start": 405.656,
+   "end": 406.384,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Four",
+     "start": 405.656,
+     "end": 405.737
+    },
+    {
+     "word": "point",
+     "start": 405.757,
+     "end": 405.858
+    },
+    {
+     "word": "nine",
+     "start": 405.878,
+     "end": 405.959
+    },
+    {
+     "word": "stars.",
+     "start": 405.98,
+     "end": 406.384
+    }
+   ]
+  },
+  {
+   "index": 168,
+   "para": 73,
+   "text": "One says it sounds like the narrator is in love.",
+   "start": 406.969,
+   "end": 409.188,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "One",
+     "start": 406.969,
+     "end": 407.11
+    },
+    {
+     "word": "says",
+     "start": 407.171,
+     "end": 407.413
+    },
+    {
+     "word": "it",
+     "start": 407.494,
+     "end": 407.554
+    },
+    {
+     "word": "sounds",
+     "start": 407.594,
+     "end": 407.836
+    },
+    {
+     "word": "like",
+     "start": 407.857,
+     "end": 407.978
+    },
+    {
+     "word": "the",
+     "start": 408.018,
+     "end": 408.099
+    },
+    {
+     "word": "narrator",
+     "start": 408.159,
+     "end": 408.583
+    },
+    {
+     "word": "is",
+     "start": 408.643,
+     "end": 408.724
+    },
+    {
+     "word": "in",
+     "start": 408.785,
+     "end": 408.865
+    },
+    {
+     "word": "love.",
+     "start": 408.906,
+     "end": 409.188
+    }
+   ]
+  },
+  {
+   "index": 169,
+   "para": 74,
+   "text": "At 3:12 a.m., the heatwave breaks.",
+   "start": 409.692,
+   "end": 412.09,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "At",
+     "start": 409.692,
+     "end": 409.752
+    },
+    {
+     "word": "3:12",
+     "start": 409.914,
+     "end": 410.417
+    },
+    {
+     "word": "a.m.,",
+     "start": 410.498,
+     "end": 410.82
+    },
+    {
+     "word": "the",
+     "start": 410.961,
+     "end": 411.082
+    },
+    {
+     "word": "heatwave",
+     "start": 411.143,
+     "end": 411.626
+    },
+    {
+     "word": "breaks.",
+     "start": 411.707,
+     "end": 412.09
+    }
+   ]
+  },
+  {
+   "index": 170,
+   "para": 74,
+   "text": "Thunder over the whole city.",
+   "start": 412.596,
+   "end": 414.091,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Thunder",
+     "start": 412.596,
+     "end": 413.0
+    },
+    {
+     "word": "over",
+     "start": 413.101,
+     "end": 413.242
+    },
+    {
+     "word": "the",
+     "start": 413.283,
+     "end": 413.384
+    },
+    {
+     "word": "whole",
+     "start": 413.485,
+     "end": 413.727
+    },
+    {
+     "word": "city.",
+     "start": 413.808,
+     "end": 414.091
+    }
+   ]
+  },
+  {
+   "index": 171,
+   "para": 75,
+   "text": "The doctors find nothing wrong with your throat.",
+   "start": 414.517,
+   "end": 416.555,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "The",
+     "start": 414.517,
+     "end": 414.618
+    },
+    {
+     "word": "doctors",
+     "start": 414.638,
+     "end": 415.021
+    },
+    {
+     "word": "find",
+     "start": 415.102,
+     "end": 415.304
+    },
+    {
+     "word": "nothing",
+     "start": 415.385,
+     "end": 415.667
+    },
+    {
+     "word": "wrong",
+     "start": 415.728,
+     "end": 415.929
+    },
+    {
+     "word": "with",
+     "start": 415.949,
+     "end": 416.05
+    },
+    {
+     "word": "your",
+     "start": 416.091,
+     "end": 416.212
+    },
+    {
+     "word": "throat.",
+     "start": 416.252,
+     "end": 416.555
+    }
+   ]
+  },
+  {
+   "index": 172,
+   "para": 75,
+   "text": "Nothing at all.",
+   "start": 417.042,
+   "end": 417.633,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Nothing",
+     "start": 417.042,
+     "end": 417.327
+    },
+    {
+     "word": "at",
+     "start": 417.368,
+     "end": 417.408
+    },
+    {
+     "word": "all.",
+     "start": 417.531,
+     "end": 417.633
+    }
+   ]
+  },
+  {
+   "index": 173,
+   "para": 76,
+   "text": "A week later, you're in the elevator with him.",
+   "start": 418.16,
+   "end": 420.156,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "A",
+     "start": 418.16,
+     "end": 418.2
+    },
+    {
+     "word": "week",
+     "start": 418.241,
+     "end": 418.462
+    },
+    {
+     "word": "later,",
+     "start": 418.503,
+     "end": 418.825
+    },
+    {
+     "word": "you're",
+     "start": 418.926,
+     "end": 419.087
+    },
+    {
+     "word": "in",
+     "start": 419.128,
+     "end": 419.188
+    },
+    {
+     "word": "the",
+     "start": 419.228,
+     "end": 419.309
+    },
+    {
+     "word": "elevator",
+     "start": 419.39,
+     "end": 419.793
+    },
+    {
+     "word": "with",
+     "start": 419.853,
+     "end": 419.995
+    },
+    {
+     "word": "him.",
+     "start": 420.035,
+     "end": 420.156
+    }
+   ]
+  },
+  {
+   "index": 174,
+   "para": 76,
+   "text": "It's finally cool.",
+   "start": 420.622,
+   "end": 421.655,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "It's",
+     "start": 420.622,
+     "end": 420.744
+    },
+    {
+     "word": "finally",
+     "start": 420.865,
+     "end": 421.291
+    },
+    {
+     "word": "cool.",
+     "start": 421.372,
+     "end": 421.655
+    }
+   ]
+  },
+  {
+   "index": 175,
+   "para": 77,
+   "text": "You think: God, he smells good.",
+   "start": 422.141,
+   "end": 424.257,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "You",
+     "start": 422.141,
+     "end": 422.282
+    },
+    {
+     "word": "think:",
+     "start": 422.302,
+     "end": 422.564
+    },
+    {
+     "word": "God,",
+     "start": 423.008,
+     "end": 423.37
+    },
+    {
+     "word": "he",
+     "start": 423.431,
+     "end": 423.572
+    },
+    {
+     "word": "smells",
+     "start": 423.612,
+     "end": 423.935
+    },
+    {
+     "word": "good.",
+     "start": 423.995,
+     "end": 424.257
+    }
+   ]
+  },
+  {
+   "index": 176,
+   "para": 78,
+   "text": "\"Thank you,\" he says.",
+   "start": 424.742,
+   "end": 426.217,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Thank",
+     "start": 424.742,
+     "end": 425.005
+    },
+    {
+     "word": "you,\"",
+     "start": 425.046,
+     "end": 425.268
+    },
+    {
+     "word": "he",
+     "start": 425.753,
+     "end": 425.874
+    },
+    {
+     "word": "says.",
+     "start": 425.934,
+     "end": 426.217
+    }
+   ]
+  },
+  {
+   "index": 177,
+   "para": 78,
+   "text": "And he takes your hand, because he already knows you were going to reach for his.",
+   "start": 426.781,
+   "end": 431.18,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "And",
+     "start": 426.781,
+     "end": 426.881
+    },
+    {
+     "word": "he",
+     "start": 426.922,
+     "end": 427.002
+    },
+    {
+     "word": "takes",
+     "start": 427.062,
+     "end": 427.323
+    },
+    {
+     "word": "your",
+     "start": 427.343,
+     "end": 427.524
+    },
+    {
+     "word": "hand,",
+     "start": 427.564,
+     "end": 427.906
+    },
+    {
+     "word": "because",
+     "start": 428.408,
+     "end": 428.669
+    },
+    {
+     "word": "he",
+     "start": 428.709,
+     "end": 428.83
+    },
+    {
+     "word": "already",
+     "start": 428.99,
+     "end": 429.352
+    },
+    {
+     "word": "knows",
+     "start": 429.432,
+     "end": 429.774
+    },
+    {
+     "word": "you",
+     "start": 429.814,
+     "end": 429.914
+    },
+    {
+     "word": "were",
+     "start": 429.934,
+     "end": 430.075
+    },
+    {
+     "word": "going",
+     "start": 430.095,
+     "end": 430.316
+    },
+    {
+     "word": "to",
+     "start": 430.356,
+     "end": 430.437
+    },
+    {
+     "word": "reach",
+     "start": 430.497,
+     "end": 430.698
+    },
+    {
+     "word": "for",
+     "start": 430.738,
+     "end": 430.879
+    },
+    {
+     "word": "his.",
+     "start": 430.939,
+     "end": 431.18
+    }
+   ]
+  },
+  {
+   "index": 178,
+   "para": 79,
+   "text": "That night, the red On Air light in your booth turns on by itself.",
+   "start": 431.842,
+   "end": 436.121,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "That",
+     "start": 431.842,
+     "end": 432.023
+    },
+    {
+     "word": "night,",
+     "start": 432.103,
+     "end": 432.385
+    },
+    {
+     "word": "the",
+     "start": 432.887,
+     "end": 433.007
+    },
+    {
+     "word": "red",
+     "start": 433.068,
+     "end": 433.289
+    },
+    {
+     "word": "On",
+     "start": 433.449,
+     "end": 433.57
+    },
+    {
+     "word": "Air",
+     "start": 433.67,
+     "end": 433.811
+    },
+    {
+     "word": "light",
+     "start": 433.851,
+     "end": 434.072
+    },
+    {
+     "word": "in",
+     "start": 434.112,
+     "end": 434.193
+    },
+    {
+     "word": "your",
+     "start": 434.213,
+     "end": 434.353
+    },
+    {
+     "word": "booth",
+     "start": 434.393,
+     "end": 434.755
+    },
+    {
+     "word": "turns",
+     "start": 434.896,
+     "end": 435.197
+    },
+    {
+     "word": "on",
+     "start": 435.317,
+     "end": 435.418
+    },
+    {
+     "word": "by",
+     "start": 435.458,
+     "end": 435.599
+    },
+    {
+     "word": "itself.",
+     "start": 435.679,
+     "end": 436.121
+    }
+   ]
+  },
+  {
+   "index": 179,
+   "para": 79,
+   "text": "Nobody's recording.",
+   "start": 436.906,
+   "end": 437.819,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Nobody's",
+     "start": 436.906,
+     "end": 437.311
+    },
+    {
+     "word": "recording.",
+     "start": 437.352,
+     "end": 437.819
+    }
+   ]
+  },
+  {
+   "index": 180,
+   "para": 79,
+   "text": "Nobody needs to.",
+   "start": 438.547,
+   "end": 439.399,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "Nobody",
+     "start": 438.547,
+     "end": 438.871
+    },
+    {
+     "word": "needs",
+     "start": 438.912,
+     "end": 439.156
+    },
+    {
+     "word": "to.",
+     "start": 439.237,
+     "end": 439.399
+    }
+   ]
+  },
+  {
+   "index": 181,
+   "para": 80,
+   "text": "\"Now I'm the only one who can hear you,\" he says.",
+   "start": 439.924,
+   "end": 442.842,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Now",
+     "start": 439.924,
+     "end": 440.126
+    },
+    {
+     "word": "I'm",
+     "start": 440.367,
+     "end": 440.528
+    },
+    {
+     "word": "the",
+     "start": 440.588,
+     "end": 440.689
+    },
+    {
+     "word": "only",
+     "start": 440.749,
+     "end": 440.951
+    },
+    {
+     "word": "one",
+     "start": 441.071,
+     "end": 441.172
+    },
+    {
+     "word": "who",
+     "start": 441.212,
+     "end": 441.313
+    },
+    {
+     "word": "can",
+     "start": 441.373,
+     "end": 441.514
+    },
+    {
+     "word": "hear",
+     "start": 441.554,
+     "end": 441.776
+    },
+    {
+     "word": "you,\"",
+     "start": 441.816,
+     "end": 442.037
+    },
+    {
+     "word": "he",
+     "start": 442.42,
+     "end": 442.52
+    },
+    {
+     "word": "says.",
+     "start": 442.581,
+     "end": 442.842
+    }
+   ]
+  },
+  {
+   "index": 182,
+   "para": 80,
+   "text": "\"Which was the point.\"",
+   "start": 443.326,
+   "end": 444.381,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "\"Which",
+     "start": 443.326,
+     "end": 443.63
+    },
+    {
+     "word": "was",
+     "start": 443.671,
+     "end": 443.813
+    },
+    {
+     "word": "the",
+     "start": 443.853,
+     "end": 443.955
+    },
+    {
+     "word": "point.\"",
+     "start": 443.995,
+     "end": 444.381
+    }
+   ]
+  },
+  {
+   "index": 183,
+   "para": 81,
+   "text": "So if one person could hear every thought you've ever had, would you let him stay?",
+   "start": 445.544,
+   "end": 451.179,
+   "missed_by_whisper": false,
+   "words": [
+    {
+     "word": "So",
+     "start": 445.544,
+     "end": 445.824
+    },
+    {
+     "word": "if",
+     "start": 446.286,
+     "end": 446.386
+    },
+    {
+     "word": "one",
+     "start": 446.607,
+     "end": 446.727
+    },
+    {
+     "word": "person",
+     "start": 446.827,
+     "end": 447.248
+    },
+    {
+     "word": "could",
+     "start": 447.309,
+     "end": 447.469
+    },
+    {
+     "word": "hear",
+     "start": 447.529,
+     "end": 447.71
+    },
+    {
+     "word": "every",
+     "start": 447.97,
+     "end": 448.231
+    },
+    {
+     "word": "thought",
+     "start": 448.311,
+     "end": 448.572
+    },
+    {
+     "word": "you've",
+     "start": 448.612,
+     "end": 448.793
+    },
+    {
+     "word": "ever",
+     "start": 448.993,
+     "end": 449.194
+    },
+    {
+     "word": "had,",
+     "start": 449.294,
+     "end": 449.615
+    },
+    {
+     "word": "would",
+     "start": 450.257,
+     "end": 450.397
+    },
+    {
+     "word": "you",
+     "start": 450.417,
+     "end": 450.538
+    },
+    {
+     "word": "let",
+     "start": 450.578,
+     "end": 450.718
+    },
+    {
+     "word": "him",
+     "start": 450.738,
+     "end": 450.858
+    },
+    {
+     "word": "stay?",
+     "start": 450.919,
+     "end": 451.179
+    }
+   ]
+  }
+ ]
+}

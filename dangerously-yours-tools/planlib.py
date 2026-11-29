@@ -52,6 +52,10 @@ GRAPHICS = {
     "bookline": "one handwritten line, big, e.g. g('bookline', 'Shift ended.')",
     "bookblank": "empty ledger page after a last line: {'text': ...}",
     "split": "two images side by side: g('split', ['N57', 'N26'])",
+    "calendar": "tear-off calendar page: {'month': 'AUGUST', 'day': 9, 'left': '5 days left'}",
+    "onair": "recording-booth ON AIR sign: 'on' (buzzes on), 'off', 'flicker' (turns on by itself)",
+    "waveform": "voice waveform on a dark recording screen: loudness 0..1 (0 = flat line)",
+    "phone": "phone notification: {'app': 'Mail', 'from': 'Dana, producer', 'text': '...', 'kind': 'call'|'review'}",
 }
 
 # effects, keyed by sentence via Episode.fx()
