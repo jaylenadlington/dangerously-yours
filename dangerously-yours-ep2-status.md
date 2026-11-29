@@ -11,7 +11,7 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | 2 | Script | dangerously-yours-ep2-script.md | [x] |
 | 3 | Voiceover | dangerously-yours-ep2-voiceover.mp3 | [x] |
 | 4 | Scene plan and image list (with credit estimate) | dangerously-yours-ep2-plan.md | [x] |
-| 5 | Character reference images | dangerously-yours-ep2-review/images-*.jpg | [ ] |
+| 5 | Character reference images | dangerously-yours-ep2-review/images-*.jpg | [x] |
 | 6 | All images | dangerously-yours-ep2-review/images-*.jpg | [ ] |
 | 7 | Storyboard (one still per line) | dangerously-yours-ep2-review/storyboard-*.jpg | [ ] |
 | 8 | Final video (rendered, glitch-scanned, previewed) | dangerously-yours-ep2-video/dangerously-yours-ep2-preview-720p.mp4 | [ ] |
