@@ -460,7 +460,7 @@ const Monitor: React.FC<MonitorSpec & { t: number }> = ({ label, lines, t }) => 
         ))}
         <text x={110} y={128} fontFamily={elite} fontSize={44} fill="#9a8f80" letterSpacing={4}>{label}</text>
         {lines.map((ln, r) => {
-          const cy = rows === 1 ? 480 : 340 + r * 300;
+          const cy = rows === 1 ? 500 : 390 + r * 270;
           const colour = ln.crimson ? CRIMSON : CREAM;
           const bpm = typeof ln.bpm === "number" ? ln.bpm : 60;
           const period = (W1 - W0) / Math.max(2, bpm / 18);
@@ -473,7 +473,7 @@ const Monitor: React.FC<MonitorSpec & { t: number }> = ({ label, lines, t }) => 
           }
           return (
             <g key={r}>
-              <text x={110} y={cy - 170} fontFamily={elite} fontSize={36} fill={colour} opacity={0.85} letterSpacing={3}>{ln.name}</text>
+              <text x={110} y={cy - 150} fontFamily={elite} fontSize={36} fill={colour} opacity={0.85} letterSpacing={3}>{ln.name}</text>
               <polyline points={pts.join(" ")} fill="none" stroke={colour} strokeWidth={7} strokeLinejoin="round" strokeLinecap="round" />
               {sweep < 1 ? <circle cx={end} cy={Number(pts[pts.length - 1]?.split(",")[1] ?? cy)} r={10} fill={colour} /> : null}
               <text x={1500} y={cy + 30} textAnchor="end" fontFamily={elite} fontSize={96} fill={colour}>{String(ln.bpm)}</text>
