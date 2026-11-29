@@ -16,6 +16,24 @@ How we plan, budget and publish. **The look never changes:** every video follows
 - **Sexual themes get limited ads.** Titles and thumbnails stay **suggestive, not sexual**: danger plus intimacy (a hand on a wrist, a bite mark, a look), never nudity, explicit wording or sexual poses. The spice stays implied, and everyone is an adult.
 - Keep following `dangerously-yours-script-rules.md` and fact-check every real fact.
 
+## Settings rotation and the shared world
+Every story happens somewhere in **Vesper County**, one fictional county that runs from snowy mountains to a foggy coast. Viewers start to recognise its places, which builds loyalty and lets us hide easter eggs (a Room 9 key, a red On Air light) for regular viewers. Never name a real town.
+
+| # | Setting | Where in Vesper County | Feel | Used in |
+|---|---|---|---|---|
+| 1 | The Larkspur Inn | The mountain pass | Isolation, winter, candlelight | Episode 1 |
+| 2 | The Marlow building | Vesper City | Heat, neon, rooftops | Episode 2 |
+| 3 | The Gull Point Sleep Clinic | The coast | Fog, night shifts, the sea | Planned for episode 3 |
+| 4 | The Vesper College archive | The college town | Old books, candlelight, secrets | Not yet used |
+| 5 | Ashmere | The lake town | Autumn, water, the past | Not yet used |
+
+Rules:
+1. **Never the same setting two episodes in a row.** Rotate through the list; a setting returns at most every 4th episode.
+2. **Every return looks different:** a new season, weather, time of day or part of the building. For example, the Larkspur Inn in summer fog, not another blizzard.
+3. **Only establishing shots are reused** (exteriors, hallways, skylines, signs). Every character moment, key beat and reveal is drawn new, as the inauthentic-content rule requires.
+4. **Each crush belongs to one episode.** Places recur; men don't, unless the user asks for a sequel.
+5. New settings can be added to the table (keep it to about 5 in use at once). Update the "Used in" column at each episode's wrap-up.
+
 ## Budget (ElevenLabs credits)
 Episode 1 cost about **35,000 credits**: roughly 26,500 for 97 images, 7,000 for the voiceover and 700 for 47 sound effects. Images are three-quarters of the cost. **Target from episode 2 on: about 15,000–18,000 credits per episode.**
 

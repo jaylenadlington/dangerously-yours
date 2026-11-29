@@ -19,6 +19,7 @@ All technical steps go through `python3 dangerously-yours-tools/studio.py <comma
 ### 1. Concept 🛑
 - Pull the episode's title and keywords from the season table, then check them with vidIQ `vidiq_keyword_research` (about 5 credits a term; keep it to 1–3 terms).
 - Propose a one-screen concept: title, the creature, the setting, the "you" situation, the hook in the first 15 seconds, the escalation, the twist, the ending, and why it's **genuinely different** from every earlier episode (the inauthentic-content rule): a new setting, a new creature mechanic and a new twist.
+- **Pick the setting from the rotation** in `dangerously-yours-production.md` ("Settings rotation and the shared world"): never the previous episode's setting, and a returning setting must look different (season, weather, time of day, room). Say which establishing shots come from the library; everything else is new. Every story is set in Vesper County.
 - Add a budget forecast: credits per stage and what the library already covers.
 - **Stop for approval.** Then run `studio.py new N "Title"` and write the approved concept into the status file.
 
@@ -114,6 +115,7 @@ Write `dangerously-yours-epN-publish.json` (copy `dangerously-yours-ep1-publish.
 - **Uploading:** the user uploads in YouTube Studio themselves; vidIQ is connected to another channel (NASHVAR), so never upload or schedule through vidIQ unless the user says Dangerously Yours has been connected (check with `vidiq_user_channels`). The upload guide must therefore be complete enough for a first-timer.
 
 ### 11. Wrap up
+- Update the "Used in" column of the settings rotation table in `dangerously-yours-production.md`.
 - Tick every stage and log the credits in the status file.
 - Run `studio.py library` so the next episode can reuse this one's images.
 - If there are 4–6 finished episodes since the last compilation, offer one: `studio.py compile NAME N1 N2 …`.
