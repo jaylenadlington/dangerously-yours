@@ -580,7 +580,7 @@
    "visual": [
     "img",
     "N08",
-    "close:0.5,0.3"
+    "close:0.5,0.15"
    ],
    "layout": null,
    "accent": [
@@ -1618,7 +1618,7 @@
    "visual": [
     "img",
     "N08",
-    "close:0.5,0.35"
+    "close:0.5,0.15"
    ],
    "layout": null,
    "accent": [
@@ -2213,7 +2213,7 @@
    "visual": [
     "img",
     "N08",
-    "close:0.55,0.4"
+    "close:0.55,0.15"
    ],
    "layout": null,
    "accent": [
@@ -2785,7 +2785,7 @@
    "visual": [
     "img",
     "N08",
-    "close:0.5,0.35"
+    "close:0.5,0.15"
    ],
    "layout": null,
    "accent": [
@@ -6041,7 +6041,7 @@
    "visual": [
     "img",
     "N08",
-    "close:0.5,0.3"
+    "close:0.5,0.15"
    ],
    "layout": null,
    "accent": [
@@ -9294,13 +9294,9 @@
    "start": 407.483,
    "end": 408.04,
    "visual": [
-    "g",
-    "calendar",
-    {
-     "month": "NIGHT",
-     "day": 14,
-     "left": "last night"
-    }
+    "img",
+    "N39",
+    "full"
    ],
    "layout": null,
    "accent": [
@@ -9309,7 +9305,22 @@
    ],
    "note": null,
    "fx": [],
-   "cuts": [],
+   "cuts": [
+    {
+     "word": 0,
+     "time": 407.483,
+     "visual": [
+      "g",
+      "calendar",
+      {
+       "month": "NIGHT",
+       "day": 14,
+       "left": "last night"
+      }
+     ],
+     "mode": "inset"
+    }
+   ],
    "sfx": [
     {
      "word": 0,
@@ -9337,9 +9348,9 @@
    "start": 408.04,
    "end": 410.383,
    "visual": [
-    "g",
-    "clock",
-    "5:58"
+    "img",
+    "N33",
+    "close:0.3,0.4"
    ],
    "layout": null,
    "accent": [
@@ -9347,7 +9358,18 @@
    ],
    "note": null,
    "fx": [],
-   "cuts": [],
+   "cuts": [
+    {
+     "word": 0,
+     "time": 408.04,
+     "visual": [
+      "g",
+      "clock",
+      "5:58"
+     ],
+     "mode": "inset"
+    }
+   ],
    "sfx": [],
    "words": [
     {
@@ -9788,7 +9810,7 @@
    "visual": [
     "img",
     "N08",
-    "close:0.4,0.3"
+    "close:0.45,0.15"
    ],
    "layout": null,
    "accent": [

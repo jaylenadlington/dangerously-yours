@@ -11,12 +11,13 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | 2 Script | 0 | 0 |
 | 3 Voiceover | 7,281 | 0 |
 | 5 Character reference (Lucan) | 265 | 0 |
+| 6 Images (38 + 2 redos) and 4 sounds | 11,260 | 0 |
 | 1 | Concept: title, creature, setting, hook, twist, keyword check | this file, Concept section | [x] |
 | 2 | Script | dangerously-yours-ep3-script.md | [x] |
 | 3 | Voiceover | dangerously-yours-ep3-voiceover.mp3 | [x] |
 | 4 | Scene plan and image list (with credit estimate) | dangerously-yours-ep3-plan.md | [x] |
 | 5 | Character reference images | dangerously-yours-ep3-review/images-*.jpg | [x] |
-| 6 | All images | dangerously-yours-ep3-review/images-*.jpg | [ ] |
+| 6 | All images | dangerously-yours-ep3-review/images-*.jpg | [x] |
 | 7 | Storyboard (one still per line) | dangerously-yours-ep3-review/storyboard-*.jpg | [ ] |
 | 8 | Final video (rendered, glitch-scanned, previewed) | dangerously-yours-ep3-video/dangerously-yours-ep3-preview-720p.mp4 | [ ] |
 | 9 | YouTube upload pack: title, description, chapters, tags, captions, thumbnail, settings | dangerously-yours-ep3-publish.json → dangerously-yours-ep3-upload-guide.html, dangerously-yours-ep3-thumbnail.jpg, dangerously-yours-ep3-captions.srt | [ ] |
@@ -41,3 +42,4 @@ Approved 29 Nov 2026.
 ## Notes
 
 - 29 Nov: user asked for a few shirtless scenes of Lucan: N07, N14, N18, N25 (suggestive, not sexual).
+- N13 first attempt blocked by ElevenLabs (wrist close-up); redone as fingertips lifting ice from a cup. N31 unused (snow, looked like the Larkspur Inn); N06 crop used instead. N28 redone: Dr. Okafor is a Black woman in her fifties.

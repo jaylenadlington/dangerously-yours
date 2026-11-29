@@ -4,7 +4,7 @@
 
 ## Summary
 
-- **Length:** 8:43.4, 195 lines with their own panel plus 15 extra cut-ins on key words.
+- **Length:** 8:43.4, 195 lines with their own panel plus 17 extra cut-ins on key words.
 - **Images:** 38 new (0 still to generate), 1 reused from the library; the rest are framings or code-drawn ink graphics.
 - **Sound effects:** 19 kinds, 0 new to generate.
 - **Credit estimate for what's left:** about 0 ElevenLabs credits (0 images ≈ 0, 0 sounds ≈ 0).
@@ -169,8 +169,8 @@ Every row starts on the first word of its line; extra cuts, sounds and effects l
 | 149 | 6:39.08 | You put the electrodes on him. | N07: Close-up of a woman's careful hands pressing small round electrode discs onto a shirtless man's bare chest and the side of his neck, his lean muscled torso in low light, wires trailing, clinical and quietly intimate; one electrode wire is crimson | electrodes |  |
 | 150 | 6:41.04 | You'll take them off. | N32 (close-up): Close-up of a woman's fingers slowly peeling a small round electrode off the side of a man's neck, the wire coming away; the wire is crimson | off |  |
 | 151 | 6:42.41 | Twenty-two of them, at dawn, and it's over, and you both survive this. | G num 22 | Twenty-two, dawn, survive |  |
-| 152 | 6:47.48 | Night fourteen. | G calendar: month=NIGHT, day=14, left=last night | Night, fourteen | clock-tick on **Night** |
-| 153 | 6:48.04 | 5:58 am. | G clock 5:58 | 5:58 |  |
+| 152 | 6:47.48 | Night fourteen. | N39: A long empty sleep clinic corridor at night, four doors with observation windows, one window at the end faintly fogged, fluorescent light, linoleum shine; one crimson exit light<br>on **Night** → inset G calendar: month=NIGHT, day=14, left=last night | Night, fourteen | clock-tick on **Night** |
+| 153 | 6:48.04 | 5:58 am. | N33 (close-up): A man in a sleep lab bed watching a woman closely as she leans over him removing wires, his eyes steady on her, her face turned away from the viewer, dawn light; one crimson wire in her hand<br>on **5:58** → inset G clock 5:58 | 5:58 |  |
 | 154 | 6:50.38 | The fog is so thick you can't see the sea. | N06 (close-up): Exterior of a low modern sleep clinic on a cliff above the sea at night, thick rolling fog, a distant lighthouse beam cutting through it, the ocean black below; one window glowing crimson | fog, sea | foghorn on **The** |
 | 155 | 6:53.50 | You peel them off one by one. | N32: Close-up of a woman's fingers slowly peeling a small round electrode off the side of a man's neck, the wire coming away; the wire is crimson | peel, one |  |
 | 156 | 6:55.69 | He doesn't flinch. | N33 (close-up): A man in a sleep lab bed watching a woman closely as she leans over him removing wires, his eyes steady on her, her face turned away from the viewer, dawn light; one crimson wire in her hand | flinch |  |

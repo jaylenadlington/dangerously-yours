@@ -295,10 +295,11 @@ def cmd_storyboard(n):
     slams = sorted([b["start"] for b in beats] + [c["time"] for b in beats for c in b["cuts"]])
     times = []
     for b in beats:
-        t = min(b["end"] - 0.15, b["start"] + 1.0)
-        for e in slams:
-            if e - 0.2 <= t < e + 0.22:
-                t = min(e + 0.3, b["end"] - 0.05)
+        # take the longest stretch between slams inside the line and sample just after its slam,
+        # so short lines never land on a panel's white slam flash
+        marks = sorted({b["start"], *[e for e in slams if b["start"] < e < b["end"]], b["end"]})
+        a, z = max(zip(marks, marks[1:]), key=lambda ab: ab[1] - ab[0])
+        t = min(a + 1.0, a + 0.6 * (z - a)) if z - a > 0.5 else (a + z) / 2
         times.append(round(t, 3))
     d = os.path.join(review_dir(n), "_frames")
     shutil.rmtree(d, ignore_errors=True)
