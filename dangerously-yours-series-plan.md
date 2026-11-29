@@ -57,7 +57,7 @@ Audience: **women.** "You" is a woman, and every crush is a male creature (see "
 
 ⭐ = make these first: the biggest keyword stacks.
 
-**Keyword bar (70+ overall):** by the scores above, episodes 1, 3 and 7 pass (13.3K was 68 but already published, and episode 2's 62 predates the rule). Episodes 4, 5, 6 and 9 currently fall short (66, 66, 65 and unscored), so their phrase gets re-researched at the concept stage, keeping the creature. Episodes 8 and 10 need scoring too.
+**Keyword bar (70+ overall):** by the scores above, episodes 3 (70) and 7 (73) pass. Episodes 1 (68) and 2 (62) are already made and came before the rule. Episodes 4 (66), 5 (66) and 6 (65) fall short, and 8, 9 and 10 haven't been scored, so their phrase gets researched again at the concept stage, keeping the creature.
 
 Already taken: "…Secretly a Vampire?" (106.5K) exists as a plain title. Episodes 1 and 8 avoid copying it with a different scenario and a horror ending.
 
