@@ -1,0 +1,1143 @@
+{
+ "episode": {
+  "id": "dangerously-yours-ep2-short-forty-people",
+  "title": "What If Your Crush Could Hear Your Thoughts\u2026 Because He's a Demon?",
+  "duration": 41.93,
+  "endscreen": {
+   "seconds": 15,
+   "prompt": "Would you let him stay?"
+  },
+  "outdoor": [
+   "N04",
+   "N10",
+   "N11",
+   "N35"
+  ],
+  "snow": [],
+  "plates": {
+   "N05": [
+    {
+     "left": 55.0,
+     "top": 2.9,
+     "w": 10.5,
+     "h": 9.6,
+     "text": "ON AIR",
+     "size": 44,
+     "spacing": 2
+    }
+   ],
+   "N06": [
+    {
+     "left": 84.3,
+     "top": 3.5,
+     "w": 6.4,
+     "h": 8.9,
+     "text": "ON AIR",
+     "size": 27,
+     "spacing": 2
+    }
+   ],
+   "N19": [
+    {
+     "left": 84.6,
+     "top": 1.8,
+     "w": 6.2,
+     "h": 6.1,
+     "text": "ON AIR",
+     "size": 26,
+     "spacing": 2
+    }
+   ],
+   "N21": [
+    {
+     "left": 68.1,
+     "top": 5.6,
+     "w": 7.5,
+     "h": 8.8,
+     "text": "ON AIR",
+     "size": 31,
+     "spacing": 2
+    }
+   ],
+   "N24": [
+    {
+     "left": 60.2,
+     "top": 5.8,
+     "w": 14.8,
+     "h": 11.0,
+     "text": "ON AIR",
+     "size": 62,
+     "spacing": 2
+    }
+   ],
+   "N29": [
+    {
+     "left": 75.9,
+     "top": 3.1,
+     "w": 7.6,
+     "h": 6.9,
+     "text": "ON AIR",
+     "size": 32,
+     "spacing": 2
+    }
+   ],
+   "N38": [
+    {
+     "left": 78.8,
+     "top": 7.2,
+     "w": 8.8,
+     "h": 6.7,
+     "text": "ON AIR",
+     "size": 37,
+     "spacing": 2
+    }
+   ],
+   "N12": [
+    {
+     "left": 70.6,
+     "top": 9.2,
+     "w": 6.6,
+     "h": 5.8,
+     "text": "6B",
+     "size": 40,
+     "bg": "transparent",
+     "color": "#141414",
+     "border": false,
+     "spacing": 4
+    }
+   ]
+  },
+  "sound": {
+   "voiceover": "dangerously-yours-ep2/voiceover.mp3",
+   "ambience": {
+    "name": "city-heat",
+    "outdoor": 0.24,
+    "indoor": 0.09
+   },
+   "beds": [],
+   "silence": [],
+   "bed_markers": [
+    "city-bed-start"
+   ]
+  },
+  "imageFiles": {
+   "N01": "dangerously-yours-ep2/img/N01.png",
+   "N02": "dangerously-yours-ep2/img/N02.png",
+   "N03": "dangerously-yours-ep2/img/N03.png",
+   "N04": "dangerously-yours-ep2/img/N04.png",
+   "N05": "dangerously-yours-ep2/img/N05.png",
+   "N06": "dangerously-yours-ep2/img/N06.png",
+   "N07": "dangerously-yours-ep2/img/N07.png",
+   "N08": "dangerously-yours-ep2/img/N08.png",
+   "N09": "dangerously-yours-ep2/img/N09.png",
+   "N10": "dangerously-yours-ep2/img/N10.png",
+   "N11": "dangerously-yours-ep2/img/N11.png",
+   "N12": "dangerously-yours-ep2/img/N12.png",
+   "N13": "dangerously-yours-ep2/img/N13.png",
+   "N14": "dangerously-yours-ep2/img/N14.png",
+   "N15": "dangerously-yours-ep2/img/N15.png",
+   "N16": "dangerously-yours-ep2/img/N16.png",
+   "N17": "dangerously-yours-ep2/img/N17.png",
+   "N18": "dangerously-yours-ep2/img/N18.png",
+   "N19": "dangerously-yours-ep2/img/N19.png",
+   "N20": "dangerously-yours-ep2/img/N20.png",
+   "N21": "dangerously-yours-ep2/img/N21.png",
+   "N22": "dangerously-yours-ep2/img/N22.png",
+   "N23": "dangerously-yours-ep2/img/N23.png",
+   "N24": "dangerously-yours-ep2/img/N24.png",
+   "N25": "dangerously-yours-ep2/img/N25.png",
+   "N26": "dangerously-yours-ep2/img/N26.png",
+   "N27": "dangerously-yours-ep2/img/N27.png",
+   "N28": "dangerously-yours-ep2/img/N28.png",
+   "N29": "dangerously-yours-ep2/img/N29.png",
+   "N30": "dangerously-yours-ep2/img/N30.png",
+   "N31": "dangerously-yours-ep2/img/N31.png",
+   "N32": "dangerously-yours-ep2/img/N32.png",
+   "N33": "dangerously-yours-ep2/img/N33.png",
+   "N34": "dangerously-yours-ep2/img/N34.png",
+   "N35": "dangerously-yours-ep2/img/N35.png",
+   "N36": "dangerously-yours-ep2/img/N36.png",
+   "N37": "dangerously-yours-ep2/img/N37.png",
+   "N38": "dangerously-yours-ep2/img/N38.png",
+   "N39": "dangerously-yours-ep2/img/N39.png",
+   "ep1/N33": "dangerously-yours-ep1/img/N33.png"
+  },
+  "sfxFiles": {
+   "book-open": "dangerously-yours-library/sfx/book-open.mp3",
+   "breath-in": "dangerously-yours-library/sfx/breath-in.mp3",
+   "city-heat": "dangerously-yours-library/sfx/city-heat.mp3",
+   "clock-tick": "dangerously-yours-library/sfx/clock-tick.mp3",
+   "creak": "dangerously-yours-library/sfx/creak.mp3",
+   "door-open": "dangerously-yours-library/sfx/door-open.mp3",
+   "drone-hit": "dangerously-yours-library/sfx/drone-hit.mp3",
+   "elevator-ding": "dangerously-yours-library/sfx/elevator-ding.mp3",
+   "footsteps": "dangerously-yours-library/sfx/footsteps.mp3",
+   "glass-shimmer": "dangerously-yours-library/sfx/glass-shimmer.mp3",
+   "heartbeat": "dangerously-yours-library/sfx/heartbeat.mp3",
+   "heartbeat-slow": "dangerously-yours-library/sfx/heartbeat-slow.mp3",
+   "kneel": "dangerously-yours-library/sfx/kneel.mp3",
+   "low-swell": "dangerously-yours-library/sfx/low-swell.mp3",
+   "on-air-buzz": "dangerously-yours-library/sfx/on-air-buzz.mp3",
+   "page-riffle": "dangerously-yours-library/sfx/page-riffle.mp3",
+   "page-turn": "dangerously-yours-library/sfx/page-turn.mp3",
+   "quill": "dangerously-yours-library/sfx/quill.mp3",
+   "sting": "dangerously-yours-library/sfx/sting.mp3",
+   "thunder": "dangerously-yours-library/sfx/thunder.mp3",
+   "wall-knock": "dangerously-yours-library/sfx/wall-knock.mp3",
+   "whoosh-dark": "dangerously-yours-library/sfx/whoosh-dark.mp3"
+  },
+  "clip": {
+   "audioStart": 84.985,
+   "audioEnd": 125.064,
+   "endCard": "The full story is on the channel.",
+   "episodeTitle": "What If Your Crush Could Hear Your Thoughts\u2026 Because He's a Demon?"
+  }
+ },
+ "beats": [
+  {
+   "sentence": 32,
+   "text": "Day two, you test it.",
+   "start": 0.3,
+   "end": 2.299,
+   "visual": [
+    "img",
+    "N08",
+    "full"
+   ],
+   "layout": "wide",
+   "accent": [
+    "Day",
+    "two,"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [
+    {
+     "word": 0,
+     "time": 0.3,
+     "visual": [
+      "g",
+      "calendar",
+      {
+       "month": "AUGUST",
+       "day": 3,
+       "left": "11 days left"
+      }
+     ],
+     "mode": "inset"
+    }
+   ],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Day",
+     "start": 0.3,
+     "end": 0.502
+    },
+    {
+     "word": "two,",
+     "start": 0.562,
+     "end": 0.845
+    },
+    {
+     "word": "you",
+     "start": 1.229,
+     "end": 1.35
+    },
+    {
+     "word": "test",
+     "start": 1.391,
+     "end": 1.694
+    },
+    {
+     "word": "it.",
+     "start": 1.755,
+     "end": 1.815
+    }
+   ]
+  },
+  {
+   "sentence": 33,
+   "text": "In the lobby, you think a number.",
+   "start": 2.299,
+   "end": 4.809,
+   "visual": [
+    "img",
+    "N08",
+    "close:0.25,0.6"
+   ],
+   "layout": null,
+   "accent": [
+    "number."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "In",
+     "start": 2.299,
+     "end": 2.379
+    },
+    {
+     "word": "the",
+     "start": 2.399,
+     "end": 2.48
+    },
+    {
+     "word": "lobby,",
+     "start": 2.54,
+     "end": 2.881
+    },
+    {
+     "word": "you",
+     "start": 3.042,
+     "end": 3.162
+    },
+    {
+     "word": "think",
+     "start": 3.202,
+     "end": 3.403
+    },
+    {
+     "word": "a",
+     "start": 3.443,
+     "end": 3.484
+    },
+    {
+     "word": "number.",
+     "start": 3.524,
+     "end": 3.825
+    }
+   ]
+  },
+  {
+   "sentence": 34,
+   "text": "Eight hundred and fourteen.",
+   "start": 4.809,
+   "end": 6.13,
+   "visual": [
+    "g",
+    "num",
+    "814"
+   ],
+   "layout": null,
+   "accent": [
+    "Eight",
+    "fourteen."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Eight",
+     "start": 4.809,
+     "end": 4.911
+    },
+    {
+     "word": "hundred",
+     "start": 4.971,
+     "end": 5.276
+    },
+    {
+     "word": "and",
+     "start": 5.398,
+     "end": 5.499
+    },
+    {
+     "word": "fourteen.",
+     "start": 5.52,
+     "end": 6.21
+    }
+   ]
+  },
+  {
+   "sentence": 35,
+   "text": "He walks past with his coffee.",
+   "start": 6.13,
+   "end": 8.271,
+   "visual": [
+    "img",
+    "N08",
+    "close:0.7,0.45"
+   ],
+   "layout": null,
+   "accent": [
+    "coffee."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 0,
+     "time": 6.13,
+     "name": "footsteps",
+     "volume": 0.3
+    }
+   ],
+   "words": [
+    {
+     "word": "He",
+     "start": 6.13,
+     "end": 6.21
+    },
+    {
+     "word": "walks",
+     "start": 6.251,
+     "end": 6.512
+    },
+    {
+     "word": "past",
+     "start": 6.572,
+     "end": 6.853
+    },
+    {
+     "word": "with",
+     "start": 6.894,
+     "end": 7.014
+    },
+    {
+     "word": "his",
+     "start": 7.054,
+     "end": 7.135
+    },
+    {
+     "word": "coffee.",
+     "start": 7.195,
+     "end": 7.537
+    }
+   ]
+  },
+  {
+   "sentence": 36,
+   "text": "\"Eight-fourteen,\" he says.",
+   "start": 8.271,
+   "end": 10.026,
+   "visual": [
+    "img",
+    "N09",
+    "close:0.55,0.18"
+   ],
+   "layout": null,
+   "accent": [
+    "\"Eight-fourteen,\""
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "\"Eight-fourteen,\"",
+     "start": 8.271,
+     "end": 8.835
+    },
+    {
+     "word": "he",
+     "start": 9.076,
+     "end": 9.177
+    },
+    {
+     "word": "says.",
+     "start": 9.238,
+     "end": 9.479
+    }
+   ]
+  },
+  {
+   "sentence": 37,
+   "text": "\"Bit random.\"",
+   "start": 10.026,
+   "end": 11.264,
+   "visual": [
+    "img",
+    "N14",
+    "close:0.55,0.65"
+   ],
+   "layout": "inset",
+   "accent": [
+    "random.\""
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "\"Bit",
+     "start": 10.026,
+     "end": 10.229
+    },
+    {
+     "word": "random.\"",
+     "start": 10.311,
+     "end": 10.758
+    }
+   ]
+  },
+  {
+   "sentence": 38,
+   "text": "You think: what are you?",
+   "start": 11.264,
+   "end": 13.428,
+   "visual": [
+    "img",
+    "N08",
+    "close:0.3,0.5"
+   ],
+   "layout": null,
+   "accent": [
+    "what"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "You",
+     "start": 11.264,
+     "end": 11.426
+    },
+    {
+     "word": "think:",
+     "start": 11.446,
+     "end": 11.669
+    },
+    {
+     "word": "what",
+     "start": 12.032,
+     "end": 12.234
+    },
+    {
+     "word": "are",
+     "start": 12.457,
+     "end": 12.578
+    },
+    {
+     "word": "you?",
+     "start": 12.659,
+     "end": 12.841
+    }
+   ]
+  },
+  {
+   "sentence": 39,
+   "text": "He stops.",
+   "start": 13.428,
+   "end": 14.427,
+   "visual": [
+    "img",
+    "N09",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "stops."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "He",
+     "start": 13.428,
+     "end": 13.529
+    },
+    {
+     "word": "stops.",
+     "start": 13.591,
+     "end": 13.998
+    }
+   ]
+  },
+  {
+   "sentence": 40,
+   "text": "His eyes flick red.",
+   "start": 14.427,
+   "end": 16.166,
+   "visual": [
+    "img",
+    "N03",
+    "full"
+   ],
+   "layout": "reveal",
+   "accent": [
+    "red."
+   ],
+   "note": null,
+   "fx": [
+    {
+     "kind": "vignette"
+    }
+   ],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 0,
+     "time": 14.427,
+     "name": "drone-hit",
+     "volume": 0.4
+    }
+   ],
+   "words": [
+    {
+     "word": "His",
+     "start": 14.427,
+     "end": 14.569
+    },
+    {
+     "word": "eyes",
+     "start": 14.751,
+     "end": 14.913
+    },
+    {
+     "word": "flick",
+     "start": 15.034,
+     "end": 15.277
+    },
+    {
+     "word": "red.",
+     "start": 15.358,
+     "end": 15.581
+    }
+   ]
+  },
+  {
+   "sentence": 41,
+   "text": "\"Ask me properly,\" he says, \"and I'll have to answer.\"",
+   "start": 16.166,
+   "end": 19.847,
+   "visual": [
+    "img",
+    "N09",
+    "close:0.55,0.15"
+   ],
+   "layout": null,
+   "accent": [
+    "properly,\"",
+    "answer.\""
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "\"Ask",
+     "start": 16.166,
+     "end": 16.367
+    },
+    {
+     "word": "me",
+     "start": 16.407,
+     "end": 16.508
+    },
+    {
+     "word": "properly,\"",
+     "start": 16.568,
+     "end": 17.152
+    },
+    {
+     "word": "he",
+     "start": 17.333,
+     "end": 17.413
+    },
+    {
+     "word": "says,",
+     "start": 17.474,
+     "end": 17.735
+    },
+    {
+     "word": "\"and",
+     "start": 17.755,
+     "end": 18.198
+    },
+    {
+     "word": "I'll",
+     "start": 18.238,
+     "end": 18.399
+    },
+    {
+     "word": "have",
+     "start": 18.44,
+     "end": 18.641
+    },
+    {
+     "word": "to",
+     "start": 18.701,
+     "end": 18.782
+    },
+    {
+     "word": "answer.\"",
+     "start": 18.882,
+     "end": 19.184
+    }
+   ]
+  },
+  {
+   "sentence": 42,
+   "text": "Day three, the whole building sleeps on the roof to escape the heat.",
+   "start": 19.847,
+   "end": 24.38,
+   "visual": [
+    "img",
+    "N10",
+    "full"
+   ],
+   "layout": "wide",
+   "accent": [
+    "roof"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [
+    {
+     "word": 0,
+     "time": 19.847,
+     "visual": [
+      "g",
+      "calendar",
+      {
+       "month": "AUGUST",
+       "day": 4,
+       "left": "10 days left"
+      }
+     ],
+     "mode": "inset"
+    }
+   ],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Day",
+     "start": 19.847,
+     "end": 20.048
+    },
+    {
+     "word": "three,",
+     "start": 20.129,
+     "end": 20.43
+    },
+    {
+     "word": "the",
+     "start": 20.912,
+     "end": 21.033
+    },
+    {
+     "word": "whole",
+     "start": 21.133,
+     "end": 21.395
+    },
+    {
+     "word": "building",
+     "start": 21.475,
+     "end": 21.857
+    },
+    {
+     "word": "sleeps",
+     "start": 21.958,
+     "end": 22.279
+    },
+    {
+     "word": "on",
+     "start": 22.36,
+     "end": 22.44
+    },
+    {
+     "word": "the",
+     "start": 22.46,
+     "end": 22.54
+    },
+    {
+     "word": "roof",
+     "start": 22.581,
+     "end": 22.822
+    },
+    {
+     "word": "to",
+     "start": 22.882,
+     "end": 23.003
+    },
+    {
+     "word": "escape",
+     "start": 23.063,
+     "end": 23.405
+    },
+    {
+     "word": "the",
+     "start": 23.445,
+     "end": 23.545
+    },
+    {
+     "word": "heat.",
+     "start": 23.606,
+     "end": 23.847
+    }
+   ]
+  },
+  {
+   "sentence": 43,
+   "text": "Forty people on deck chairs.",
+   "start": 24.38,
+   "end": 26.512,
+   "visual": [
+    "img",
+    "N10",
+    "close:0.4,0.65"
+   ],
+   "layout": null,
+   "accent": [
+    "Forty"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Forty",
+     "start": 24.38,
+     "end": 24.722
+    },
+    {
+     "word": "people",
+     "start": 24.782,
+     "end": 25.164
+    },
+    {
+     "word": "on",
+     "start": 25.244,
+     "end": 25.325
+    },
+    {
+     "word": "deck",
+     "start": 25.385,
+     "end": 25.586
+    },
+    {
+     "word": "chairs.",
+     "start": 25.626,
+     "end": 25.948
+    }
+   ]
+  },
+  {
+   "sentence": 44,
+   "text": "He's three chairs away.",
+   "start": 26.512,
+   "end": 28.432,
+   "visual": [
+    "img",
+    "N11",
+    "close:0.7,0.5"
+   ],
+   "layout": null,
+   "accent": [
+    "three"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "He's",
+     "start": 26.512,
+     "end": 26.775
+    },
+    {
+     "word": "three",
+     "start": 26.896,
+     "end": 27.159
+    },
+    {
+     "word": "chairs",
+     "start": 27.22,
+     "end": 27.503
+    },
+    {
+     "word": "away.",
+     "start": 27.584,
+     "end": 27.867
+    }
+   ]
+  },
+  {
+   "sentence": 45,
+   "text": "You think something you would never, ever say out loud.",
+   "start": 28.432,
+   "end": 31.938,
+   "visual": [
+    "img",
+    "N11",
+    "close:0.25,0.6"
+   ],
+   "layout": null,
+   "accent": [
+    "never,",
+    "ever"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "You",
+     "start": 28.432,
+     "end": 28.593
+    },
+    {
+     "word": "think",
+     "start": 28.633,
+     "end": 28.834
+    },
+    {
+     "word": "something",
+     "start": 28.915,
+     "end": 29.257
+    },
+    {
+     "word": "you",
+     "start": 29.297,
+     "end": 29.398
+    },
+    {
+     "word": "would",
+     "start": 29.438,
+     "end": 29.599
+    },
+    {
+     "word": "never,",
+     "start": 29.78,
+     "end": 30.123
+    },
+    {
+     "word": "ever",
+     "start": 30.404,
+     "end": 30.626
+    },
+    {
+     "word": "say",
+     "start": 30.767,
+     "end": 30.928
+    },
+    {
+     "word": "out",
+     "start": 30.988,
+     "end": 31.129
+    },
+    {
+     "word": "loud.",
+     "start": 31.169,
+     "end": 31.492
+    }
+   ]
+  },
+  {
+   "sentence": 46,
+   "text": "Just to see.",
+   "start": 31.938,
+   "end": 33.157,
+   "visual": [
+    "img",
+    "N11",
+    "close:0.3,0.55"
+   ],
+   "layout": "inset",
+   "accent": [
+    "see."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Just",
+     "start": 31.938,
+     "end": 32.141
+    },
+    {
+     "word": "to",
+     "start": 32.182,
+     "end": 32.264
+    },
+    {
+     "word": "see.",
+     "start": 32.325,
+     "end": 32.549
+    }
+   ]
+  },
+  {
+   "sentence": 47,
+   "text": "He chokes on his water.",
+   "start": 33.157,
+   "end": 35.038,
+   "visual": [
+    "img",
+    "N11",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "chokes"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "He",
+     "start": 33.157,
+     "end": 33.278
+    },
+    {
+     "word": "chokes",
+     "start": 33.379,
+     "end": 33.703
+    },
+    {
+     "word": "on",
+     "start": 33.784,
+     "end": 33.845
+    },
+    {
+     "word": "his",
+     "start": 33.885,
+     "end": 34.007
+    },
+    {
+     "word": "water.",
+     "start": 34.068,
+     "end": 34.391
+    }
+   ]
+  },
+  {
+   "sentence": 48,
+   "text": "Nobody else notices a thing.",
+   "start": 35.038,
+   "end": 37.252,
+   "visual": [
+    "img",
+    "N10",
+    "close:0.6,0.6"
+   ],
+   "layout": null,
+   "accent": [
+    "Nobody"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Nobody",
+     "start": 35.038,
+     "end": 35.402
+    },
+    {
+     "word": "else",
+     "start": 35.483,
+     "end": 35.665
+    },
+    {
+     "word": "notices",
+     "start": 35.766,
+     "end": 36.19
+    },
+    {
+     "word": "a",
+     "start": 36.251,
+     "end": 36.291
+    },
+    {
+     "word": "thing.",
+     "start": 36.352,
+     "end": 36.615
+    }
+   ]
+  },
+  {
+   "sentence": 49,
+   "text": "Forty people, and only one of them heard you.",
+   "start": 37.252,
+   "end": 40.129,
+   "visual": [
+    "img",
+    "N11",
+    "close:0.75,0.45"
+   ],
+   "layout": null,
+   "accent": [
+    "only",
+    "one"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Forty",
+     "start": 37.252,
+     "end": 37.594
+    },
+    {
+     "word": "people,",
+     "start": 37.654,
+     "end": 38.057
+    },
+    {
+     "word": "and",
+     "start": 38.239,
+     "end": 38.319
+    },
+    {
+     "word": "only",
+     "start": 38.44,
+     "end": 38.641
+    },
+    {
+     "word": "one",
+     "start": 38.863,
+     "end": 38.964
+    },
+    {
+     "word": "of",
+     "start": 39.004,
+     "end": 39.084
+    },
+    {
+     "word": "them",
+     "start": 39.125,
+     "end": 39.266
+    },
+    {
+     "word": "heard",
+     "start": 39.346,
+     "end": 39.568
+    },
+    {
+     "word": "you.",
+     "start": 39.608,
+     "end": 39.729
+    }
+   ]
+  }
+ ],
+ "source": {
+  "first": 32,
+  "last": 49
+ }
+}

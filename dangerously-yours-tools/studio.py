@@ -455,7 +455,7 @@ def cmd_short(n, name, first, last, end_card):
     """Cut beats first..last (0-based) out of the episode plan into a 9:16 Short plan."""
     plan = load_plan(n)
     beats = plan["beats"][first:last + 1]
-    t0 = beats[0]["start"] - 0.3
+    t0 = max(0.0, beats[0]["start"] - 0.3)  # a Short that starts with the episode can't lead in before 0
     last_word = beats[-1]["words"][-1]["end"]
     nxt = plan["beats"][last + 1]["start"] if last + 1 < len(plan["beats"]) else last_word + 1
     audio_end = min(last_word + 0.35, nxt - 0.03)
