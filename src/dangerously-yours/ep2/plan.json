@@ -1421,7 +1421,7 @@
    "visual": [
     "img",
     "N09",
-    "close:0.6,0.4"
+    "close:0.55,0.18"
    ],
    "layout": null,
    "accent": [
@@ -2620,7 +2620,7 @@
    "visual": [
     "img",
     "N09",
-    "close:0.5,0.5"
+    "close:0.55,0.18"
    ],
    "layout": null,
    "accent": [
@@ -2816,7 +2816,7 @@
    "visual": [
     "img",
     "N09",
-    "close:0.6,0.35"
+    "close:0.55,0.15"
    ],
    "layout": null,
    "accent": [
@@ -3487,7 +3487,7 @@
    "visual": [
     "img",
     "N13",
-    "close:0.55,0.35"
+    "close:0.3,0.2"
    ],
    "layout": null,
    "accent": [
@@ -3545,7 +3545,7 @@
    "visual": [
     "img",
     "N13",
-    "close:0.5,0.4"
+    "close:0.3,0.22"
    ],
    "layout": "inset",
    "accent": [
@@ -3739,7 +3739,7 @@
    "visual": [
     "img",
     "N13",
-    "close:0.3,0.5"
+    "close:0.3,0.25"
    ],
    "layout": "inset",
    "accent": [
@@ -3899,7 +3899,7 @@
    "visual": [
     "img",
     "N13",
-    "close:0.55,0.35"
+    "close:0.3,0.2"
    ],
    "layout": null,
    "accent": [
@@ -10157,7 +10157,7 @@
     "N37",
     "full"
    ],
-   "layout": "wide",
+   "layout": null,
    "accent": [
     "elevator"
    ],
@@ -10774,7 +10774,7 @@
    "visual": [
     "img",
     "N39",
-    "close:0.5,0.4"
+    "close:0.65,0.15"
    ],
    "layout": null,
    "accent": [

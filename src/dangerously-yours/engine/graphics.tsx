@@ -228,7 +228,7 @@ const YearStamp: React.FC<{ text: string; t: number }> = ({ text, t }) => {
         <div
           style={{
             fontFamily: elite,
-            fontSize: 300,
+            fontSize: text.length > 4 ? 220 : 300,
             color: CRIMSON,
             border: `14px solid ${CRIMSON}`,
             padding: "10px 50px",
@@ -373,7 +373,7 @@ const Calendar: React.FC<{ month: string; day: number; left?: string; t: number 
           <div style={{ flex: 1, minHeight: 0, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: elite, fontSize: left ? 250 : 320, lineHeight: 1, color: INK }}>{day}</div>
           {left ? (
             <div style={{ height: "24%", display: "flex", alignItems: "center", justifyContent: "center", borderTop: `4px dashed ${INK}` }}>
-              <Written text={left} t={t} delay={0.25} dur={0.6} size={58} color={CRIMSON} />
+              <Written text={left} t={t} delay={0.25} dur={0.6} size={left.length > 11 ? 46 : 58} color={CRIMSON} />
             </div>
           ) : null}
         </div>
