@@ -33,6 +33,43 @@
    ]
   },
   "imageFiles": {
+   "N01": "dangerously-yours-ep3/img/N01.png",
+   "N02": "dangerously-yours-ep3/img/N02.png",
+   "N03": "dangerously-yours-ep3/img/N03.png",
+   "N04": "dangerously-yours-ep3/img/N04.png",
+   "N05": "dangerously-yours-ep3/img/N05.png",
+   "N06": "dangerously-yours-ep3/img/N06.png",
+   "N07": "dangerously-yours-ep3/img/N07.png",
+   "N08": "dangerously-yours-ep3/img/N08.png",
+   "N09": "dangerously-yours-ep3/img/N09.png",
+   "N10": "dangerously-yours-ep3/img/N10.png",
+   "N11": "dangerously-yours-ep3/img/N11.png",
+   "N12": "dangerously-yours-ep3/img/N12.png",
+   "N14": "dangerously-yours-ep3/img/N14.png",
+   "N15": "dangerously-yours-ep3/img/N15.png",
+   "N16": "dangerously-yours-ep3/img/N16.png",
+   "N17": "dangerously-yours-ep3/img/N17.png",
+   "N18": "dangerously-yours-ep3/img/N18.png",
+   "N19": "dangerously-yours-ep3/img/N19.png",
+   "N20": "dangerously-yours-ep3/img/N20.png",
+   "N21": "dangerously-yours-ep3/img/N21.png",
+   "N22": "dangerously-yours-ep3/img/N22.png",
+   "N23": "dangerously-yours-ep3/img/N23.png",
+   "N24": "dangerously-yours-ep3/img/N24.png",
+   "N25": "dangerously-yours-ep3/img/N25.png",
+   "N26": "dangerously-yours-ep3/img/N26.png",
+   "N27": "dangerously-yours-ep3/img/N27.png",
+   "N28": "dangerously-yours-ep3/img/N28.png",
+   "N29": "dangerously-yours-ep3/img/N29.png",
+   "N30": "dangerously-yours-ep3/img/N30.png",
+   "N32": "dangerously-yours-ep3/img/N32.png",
+   "N33": "dangerously-yours-ep3/img/N33.png",
+   "N34": "dangerously-yours-ep3/img/N34.png",
+   "N35": "dangerously-yours-ep3/img/N35.png",
+   "N36": "dangerously-yours-ep3/img/N36.png",
+   "N37": "dangerously-yours-ep3/img/N37.png",
+   "N38": "dangerously-yours-ep3/img/N38.png",
+   "N39": "dangerously-yours-ep3/img/N39.png",
    "ep1/N63": "dangerously-yours-ep1/img/N63.png"
   },
   "sfxFiles": {
@@ -43,13 +80,17 @@
    "drone-hit": "dangerously-yours-library/sfx/drone-hit.mp3",
    "exhale": "dangerously-yours-library/sfx/exhale.mp3",
    "fabric": "dangerously-yours-library/sfx/fabric.mp3",
+   "foghorn": "dangerously-yours-library/sfx/foghorn.mp3",
    "footsteps": "dangerously-yours-library/sfx/footsteps.mp3",
    "glass-shimmer": "dangerously-yours-library/sfx/glass-shimmer.mp3",
    "heartbeat": "dangerously-yours-library/sfx/heartbeat.mp3",
    "heartbeat-slow": "dangerously-yours-library/sfx/heartbeat-slow.mp3",
+   "intercom-click": "dangerously-yours-library/sfx/intercom-click.mp3",
    "low-swell": "dangerously-yours-library/sfx/low-swell.mp3",
+   "monitor-beep": "dangerously-yours-library/sfx/monitor-beep.mp3",
    "page-turn": "dangerously-yours-library/sfx/page-turn.mp3",
    "quill": "dangerously-yours-library/sfx/quill.mp3",
+   "sea-fog": "dangerously-yours-library/sfx/sea-fog.mp3",
    "sting": "dangerously-yours-library/sfx/sting.mp3",
    "whoosh-dark": "dangerously-yours-library/sfx/whoosh-dark.mp3"
   }
@@ -139,13 +180,6 @@
    "refs": [
     "HER",
     "HIM"
-   ]
-  },
-  "N13": {
-   "status": "new",
-   "prompt": "Close-up of an ice cube pressed to the pale inside of a woman's wrist, meltwater running down, blue veins, desk lamp light; the only crimson is the ice glinting with reflected red light",
-   "refs": [
-    "HER"
    ]
   },
   "N14": {
@@ -3162,8 +3196,8 @@
    "end": 132.413,
    "visual": [
     "img",
-    "N13",
-    "full"
+    "N16",
+    "close:0.3,0.55"
    ],
    "layout": null,
    "accent": [
@@ -9327,8 +9361,8 @@
    "end": 413.504,
    "visual": [
     "img",
-    "N31",
-    "full"
+    "N06",
+    "close:0.2,0.45"
    ],
    "layout": "wide",
    "accent": [
@@ -12005,50 +12039,8 @@
    ]
   }
  ],
- "unused_images": [],
- "missing": [
-  "image N01",
-  "image N02",
-  "image N03",
-  "image N04",
-  "image N05",
-  "image N06",
-  "image N07",
-  "image N08",
-  "image N09",
-  "image N10",
-  "image N11",
-  "image N12",
-  "image N13",
-  "image N14",
-  "image N15",
-  "image N16",
-  "image N17",
-  "image N18",
-  "image N19",
-  "image N20",
-  "image N21",
-  "image N22",
-  "image N23",
-  "image N24",
-  "image N25",
-  "image N26",
-  "image N27",
-  "image N28",
-  "image N29",
-  "image N30",
-  "image N31",
-  "image N32",
-  "image N33",
-  "image N34",
-  "image N35",
-  "image N36",
-  "image N37",
-  "image N38",
-  "image N39",
-  "sound foghorn",
-  "sound intercom-click",
-  "sound monitor-beep",
-  "sound sea-fog"
- ]
+ "unused_images": [
+  "N31"
+ ],
+ "missing": []
 }
