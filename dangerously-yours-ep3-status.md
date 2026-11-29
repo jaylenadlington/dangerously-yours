@@ -10,11 +10,12 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | 1 Concept | 0 | 10 |
 | 2 Script | 0 | 0 |
 | 3 Voiceover | 7,281 | 0 |
+| 5 Character reference (Lucan) | 265 | 0 |
 | 1 | Concept: title, creature, setting, hook, twist, keyword check | this file, Concept section | [x] |
 | 2 | Script | dangerously-yours-ep3-script.md | [x] |
 | 3 | Voiceover | dangerously-yours-ep3-voiceover.mp3 | [x] |
 | 4 | Scene plan and image list (with credit estimate) | dangerously-yours-ep3-plan.md | [x] |
-| 5 | Character reference images | dangerously-yours-ep3-review/images-*.jpg | [ ] |
+| 5 | Character reference images | dangerously-yours-ep3-review/images-*.jpg | [x] |
 | 6 | All images | dangerously-yours-ep3-review/images-*.jpg | [ ] |
 | 7 | Storyboard (one still per line) | dangerously-yours-ep3-review/storyboard-*.jpg | [ ] |
 | 8 | Final video (rendered, glitch-scanned, previewed) | dangerously-yours-ep3-video/dangerously-yours-ep3-preview-720p.mp4 | [ ] |
@@ -38,3 +39,5 @@ Approved 29 Nov 2026.
 |---|---|---|
 
 ## Notes
+
+- 29 Nov: user asked for a few shirtless scenes of Lucan: N07, N14, N18, N25 (suggestive, not sexual).
