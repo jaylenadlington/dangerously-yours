@@ -19,7 +19,7 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | 5 | Character reference images | dangerously-yours-ep3-review/images-*.jpg | [x] |
 | 6 | All images | dangerously-yours-ep3-review/images-*.jpg | [x] |
 | 7 | Storyboard (one still per line) | dangerously-yours-ep3-review/storyboard-*.jpg | [x] |
-| 8 | Final video (rendered, glitch-scanned, previewed) | dangerously-yours-ep3-video/dangerously-yours-ep3-preview-720p.mp4 | [ ] |
+| 8 | Final video (rendered, glitch-scanned, previewed) | dangerously-yours-ep3-video/dangerously-yours-ep3-preview-720p.mp4 | [x] |
 | 9 | YouTube upload pack: title, description, chapters, tags, captions, thumbnail, settings | dangerously-yours-ep3-publish.json → dangerously-yours-ep3-upload-guide.html, dangerously-yours-ep3-thumbnail.jpg, dangerously-yours-ep3-captions.srt | [ ] |
 | 10 | 3 Shorts with titles and descriptions | dangerously-yours-ep3-shorts/ | [ ] |
 
