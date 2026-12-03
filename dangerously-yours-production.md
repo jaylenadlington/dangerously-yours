@@ -24,7 +24,7 @@ Every story happens somewhere in **Vesper County**, one fictional county that ru
 |---|---|---|---|---|
 | 1 | The Larkspur Inn | The mountain pass | Isolation, winter, candlelight | Episode 1 |
 | 2 | The Marlow building | Vesper City | Heat, neon, rooftops | Episode 2 |
-| 3 | The Gull Point Sleep Clinic | The coast | Fog, night shifts, the sea | Planned for episode 3 |
+| 3 | The Gull Point Sleep Clinic | The coast | Fog, night shifts, the sea | Episode 3 |
 | 4 | The Vesper College archive | The college town | Old books, candlelight, secrets | Not yet used |
 | 5 | Ashmere | The lake town | Autumn, water, the past | Not yet used |
 

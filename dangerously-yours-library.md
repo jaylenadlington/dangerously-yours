@@ -156,6 +156,50 @@ Sounds in public/dangerously-yours-library/sfx/ are used by name. Rebuilt by `st
 | `ep2/N38` | An empty foam-lined recording booth at night, headphones resting on the chair, nobody there, the small light box above the door glowing crimson by itself | — |
 | `ep2/N39` | In the doorway of a dark booth, a tall man standing close behind a woman with dark hair in a loose bun seen from behind as she faces a microphone, his ember red eyes looking straight at the viewer over her shoulder; the eyes are the crimson accent | HER HIM |
 
+## Images from ep3: What If Your Crush Could Feel Everything You Do… and He Was an Incubus?
+
+| Use as | Shows | Characters |
+|---|---|---|
+| `ep3/N01` | A sleep clinic night technician's desk in the dark: a wall of six glowing monitors showing grainy infrared views of sleeping patients and brainwave traces, a woman with dark hair in a loose bun and navy scrubs seen from behind in a desk chair; the only crimson is one small recording light on the desk | HER |
+| `ep3/N02` | Grainy infrared night-vision security camera view from a high corner of a dark sleep lab bedroom: a man lying on his back in a narrow bed, electrode wires running from his scalp and chest to a bedside box, eyes closed; the only crimson is a tiny standby light on the bedside box | HIM |
+| `ep3/N03` | Grainy infrared night-vision camera view of a man lying in a sleep lab bed covered in electrode wires, eyes closed, one hand raised to the side of his own neck, fingers pressing there; the only crimson is a tiny standby light on the bedside box | HIM |
+| `ep3/N04` | Grainy infrared night-vision close-up of a man in a sleep lab bed with electrode wires on his scalp, head turned to stare straight up into the camera lens, eyes catching the light and glinting crimson, unsettling | HIM |
+| `ep3/N05` | From behind, a woman with dark hair in a loose bun rubbing a knot at the side of her neck with one hand, sitting at a glowing monitor desk at night, navy scrubs; a crimson hair tie in her bun | HER |
+| `ep3/N06` | Exterior of a low modern sleep clinic on a cliff above the sea at night, thick rolling fog, a distant lighthouse beam cutting through it, the ocean black below; one window glowing crimson | — |
+| `ep3/N07` | Close-up of a woman's careful hands pressing small round electrode discs onto a shirtless man's bare chest and the side of his neck, his lean muscled torso in low light, wires trailing, clinical and quietly intimate; one electrode wire is crimson | HER HIM |
+| `ep3/N08` | A tall man in his mid-thirties with black hair and a thin scar through one eyebrow, wearing a dark T-shirt, sitting on the edge of a sleep lab bed with electrode wires trailing from his scalp, looking at the viewer with unsettling calm; one crimson wire | HIM |
+| `ep3/N09` | Close-up portrait of a man in his mid-thirties, black hair falling over his forehead, a thin pale scar cutting through one eyebrow, face half in shadow, a slow knowing look; the only crimson is a faint glint in his eyes | HIM |
+| `ep3/N10` | Close-up of a woman's finger pressing the talk button on an old desk intercom speaker at night, the button glowing crimson | HER |
+| `ep3/N11` | Seen from behind a woman with dark hair in a loose bun standing at a large observation window in a dark corridor, looking into a dim sleep lab bedroom where a man sits up in bed watching her; crimson standby light inside | HER HIM |
+| `ep3/N12` | Close-up of two hands pressed flat on either side of a pane of glass, palm to palm, a woman's small hand and a man's larger hand, a soft bloom of fog spreading on the glass around his palm; the only crimson is a thin red light reflected in the glass | HER HIM |
+| `ep3/N13` | Close-up on a night-shift desk: a woman's fingertips lifting a single glistening ice cube out of a paper cup full of ice, cold droplets falling, desk lamp light and monitor glow behind; the paper cup is crimson. Only her hand is in frame | HER |
+| `ep3/N14` | A shirtless man in a sleep lab bed behind glass shivering hard, bare shoulders and chest tense, eyes shut, jaw clenched, gripping the sheet at his waist, electrode wires on his chest trembling; crimson standby light beside the bed | HIM |
+| `ep3/N15` | Woodcut-style medieval book illustration in ink: a horned shadowy demon figure leaning over a sleeping woman in a canopy bed at night, a candle on the floor, old engraving cross-hatching, no text; the candle flame is crimson | — |
+| `ep3/N16` | A paper cup of black coffee on a cluttered night-shift desk beside a keyboard and clipboard, a thin curl of steam, monitor glow; the cup sleeve is crimson | — |
+| `ep3/N17` | From behind, a woman at a monitor desk at night pulling the tie out of her bun so her dark wavy hair falls loose down her back, monitors glowing around her; the hair tie in her hand is crimson | HER |
+| `ep3/N18` | A shirtless man jolting upright in a sleep lab bed in a dark room, sheet at his waist, electrode wires pulled taut from his scalp and bare chest, chest heaving, staring toward the observation window; the crimson standby light beside the bed | HIM |
+| `ep3/N19` | A dark observation window into a sleep lab bedroom fogging over from the inside, the fog forming only around the blurred silhouette of a man standing close to the glass; a crimson light glows through the fog | — |
+| `ep3/N20` | Close-up of a woman's hand holding a phone at night, the screen fogging over with condensation as if breathed on, a blank message bubble beneath the fog; the phone case is crimson | HER |
+| `ep3/N21` | A dream: a long sleep clinic hallway at night filled waist-deep with soft rolling fog, humming fluorescent lights overhead, a tall man in a dark T-shirt with no wires standing in the fog at the end of the hall, waiting; the only crimson is an exit light | HIM |
+| `ep3/N22` | A dream in a fog-filled hallway: a tall man standing close behind a woman with dark hair in a loose bun seen from behind, his hand resting at the side of her neck, his head bowed toward her hair, intimate, fog swirling around them; the only crimson is a distant exit light | HER HIM |
+| `ep3/N23` | Two close silhouettes almost lost in thick white fog, the fog closing over them, soft and dreamlike; a faint crimson glow at the heart of the fog | — |
+| `ep3/N24` | A woman asleep slumped over a keyboard at a monitor desk at dawn, seen from behind and above, her face hidden in the crook of her arm, dark hair spilling, monitors glowing, grey dawn light at the window; a crimson light on the desk | HER |
+| `ep3/N25` | A shirtless man asleep peacefully in a sleep lab bed for the first time, deep and soft, one arm thrown above his head, sheet at his waist, electrode wires slack on his bare chest, faint dawn light, tender; the only crimson is a standby light | HIM |
+| `ep3/N26` | From behind, a woman asleep at the wheel of a parked car at night, head against the side window, a red traffic light glowing through the foggy windscreen; the traffic light is the crimson accent | HER |
+| `ep3/N27` | A romantic 18th-century style painting reinterpreted in ink: a woman in a white nightgown asleep draped backwards across a bed, a small hunched demon crouched on her chest staring out, a dark curtain behind, no text; the curtain is crimson | — |
+| `ep3/N28` | A clinic supervisor's office in grey morning light with a foggy sea visible through the window: a Black woman doctor in her fifties with close-cropped grey natural hair and reading glasses, in a white coat, sitting at her desk and frowning at grainy security footage on a monitor, sharp and composed; the only crimson is a pen in her hand | — |
+| `ep3/N29` | Grainy infrared night-vision camera view of an empty sleep lab bed, the sheets thrown back, electrode wires dangling to the floor, no one in the room; a tiny crimson standby light | — |
+| `ep3/N30` | A woman's hand sliding a long paper printout of a heart monitor strip across a desk, two wavy trace lines printed on it, the lower trace in crimson, no text | — |
+| `ep3/N31` | A clifftop coast road at dawn in fog so thick the sea is invisible, the clinic's lights faint in the white, a lighthouse beam fading; the only crimson is a single tail light | — |
+| `ep3/N32` | Close-up of a woman's fingers slowly peeling a small round electrode off the side of a man's neck, the wire coming away; the wire is crimson | HER HIM |
+| `ep3/N33` | A man in a sleep lab bed watching a woman closely as she leans over him removing wires, his eyes steady on her, her face turned away from the viewer, dawn light; one crimson wire in her hand | HER HIM |
+| `ep3/N34` | Extreme close-up of a woman's jaw and throat in profile, two fingers pressed to her own pulse at the neck, lips parted, the rest of her face out of frame in shadow; her lips are the crimson accent | HER |
+| `ep3/N35` | In thin dawn fog, a tall man standing very close in front of a woman with dark hair in a loose bun seen from behind, his forehead almost touching hers, his hand on her wrist, quiet and devastating; the only crimson is the sunrise glow in the fog | HER HIM |
+| `ep3/N36` | A tall man's silhouette walking away down a clifftop coast road into thick fog at sunrise, hands in his pockets, getting smaller; the sun a pale crimson disc in the fog | HIM |
+| `ep3/N37` | Grainy infrared night-vision camera view of an old bearded fisherman asleep on his back in a sleep lab bed with electrode wires, mouth open snoring; a tiny crimson standby light | — |
+| `ep3/N38` | From behind, a woman with dark hair in a loose bun at a monitor desk at night, her head beginning to nod forward with sleep, and a tall dark figure leaning down out of the shadows behind her, his mouth almost at her ear; the only crimson is a recording light on the desk | HER HIM |
+| `ep3/N39` | A long empty sleep clinic corridor at night, four doors with observation windows, one window at the end faintly fogged, fluorescent light, linoleum shine; one crimson exit light | — |
+
 ## Sounds
 
 | Name | Sound |
@@ -181,6 +225,7 @@ Sounds in public/dangerously-yours-library/sfx/ are used by name. Rebuilt by `st
 | `fire-bed` |  |
 | `fire-out` | fire hisses out |
 | `flame-flutter` | candle flutter |
+| `foghorn` |  |
 | `footsteps` | footsteps |
 | `frost-crackle` | frost crackle |
 | `glass-shimmer` | ice clinks in a glass |
@@ -188,10 +233,12 @@ Sounds in public/dangerously-yours-library/sfx/ are used by name. Rebuilt by `st
 | `heartbeat-slow` | slow heartbeat |
 | `heartbeat` | heartbeat |
 | `ice-crackle` | ice crackle |
+| `intercom-click` |  |
 | `keys` | keys jingle |
 | `kneel` | kneel |
 | `low-swell` | low swell |
 | `match` | match strike |
+| `monitor-beep` |  |
 | `on-air-buzz` | On Air light buzzes on |
 | `oven-tray` | oven tray clink |
 | `page-riffle` | pages riffle |
@@ -201,6 +248,7 @@ Sounds in public/dangerously-yours-library/sfx/ are used by name. Rebuilt by `st
 | `power-down` | power dies (buzz + clunk) |
 | `quill` | pen scratch |
 | `radio` | radio static + muffled weatherman |
+| `sea-fog` |  |
 | `seeds-pour` | seeds pour |
 | `seeds-scatter` | seeds scatter |
 | `sizzle` | skin sizzle |

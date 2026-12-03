@@ -13,6 +13,8 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | 5 Character reference (Lucan) | 265 | 0 |
 | 6 Images (38 + 2 redos) and 4 sounds | 11,260 | 0 |
 | 9 Upload pack (thumbnail art, 3 title scores, 1 keyword search) | 339 | 20 |
+| 10 Shorts (3 title scores) | 0 | 15 |
+| **Total** | **19,145** | **45** |
 | 1 | Concept: title, creature, setting, hook, twist, keyword check | this file, Concept section | [x] |
 | 2 | Script | dangerously-yours-ep3-script.md | [x] |
 | 3 | Voiceover | dangerously-yours-ep3-voiceover.mp3 | [x] |
@@ -22,7 +24,7 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | 7 | Storyboard (one still per line) | dangerously-yours-ep3-review/storyboard-*.jpg | [x] |
 | 8 | Final video (rendered, glitch-scanned, previewed) | dangerously-yours-ep3-video/dangerously-yours-ep3-preview-720p.mp4 | [x] |
 | 9 | YouTube upload pack: title, description, chapters, tags, captions, thumbnail, settings | dangerously-yours-ep3-publish.json → dangerously-yours-ep3-upload-guide.html, dangerously-yours-ep3-thumbnail.jpg, dangerously-yours-ep3-captions.srt | [x] |
-| 10 | 3 Shorts with titles and descriptions | dangerously-yours-ep3-shorts/ | [ ] |
+| 10 | 3 Shorts with titles and descriptions | dangerously-yours-ep3-shorts/ | [x] |
 
 ## Concept
 Approved 29 Nov 2026.
