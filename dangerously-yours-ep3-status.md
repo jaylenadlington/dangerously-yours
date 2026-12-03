@@ -12,6 +12,7 @@ dangerously-yours-production.md (goals, budget, YouTube safety), dangerously-you
 | 3 Voiceover | 7,281 | 0 |
 | 5 Character reference (Lucan) | 265 | 0 |
 | 6 Images (38 + 2 redos) and 4 sounds | 11,260 | 0 |
+| 9 Upload pack (thumbnail art, 3 title scores, 1 keyword search) | 339 | 20 |
 | 1 | Concept: title, creature, setting, hook, twist, keyword check | this file, Concept section | [x] |
 | 2 | Script | dangerously-yours-ep3-script.md | [x] |
 | 3 | Voiceover | dangerously-yours-ep3-voiceover.mp3 | [x] |

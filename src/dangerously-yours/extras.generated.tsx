@@ -10,9 +10,10 @@ import ep2_shorts_he_hears_it from "./ep2/shorts/he-hears-it.json";
 import ep2_shorts_thank_you from "./ep2/shorts/thank-you.json";
 import ep1_thumbnail from "./ep1/thumbnail.json";
 import ep2_thumbnail from "./ep2/thumbnail.json";
+import ep3_thumbnail from "./ep3/thumbnail.json";
 
 const SHORT_PLANS: Plan[] = [ep1_shorts_no_heartbeat as unknown as Plan, ep1_shorts_there_he_is as unknown as Plan, ep1_shorts_vampire_guest as unknown as Plan, ep2_shorts_forty_people as unknown as Plan, ep2_shorts_he_hears_it as unknown as Plan, ep2_shorts_thank_you as unknown as Plan];
-const THUMB_SPECS: ThumbSpec[] = [ep1_thumbnail as unknown as ThumbSpec, ep2_thumbnail as unknown as ThumbSpec];
+const THUMB_SPECS: ThumbSpec[] = [ep1_thumbnail as unknown as ThumbSpec, ep2_thumbnail as unknown as ThumbSpec, ep3_thumbnail as unknown as ThumbSpec];
 
 export const SHORTS = SHORT_PLANS.map((plan) => ({
   id: plan.episode.id,

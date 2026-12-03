@@ -1,0 +1,12 @@
+{
+  "id": "dangerously-yours-ep3-thumbnail",
+  "image": "dangerously-yours-ep3/img/T01.png",
+  "focus": [0.55, 0.4],
+  "zoom": 1.0,
+  "side": "left",
+  "lines": [
+    { "text": "DON'T", "color": "cream", "size": 112 },
+    { "text": "FALL", "color": "cream", "size": 112 },
+    { "text": "ASLEEP.", "color": "crimson", "size": 124 }
+  ]
+}
