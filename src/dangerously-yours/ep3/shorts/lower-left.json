@@ -1,0 +1,1024 @@
+{
+ "episode": {
+  "id": "dangerously-yours-ep3-short-lower-left",
+  "title": "What If Your Crush Could Feel Everything You Do\u2026 and He Was an Incubus?",
+  "duration": 46.17,
+  "endscreen": {
+   "seconds": 15,
+   "prompt": "Would you let him?"
+  },
+  "outdoor": [
+   "N06",
+   "N31",
+   "N36"
+  ],
+  "snow": [],
+  "plates": {},
+  "sound": {
+   "voiceover": "dangerously-yours-ep3/voiceover.mp3",
+   "ambience": {
+    "name": "sea-fog",
+    "outdoor": 0.26,
+    "indoor": 0.08
+   },
+   "beds": [],
+   "silence": [],
+   "bed_markers": [
+    "fog-bed-start"
+   ]
+  },
+  "imageFiles": {
+   "N01": "dangerously-yours-ep3/img/N01.png",
+   "N02": "dangerously-yours-ep3/img/N02.png",
+   "N03": "dangerously-yours-ep3/img/N03.png",
+   "N04": "dangerously-yours-ep3/img/N04.png",
+   "N05": "dangerously-yours-ep3/img/N05.png",
+   "N06": "dangerously-yours-ep3/img/N06.png",
+   "N07": "dangerously-yours-ep3/img/N07.png",
+   "N08": "dangerously-yours-ep3/img/N08.png",
+   "N09": "dangerously-yours-ep3/img/N09.png",
+   "N10": "dangerously-yours-ep3/img/N10.png",
+   "N11": "dangerously-yours-ep3/img/N11.png",
+   "N12": "dangerously-yours-ep3/img/N12.png",
+   "N13": "dangerously-yours-ep3/img/N13.png",
+   "N14": "dangerously-yours-ep3/img/N14.png",
+   "N15": "dangerously-yours-ep3/img/N15.png",
+   "N16": "dangerously-yours-ep3/img/N16.png",
+   "N17": "dangerously-yours-ep3/img/N17.png",
+   "N18": "dangerously-yours-ep3/img/N18.png",
+   "N19": "dangerously-yours-ep3/img/N19.png",
+   "N20": "dangerously-yours-ep3/img/N20.png",
+   "N21": "dangerously-yours-ep3/img/N21.png",
+   "N22": "dangerously-yours-ep3/img/N22.png",
+   "N23": "dangerously-yours-ep3/img/N23.png",
+   "N24": "dangerously-yours-ep3/img/N24.png",
+   "N25": "dangerously-yours-ep3/img/N25.png",
+   "N26": "dangerously-yours-ep3/img/N26.png",
+   "N27": "dangerously-yours-ep3/img/N27.png",
+   "N28": "dangerously-yours-ep3/img/N28.png",
+   "N29": "dangerously-yours-ep3/img/N29.png",
+   "N30": "dangerously-yours-ep3/img/N30.png",
+   "N32": "dangerously-yours-ep3/img/N32.png",
+   "N33": "dangerously-yours-ep3/img/N33.png",
+   "N34": "dangerously-yours-ep3/img/N34.png",
+   "N35": "dangerously-yours-ep3/img/N35.png",
+   "N36": "dangerously-yours-ep3/img/N36.png",
+   "N37": "dangerously-yours-ep3/img/N37.png",
+   "N38": "dangerously-yours-ep3/img/N38.png",
+   "N39": "dangerously-yours-ep3/img/N39.png",
+   "ep1/N63": "dangerously-yours-ep1/img/N63.png"
+  },
+  "sfxFiles": {
+   "bed-creak": "dangerously-yours-library/sfx/bed-creak.mp3",
+   "book-open": "dangerously-yours-library/sfx/book-open.mp3",
+   "breath-in": "dangerously-yours-library/sfx/breath-in.mp3",
+   "clock-tick": "dangerously-yours-library/sfx/clock-tick.mp3",
+   "drone-hit": "dangerously-yours-library/sfx/drone-hit.mp3",
+   "exhale": "dangerously-yours-library/sfx/exhale.mp3",
+   "fabric": "dangerously-yours-library/sfx/fabric.mp3",
+   "foghorn": "dangerously-yours-library/sfx/foghorn.mp3",
+   "footsteps": "dangerously-yours-library/sfx/footsteps.mp3",
+   "glass-shimmer": "dangerously-yours-library/sfx/glass-shimmer.mp3",
+   "heartbeat": "dangerously-yours-library/sfx/heartbeat.mp3",
+   "heartbeat-slow": "dangerously-yours-library/sfx/heartbeat-slow.mp3",
+   "intercom-click": "dangerously-yours-library/sfx/intercom-click.mp3",
+   "low-swell": "dangerously-yours-library/sfx/low-swell.mp3",
+   "monitor-beep": "dangerously-yours-library/sfx/monitor-beep.mp3",
+   "page-turn": "dangerously-yours-library/sfx/page-turn.mp3",
+   "quill": "dangerously-yours-library/sfx/quill.mp3",
+   "sea-fog": "dangerously-yours-library/sfx/sea-fog.mp3",
+   "sting": "dangerously-yours-library/sfx/sting.mp3",
+   "whoosh-dark": "dangerously-yours-library/sfx/whoosh-dark.mp3"
+  },
+  "clip": {
+   "audioStart": 0.0,
+   "audioEnd": 44.317,
+   "endCard": "The full story is on the channel.",
+   "episodeTitle": "What If Your Crush Could Feel Everything You Do\u2026 and He Was an Incubus?"
+  }
+ },
+ "beats": [
+  {
+   "sentence": 0,
+   "text": "It's 3:12 in the morning when you rub the knot in your neck, and the man in Room 4 reaches for his.",
+   "start": 0.16,
+   "end": 7.272,
+   "visual": [
+    "img",
+    "N01",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "3:12",
+    "knot",
+    "Room",
+    "4"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [
+    {
+     "word": 0,
+     "time": 0.16,
+     "visual": [
+      "g",
+      "clock",
+      "3:12"
+     ],
+     "mode": "inset"
+    },
+    {
+     "word": 9,
+     "time": 2.708,
+     "visual": [
+      "img",
+      "N05",
+      "full"
+     ],
+     "mode": "full"
+    },
+    {
+     "word": 17,
+     "time": 4.734,
+     "visual": [
+      "img",
+      "N03",
+      "full"
+     ],
+     "mode": "full"
+    }
+   ],
+   "sfx": [
+    {
+     "word": 0,
+     "time": 0.16,
+     "name": "fog-bed-start",
+     "volume": 0.3
+    },
+    {
+     "word": 0,
+     "time": 0.16,
+     "name": "monitor-beep",
+     "volume": 0.25
+    }
+   ],
+   "words": [
+    {
+     "word": "It's",
+     "start": 0.16,
+     "end": 0.341
+    },
+    {
+     "word": "3:12",
+     "start": 0.822,
+     "end": 1.123
+    },
+    {
+     "word": "in",
+     "start": 1.164,
+     "end": 1.244
+    },
+    {
+     "word": "the",
+     "start": 1.284,
+     "end": 1.364
+    },
+    {
+     "word": "morning",
+     "start": 1.424,
+     "end": 1.805
+    },
+    {
+     "word": "when",
+     "start": 1.986,
+     "end": 2.126
+    },
+    {
+     "word": "you",
+     "start": 2.146,
+     "end": 2.287
+    },
+    {
+     "word": "rub",
+     "start": 2.327,
+     "end": 2.528
+    },
+    {
+     "word": "the",
+     "start": 2.568,
+     "end": 2.648
+    },
+    {
+     "word": "knot",
+     "start": 2.708,
+     "end": 2.929
+    },
+    {
+     "word": "in",
+     "start": 2.989,
+     "end": 3.049
+    },
+    {
+     "word": "your",
+     "start": 3.089,
+     "end": 3.23
+    },
+    {
+     "word": "neck,",
+     "start": 3.27,
+     "end": 3.531
+    },
+    {
+     "word": "and",
+     "start": 4.092,
+     "end": 4.193
+    },
+    {
+     "word": "the",
+     "start": 4.233,
+     "end": 4.313
+    },
+    {
+     "word": "man",
+     "start": 4.353,
+     "end": 4.554
+    },
+    {
+     "word": "in",
+     "start": 4.594,
+     "end": 4.674
+    },
+    {
+     "word": "Room",
+     "start": 4.734,
+     "end": 4.935
+    },
+    {
+     "word": "4",
+     "start": 5.035,
+     "end": 5.336
+    },
+    {
+     "word": "reaches",
+     "start": 5.497,
+     "end": 5.858
+    },
+    {
+     "word": "for",
+     "start": 5.918,
+     "end": 6.078
+    },
+    {
+     "word": "his.",
+     "start": 6.118,
+     "end": 6.319
+    }
+   ]
+  },
+  {
+   "sentence": 1,
+   "text": "Lucan Ashby.",
+   "start": 7.272,
+   "end": 9.062,
+   "visual": [
+    "img",
+    "N09",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "Lucan",
+    "Ashby."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Lucan",
+     "start": 7.272,
+     "end": 7.613
+    },
+    {
+     "word": "Ashby.",
+     "start": 7.774,
+     "end": 8.175
+    }
+   ]
+  },
+  {
+   "sentence": 2,
+   "text": "Thirty-four.",
+   "start": 9.062,
+   "end": 10.493,
+   "visual": [
+    "img",
+    "N08",
+    "close:0.5,0.15"
+   ],
+   "layout": null,
+   "accent": [
+    "Thirty-four."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Thirty-four.",
+     "start": 9.062,
+     "end": 9.646
+    }
+   ]
+  },
+  {
+   "sentence": 3,
+   "text": "Black hair, a scar through one eyebrow, smells like rain on hot stone.",
+   "start": 10.493,
+   "end": 16.267,
+   "visual": [
+    "img",
+    "N09",
+    "close:0.45,0.35"
+   ],
+   "layout": null,
+   "accent": [
+    "scar",
+    "rain"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Black",
+     "start": 10.493,
+     "end": 10.774
+    },
+    {
+     "word": "hair,",
+     "start": 10.834,
+     "end": 11.134
+    },
+    {
+     "word": "a",
+     "start": 11.555,
+     "end": 11.596
+    },
+    {
+     "word": "scar",
+     "start": 11.656,
+     "end": 11.956
+    },
+    {
+     "word": "through",
+     "start": 11.996,
+     "end": 12.217
+    },
+    {
+     "word": "one",
+     "start": 12.337,
+     "end": 12.478
+    },
+    {
+     "word": "eyebrow,",
+     "start": 12.598,
+     "end": 13.059
+    },
+    {
+     "word": "smells",
+     "start": 13.56,
+     "end": 13.881
+    },
+    {
+     "word": "like",
+     "start": 13.921,
+     "end": 14.081
+    },
+    {
+     "word": "rain",
+     "start": 14.101,
+     "end": 14.502
+    },
+    {
+     "word": "on",
+     "start": 14.602,
+     "end": 14.703
+    },
+    {
+     "word": "hot",
+     "start": 14.783,
+     "end": 15.003
+    },
+    {
+     "word": "stone.",
+     "start": 15.104,
+     "end": 15.464
+    }
+   ]
+  },
+  {
+   "sentence": 4,
+   "text": "Admitted to the Gull Point Sleep Clinic for one reason.",
+   "start": 16.267,
+   "end": 19.889,
+   "visual": [
+    "img",
+    "N06",
+    "full"
+   ],
+   "layout": "wide",
+   "accent": [
+    "Gull",
+    "Point"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 0,
+     "time": 16.267,
+     "name": "foghorn",
+     "volume": 0.35
+    }
+   ],
+   "words": [
+    {
+     "word": "Admitted",
+     "start": 16.267,
+     "end": 16.649
+    },
+    {
+     "word": "to",
+     "start": 16.689,
+     "end": 16.77
+    },
+    {
+     "word": "the",
+     "start": 16.81,
+     "end": 16.911
+    },
+    {
+     "word": "Gull",
+     "start": 16.971,
+     "end": 17.192
+    },
+    {
+     "word": "Point",
+     "start": 17.233,
+     "end": 17.494
+    },
+    {
+     "word": "Sleep",
+     "start": 17.535,
+     "end": 17.816
+    },
+    {
+     "word": "Clinic",
+     "start": 17.837,
+     "end": 18.179
+    },
+    {
+     "word": "for",
+     "start": 18.259,
+     "end": 18.42
+    },
+    {
+     "word": "one",
+     "start": 18.621,
+     "end": 18.762
+    },
+    {
+     "word": "reason.",
+     "start": 18.843,
+     "end": 19.185
+    }
+   ]
+  },
+  {
+   "sentence": 5,
+   "text": "He hasn't slept in nine years.",
+   "start": 19.889,
+   "end": 22.99,
+   "visual": [
+    "img",
+    "N08",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "nine",
+    "years."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "He",
+     "start": 19.889,
+     "end": 19.99
+    },
+    {
+     "word": "hasn't",
+     "start": 20.03,
+     "end": 20.333
+    },
+    {
+     "word": "slept",
+     "start": 20.434,
+     "end": 20.817
+    },
+    {
+     "word": "in",
+     "start": 20.978,
+     "end": 21.079
+    },
+    {
+     "word": "nine",
+     "start": 21.2,
+     "end": 21.522
+    },
+    {
+     "word": "years.",
+     "start": 21.583,
+     "end": 21.966
+    }
+   ]
+  },
+  {
+   "sentence": 6,
+   "text": "On the infrared camera, he's lying perfectly still.",
+   "start": 22.99,
+   "end": 26.772,
+   "visual": [
+    "img",
+    "N02",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "infrared",
+    "still."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "On",
+     "start": 22.99,
+     "end": 23.05
+    },
+    {
+     "word": "the",
+     "start": 23.09,
+     "end": 23.171
+    },
+    {
+     "word": "infrared",
+     "start": 23.231,
+     "end": 23.714
+    },
+    {
+     "word": "camera,",
+     "start": 23.754,
+     "end": 24.237
+    },
+    {
+     "word": "he's",
+     "start": 24.358,
+     "end": 24.559
+    },
+    {
+     "word": "lying",
+     "start": 24.62,
+     "end": 24.881
+    },
+    {
+     "word": "perfectly",
+     "start": 25.002,
+     "end": 25.566
+    },
+    {
+     "word": "still.",
+     "start": 25.646,
+     "end": 25.968
+    }
+   ]
+  },
+  {
+   "sentence": 7,
+   "text": "Then his hand rises to the side of his neck.",
+   "start": 26.772,
+   "end": 30.076,
+   "visual": [
+    "img",
+    "N03",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "neck."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Then",
+     "start": 26.772,
+     "end": 27.013
+    },
+    {
+     "word": "his",
+     "start": 27.195,
+     "end": 27.336
+    },
+    {
+     "word": "hand",
+     "start": 27.436,
+     "end": 27.718
+    },
+    {
+     "word": "rises",
+     "start": 27.799,
+     "end": 28.202
+    },
+    {
+     "word": "to",
+     "start": 28.262,
+     "end": 28.383
+    },
+    {
+     "word": "the",
+     "start": 28.423,
+     "end": 28.504
+    },
+    {
+     "word": "side",
+     "start": 28.564,
+     "end": 28.786
+    },
+    {
+     "word": "of",
+     "start": 28.806,
+     "end": 28.866
+    },
+    {
+     "word": "his",
+     "start": 28.906,
+     "end": 29.027
+    },
+    {
+     "word": "neck.",
+     "start": 29.108,
+     "end": 29.349
+    }
+   ]
+  },
+  {
+   "sentence": 8,
+   "text": "Same spot.",
+   "start": 30.076,
+   "end": 31.414,
+   "visual": [
+    "img",
+    "N05",
+    "close:0.55,0.4"
+   ],
+   "layout": "inset",
+   "accent": [
+    "Same"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Same",
+     "start": 30.076,
+     "end": 30.34
+    },
+    {
+     "word": "spot.",
+     "start": 30.422,
+     "end": 30.788
+    }
+   ]
+  },
+  {
+   "sentence": 9,
+   "text": "Same slow circle as your fingers.",
+   "start": 31.414,
+   "end": 34.358,
+   "visual": [
+    "img",
+    "N03",
+    "close:0.5,0.5"
+   ],
+   "layout": null,
+   "accent": [
+    "slow",
+    "circle"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Same",
+     "start": 31.414,
+     "end": 31.716
+    },
+    {
+     "word": "slow",
+     "start": 31.858,
+     "end": 32.2
+    },
+    {
+     "word": "circle",
+     "start": 32.321,
+     "end": 32.704
+    },
+    {
+     "word": "as",
+     "start": 32.765,
+     "end": 32.825
+    },
+    {
+     "word": "your",
+     "start": 32.866,
+     "end": 33.027
+    },
+    {
+     "word": "fingers.",
+     "start": 33.087,
+     "end": 33.491
+    }
+   ]
+  },
+  {
+   "sentence": 10,
+   "text": "He turns his head.",
+   "start": 34.358,
+   "end": 35.836,
+   "visual": [
+    "img",
+    "N04",
+    "close:0.5,0.6"
+   ],
+   "layout": null,
+   "accent": [
+    "turns"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "He",
+     "start": 34.358,
+     "end": 34.459
+    },
+    {
+     "word": "turns",
+     "start": 34.5,
+     "end": 34.764
+    },
+    {
+     "word": "his",
+     "start": 34.804,
+     "end": 34.926
+    },
+    {
+     "word": "head.",
+     "start": 34.967,
+     "end": 35.21
+    }
+   ]
+  },
+  {
+   "sentence": 11,
+   "text": "He looks straight into the lens.",
+   "start": 35.836,
+   "end": 38.152,
+   "visual": [
+    "img",
+    "N04",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "lens."
+   ],
+   "note": null,
+   "fx": [
+    {
+     "kind": "vignette"
+    }
+   ],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 0,
+     "time": 35.836,
+     "name": "sting",
+     "volume": 0.35
+    }
+   ],
+   "words": [
+    {
+     "word": "He",
+     "start": 35.836,
+     "end": 35.917
+    },
+    {
+     "word": "looks",
+     "start": 35.958,
+     "end": 36.2
+    },
+    {
+     "word": "straight",
+     "start": 36.301,
+     "end": 36.665
+    },
+    {
+     "word": "into",
+     "start": 36.765,
+     "end": 36.988
+    },
+    {
+     "word": "the",
+     "start": 37.028,
+     "end": 37.109
+    },
+    {
+     "word": "lens.",
+     "start": 37.149,
+     "end": 37.513
+    }
+   ]
+  },
+  {
+   "sentence": 12,
+   "text": "\"Lower,\" he says.",
+   "start": 38.152,
+   "end": 40.01,
+   "visual": [
+    "img",
+    "N04",
+    "close:0.5,0.4"
+   ],
+   "layout": null,
+   "accent": [
+    "\"Lower,\""
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "\"Lower,\"",
+     "start": 38.152,
+     "end": 38.596
+    },
+    {
+     "word": "he",
+     "start": 39.061,
+     "end": 39.162
+    },
+    {
+     "word": "says.",
+     "start": 39.222,
+     "end": 39.485
+    }
+   ]
+  },
+  {
+   "sentence": 13,
+   "text": "\"Left.\"",
+   "start": 40.01,
+   "end": 41.794,
+   "visual": [
+    "img",
+    "N09",
+    "close:0.5,0.45"
+   ],
+   "layout": null,
+   "accent": [
+    "\"Left.\""
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "\"Left.\"",
+     "start": 40.01,
+     "end": 40.623
+    }
+   ]
+  },
+  {
+   "sentence": 14,
+   "text": "Your hand stops.",
+   "start": 41.794,
+   "end": 43.376,
+   "visual": [
+    "img",
+    "N05",
+    "close:0.5,0.5"
+   ],
+   "layout": null,
+   "accent": [
+    "stops."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Your",
+     "start": 41.794,
+     "end": 41.936
+    },
+    {
+     "word": "hand",
+     "start": 41.977,
+     "end": 42.22
+    },
+    {
+     "word": "stops.",
+     "start": 42.281,
+     "end": 42.687
+    }
+   ]
+  },
+  {
+   "sentence": 15,
+   "text": "So does his.",
+   "start": 43.376,
+   "end": 44.367,
+   "visual": [
+    "img",
+    "N03",
+    "close:0.45,0.45"
+   ],
+   "layout": "reveal",
+   "accent": [
+    "his."
+   ],
+   "note": null,
+   "fx": [
+    {
+     "kind": "vignette"
+    }
+   ],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 0,
+     "time": 43.376,
+     "name": "drone-hit",
+     "volume": 0.4
+    }
+   ],
+   "words": [
+    {
+     "word": "So",
+     "start": 43.376,
+     "end": 43.518
+    },
+    {
+     "word": "does",
+     "start": 43.559,
+     "end": 43.722
+    },
+    {
+     "word": "his.",
+     "start": 43.763,
+     "end": 43.967
+    }
+   ]
+  }
+ ],
+ "source": {
+  "first": 0,
+  "last": 15
+ }
+}

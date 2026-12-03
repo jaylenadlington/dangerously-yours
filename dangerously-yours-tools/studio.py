@@ -472,6 +472,14 @@ def cmd_short(n, name, first, last, end_card):
         for x in b["sfx"]:
             x["time"] = sh_(x["time"])
         out_beats.append(b)
+    # A small code graphic (calendar, clock...) normally sits as an inset over the previous panel.
+    # A Short has no previous panel, so give its first beat the next image as a background.
+    first_b = out_beats[0]
+    if first_b["visual"][0] == "g" and first_b["visual"][1] in ("clock", "thermo", "tally", "year", "calendar", "onair"):
+        base = next((b["visual"] for b in out_beats[1:] if b["visual"][0] == "img"), None)
+        if base:
+            first_b["cuts"].insert(0, {"word": 0, "time": first_b["start"], "visual": first_b["visual"], "mode": "inset"})
+            first_b["visual"] = base
     out_beats[-1]["end"] = sh_(last_word + 0.4)
     duration = sh_(last_word) + 2.2  # line, then the end card
     ep = json.loads(json.dumps(plan["episode"]))
