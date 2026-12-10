@@ -15,7 +15,7 @@ Run from the project folder:  python3 dangerously-yours-tools/studio.py <command
   render N                 preflight, then render the 1080p master (about 40 min, run in the background)
   qc N                     glitch scan + patch until clean, loudness check, 720p preview, scan the preview
   compile NAME N1 N2 ...   stitch finished episodes into one compilation (with 1 s black between)
-  short N NAME FIRST LAST "end card"   make a 9:16 Short from beats FIRST..LAST (numbers from the plan .md, minus 1)
+  short N NAME FIRST LAST "end card" ["hook / line"]   make a 9:16 Short from beats FIRST..LAST (plan .md numbers minus 1); the hook shows big at the top
   render-short N NAME      render a Short, then the same glitch/loudness QC → dangerously-yours-epN-shorts/
   thumbnail N              render src/dangerously-yours/epN/thumbnail.json → dangerously-yours-epN-thumbnail.jpg
   captions N               write dangerously-yours-epN-captions.srt (upload to YouTube as English subtitles)
@@ -452,7 +452,7 @@ export const THUMBNAILS = THUMB_SPECS.map((spec) => ({{ id: spec.id, Component: 
     open(EXTRAS, "w").write(src)
 
 
-def cmd_short(n, name, first, last, end_card):
+def cmd_short(n, name, first, last, end_card, hook=""):
     """Cut beats first..last (0-based) out of the episode plan into a 9:16 Short plan."""
     plan = load_plan(n)
     beats = plan["beats"][first:last + 1]
@@ -488,7 +488,7 @@ def cmd_short(n, name, first, last, end_card):
         bed["ranges"] = clip_ranges(bed["ranges"])
     ep["sound"]["silence"] = clip_ranges(ep["sound"]["silence"])
     ep.update(id=f"{slug(n)}-short-{name}", duration=round(duration, 2),
-              clip={"audioStart": round(t0, 3), "audioEnd": round(audio_end, 3), "endCard": end_card, "episodeTitle": plan["episode"]["title"]})
+              clip={"audioStart": round(t0, 3), "audioEnd": round(audio_end, 3), "endCard": end_card, "episodeTitle": plan["episode"]["title"], "hook": hook})
     d = f"src/dangerously-yours/ep{n}/shorts"
     os.makedirs(d, exist_ok=True)
     json.dump({"episode": ep, "beats": out_beats, "source": {"first": first, "last": last}}, open(f"{d}/{name}.json", "w"), indent=1)
@@ -681,7 +681,7 @@ if __name__ == "__main__":
     elif c == "compile":
         cmd_compile(a[1], [int(x) for x in a[2:]])
     elif c == "short":
-        cmd_short(int(a[1]), a[2], int(a[3]), int(a[4]), a[5])
+        cmd_short(int(a[1]), a[2], int(a[3]), int(a[4]), a[5], a[6] if len(a) > 6 else "")
     elif c == "render-short":
         cmd_render_short(int(a[1]), a[2])
     elif c == "thumbnail":

@@ -50,7 +50,7 @@ export type EpisodeInfo = {
   // closing hold for YouTube's end-screen elements (episodes only)
   endscreen?: { seconds: number; prompt: string };
   // set on Shorts: the slice of the episode voiceover to play, and the end card
-  clip?: { audioStart: number; audioEnd: number; endCard: string; episodeTitle: string };
+  clip?: { audioStart: number; audioEnd: number; endCard: string; episodeTitle: string; hook?: string };
 };
 export type Plan = { episode: EpisodeInfo; beats: Beat[] };
 

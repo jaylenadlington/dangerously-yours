@@ -2,7 +2,7 @@
  "episode": {
   "id": "dangerously-yours-ep2-short-forty-people",
   "title": "What If Your Crush Could Hear Your Thoughts\u2026 Because He's a Demon?",
-  "duration": 41.93,
+  "duration": 22.38,
   "endscreen": {
    "seconds": 15,
    "prompt": "Would you let him stay?"
@@ -187,504 +187,19 @@
    "whoosh-dark": "dangerously-yours-library/sfx/whoosh-dark.mp3"
   },
   "clip": {
-   "audioStart": 84.985,
+   "audioStart": 104.532,
    "audioEnd": 125.064,
    "endCard": "The full story is on the channel.",
-   "episodeTitle": "What If Your Crush Could Hear Your Thoughts\u2026 Because He's a Demon?"
+   "episodeTitle": "What If Your Crush Could Hear Your Thoughts\u2026 Because He's a Demon?",
+   "hook": "40 people on the roof. / Only he heard me."
   }
  },
  "beats": [
   {
-   "sentence": 32,
-   "text": "Day two, you test it.",
-   "start": 0.3,
-   "end": 2.299,
-   "visual": [
-    "img",
-    "N08",
-    "full"
-   ],
-   "layout": "wide",
-   "accent": [
-    "Day",
-    "two,"
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [
-    {
-     "word": 0,
-     "time": 0.3,
-     "visual": [
-      "g",
-      "calendar",
-      {
-       "month": "AUGUST",
-       "day": 3,
-       "left": "11 days left"
-      }
-     ],
-     "mode": "inset"
-    }
-   ],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Day",
-     "start": 0.3,
-     "end": 0.502
-    },
-    {
-     "word": "two,",
-     "start": 0.562,
-     "end": 0.845
-    },
-    {
-     "word": "you",
-     "start": 1.229,
-     "end": 1.35
-    },
-    {
-     "word": "test",
-     "start": 1.391,
-     "end": 1.694
-    },
-    {
-     "word": "it.",
-     "start": 1.755,
-     "end": 1.815
-    }
-   ]
-  },
-  {
-   "sentence": 33,
-   "text": "In the lobby, you think a number.",
-   "start": 2.299,
-   "end": 4.809,
-   "visual": [
-    "img",
-    "N08",
-    "close:0.25,0.6"
-   ],
-   "layout": null,
-   "accent": [
-    "number."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "In",
-     "start": 2.299,
-     "end": 2.379
-    },
-    {
-     "word": "the",
-     "start": 2.399,
-     "end": 2.48
-    },
-    {
-     "word": "lobby,",
-     "start": 2.54,
-     "end": 2.881
-    },
-    {
-     "word": "you",
-     "start": 3.042,
-     "end": 3.162
-    },
-    {
-     "word": "think",
-     "start": 3.202,
-     "end": 3.403
-    },
-    {
-     "word": "a",
-     "start": 3.443,
-     "end": 3.484
-    },
-    {
-     "word": "number.",
-     "start": 3.524,
-     "end": 3.825
-    }
-   ]
-  },
-  {
-   "sentence": 34,
-   "text": "Eight hundred and fourteen.",
-   "start": 4.809,
-   "end": 6.13,
-   "visual": [
-    "g",
-    "num",
-    "814"
-   ],
-   "layout": null,
-   "accent": [
-    "Eight",
-    "fourteen."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Eight",
-     "start": 4.809,
-     "end": 4.911
-    },
-    {
-     "word": "hundred",
-     "start": 4.971,
-     "end": 5.276
-    },
-    {
-     "word": "and",
-     "start": 5.398,
-     "end": 5.499
-    },
-    {
-     "word": "fourteen.",
-     "start": 5.52,
-     "end": 6.21
-    }
-   ]
-  },
-  {
-   "sentence": 35,
-   "text": "He walks past with his coffee.",
-   "start": 6.13,
-   "end": 8.271,
-   "visual": [
-    "img",
-    "N08",
-    "close:0.7,0.45"
-   ],
-   "layout": null,
-   "accent": [
-    "coffee."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [
-    {
-     "word": 0,
-     "time": 6.13,
-     "name": "footsteps",
-     "volume": 0.3
-    }
-   ],
-   "words": [
-    {
-     "word": "He",
-     "start": 6.13,
-     "end": 6.21
-    },
-    {
-     "word": "walks",
-     "start": 6.251,
-     "end": 6.512
-    },
-    {
-     "word": "past",
-     "start": 6.572,
-     "end": 6.853
-    },
-    {
-     "word": "with",
-     "start": 6.894,
-     "end": 7.014
-    },
-    {
-     "word": "his",
-     "start": 7.054,
-     "end": 7.135
-    },
-    {
-     "word": "coffee.",
-     "start": 7.195,
-     "end": 7.537
-    }
-   ]
-  },
-  {
-   "sentence": 36,
-   "text": "\"Eight-fourteen,\" he says.",
-   "start": 8.271,
-   "end": 10.026,
-   "visual": [
-    "img",
-    "N09",
-    "close:0.55,0.18"
-   ],
-   "layout": null,
-   "accent": [
-    "\"Eight-fourteen,\""
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "\"Eight-fourteen,\"",
-     "start": 8.271,
-     "end": 8.835
-    },
-    {
-     "word": "he",
-     "start": 9.076,
-     "end": 9.177
-    },
-    {
-     "word": "says.",
-     "start": 9.238,
-     "end": 9.479
-    }
-   ]
-  },
-  {
-   "sentence": 37,
-   "text": "\"Bit random.\"",
-   "start": 10.026,
-   "end": 11.264,
-   "visual": [
-    "img",
-    "N14",
-    "close:0.55,0.65"
-   ],
-   "layout": "inset",
-   "accent": [
-    "random.\""
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "\"Bit",
-     "start": 10.026,
-     "end": 10.229
-    },
-    {
-     "word": "random.\"",
-     "start": 10.311,
-     "end": 10.758
-    }
-   ]
-  },
-  {
-   "sentence": 38,
-   "text": "You think: what are you?",
-   "start": 11.264,
-   "end": 13.428,
-   "visual": [
-    "img",
-    "N08",
-    "close:0.3,0.5"
-   ],
-   "layout": null,
-   "accent": [
-    "what"
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "You",
-     "start": 11.264,
-     "end": 11.426
-    },
-    {
-     "word": "think:",
-     "start": 11.446,
-     "end": 11.669
-    },
-    {
-     "word": "what",
-     "start": 12.032,
-     "end": 12.234
-    },
-    {
-     "word": "are",
-     "start": 12.457,
-     "end": 12.578
-    },
-    {
-     "word": "you?",
-     "start": 12.659,
-     "end": 12.841
-    }
-   ]
-  },
-  {
-   "sentence": 39,
-   "text": "He stops.",
-   "start": 13.428,
-   "end": 14.427,
-   "visual": [
-    "img",
-    "N09",
-    "full"
-   ],
-   "layout": null,
-   "accent": [
-    "stops."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "He",
-     "start": 13.428,
-     "end": 13.529
-    },
-    {
-     "word": "stops.",
-     "start": 13.591,
-     "end": 13.998
-    }
-   ]
-  },
-  {
-   "sentence": 40,
-   "text": "His eyes flick red.",
-   "start": 14.427,
-   "end": 16.166,
-   "visual": [
-    "img",
-    "N03",
-    "full"
-   ],
-   "layout": "reveal",
-   "accent": [
-    "red."
-   ],
-   "note": null,
-   "fx": [
-    {
-     "kind": "vignette"
-    }
-   ],
-   "cuts": [],
-   "sfx": [
-    {
-     "word": 0,
-     "time": 14.427,
-     "name": "drone-hit",
-     "volume": 0.4
-    }
-   ],
-   "words": [
-    {
-     "word": "His",
-     "start": 14.427,
-     "end": 14.569
-    },
-    {
-     "word": "eyes",
-     "start": 14.751,
-     "end": 14.913
-    },
-    {
-     "word": "flick",
-     "start": 15.034,
-     "end": 15.277
-    },
-    {
-     "word": "red.",
-     "start": 15.358,
-     "end": 15.581
-    }
-   ]
-  },
-  {
-   "sentence": 41,
-   "text": "\"Ask me properly,\" he says, \"and I'll have to answer.\"",
-   "start": 16.166,
-   "end": 19.847,
-   "visual": [
-    "img",
-    "N09",
-    "close:0.55,0.15"
-   ],
-   "layout": null,
-   "accent": [
-    "properly,\"",
-    "answer.\""
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "\"Ask",
-     "start": 16.166,
-     "end": 16.367
-    },
-    {
-     "word": "me",
-     "start": 16.407,
-     "end": 16.508
-    },
-    {
-     "word": "properly,\"",
-     "start": 16.568,
-     "end": 17.152
-    },
-    {
-     "word": "he",
-     "start": 17.333,
-     "end": 17.413
-    },
-    {
-     "word": "says,",
-     "start": 17.474,
-     "end": 17.735
-    },
-    {
-     "word": "\"and",
-     "start": 17.755,
-     "end": 18.198
-    },
-    {
-     "word": "I'll",
-     "start": 18.238,
-     "end": 18.399
-    },
-    {
-     "word": "have",
-     "start": 18.44,
-     "end": 18.641
-    },
-    {
-     "word": "to",
-     "start": 18.701,
-     "end": 18.782
-    },
-    {
-     "word": "answer.\"",
-     "start": 18.882,
-     "end": 19.184
-    }
-   ]
-  },
-  {
    "sentence": 42,
    "text": "Day three, the whole building sleeps on the roof to escape the heat.",
-   "start": 19.847,
-   "end": 24.38,
+   "start": 0.3,
+   "end": 4.833,
    "visual": [
     "img",
     "N10",
@@ -699,7 +214,7 @@
    "cuts": [
     {
      "word": 0,
-     "time": 19.847,
+     "time": 0.3,
      "visual": [
       "g",
       "calendar",
@@ -716,76 +231,76 @@
    "words": [
     {
      "word": "Day",
-     "start": 19.847,
-     "end": 20.048
+     "start": 0.3,
+     "end": 0.501
     },
     {
      "word": "three,",
-     "start": 20.129,
-     "end": 20.43
+     "start": 0.582,
+     "end": 0.883
     },
     {
      "word": "the",
-     "start": 20.912,
-     "end": 21.033
+     "start": 1.365,
+     "end": 1.486
     },
     {
      "word": "whole",
-     "start": 21.133,
-     "end": 21.395
+     "start": 1.586,
+     "end": 1.848
     },
     {
      "word": "building",
-     "start": 21.475,
-     "end": 21.857
+     "start": 1.928,
+     "end": 2.31
     },
     {
      "word": "sleeps",
-     "start": 21.958,
-     "end": 22.279
+     "start": 2.411,
+     "end": 2.732
     },
     {
      "word": "on",
-     "start": 22.36,
-     "end": 22.44
+     "start": 2.813,
+     "end": 2.893
     },
     {
      "word": "the",
-     "start": 22.46,
-     "end": 22.54
+     "start": 2.913,
+     "end": 2.993
     },
     {
      "word": "roof",
-     "start": 22.581,
-     "end": 22.822
+     "start": 3.034,
+     "end": 3.275
     },
     {
      "word": "to",
-     "start": 22.882,
-     "end": 23.003
+     "start": 3.335,
+     "end": 3.456
     },
     {
      "word": "escape",
-     "start": 23.063,
-     "end": 23.405
+     "start": 3.516,
+     "end": 3.858
     },
     {
      "word": "the",
-     "start": 23.445,
-     "end": 23.545
+     "start": 3.898,
+     "end": 3.998
     },
     {
      "word": "heat.",
-     "start": 23.606,
-     "end": 23.847
+     "start": 4.059,
+     "end": 4.3
     }
    ]
   },
   {
    "sentence": 43,
    "text": "Forty people on deck chairs.",
-   "start": 24.38,
-   "end": 26.512,
+   "start": 4.833,
+   "end": 6.965,
    "visual": [
     "img",
     "N10",
@@ -802,36 +317,36 @@
    "words": [
     {
      "word": "Forty",
-     "start": 24.38,
-     "end": 24.722
+     "start": 4.833,
+     "end": 5.175
     },
     {
      "word": "people",
-     "start": 24.782,
-     "end": 25.164
+     "start": 5.235,
+     "end": 5.617
     },
     {
      "word": "on",
-     "start": 25.244,
-     "end": 25.325
+     "start": 5.697,
+     "end": 5.778
     },
     {
      "word": "deck",
-     "start": 25.385,
-     "end": 25.586
+     "start": 5.838,
+     "end": 6.039
     },
     {
      "word": "chairs.",
-     "start": 25.626,
-     "end": 25.948
+     "start": 6.079,
+     "end": 6.401
     }
    ]
   },
   {
    "sentence": 44,
    "text": "He's three chairs away.",
-   "start": 26.512,
-   "end": 28.432,
+   "start": 6.965,
+   "end": 8.885,
    "visual": [
     "img",
     "N11",
@@ -848,31 +363,31 @@
    "words": [
     {
      "word": "He's",
-     "start": 26.512,
-     "end": 26.775
+     "start": 6.965,
+     "end": 7.228
     },
     {
      "word": "three",
-     "start": 26.896,
-     "end": 27.159
+     "start": 7.349,
+     "end": 7.612
     },
     {
      "word": "chairs",
-     "start": 27.22,
-     "end": 27.503
+     "start": 7.673,
+     "end": 7.956
     },
     {
      "word": "away.",
-     "start": 27.584,
-     "end": 27.867
+     "start": 8.037,
+     "end": 8.32
     }
    ]
   },
   {
    "sentence": 45,
    "text": "You think something you would never, ever say out loud.",
-   "start": 28.432,
-   "end": 31.938,
+   "start": 8.885,
+   "end": 12.391,
    "visual": [
     "img",
     "N11",
@@ -890,61 +405,61 @@
    "words": [
     {
      "word": "You",
-     "start": 28.432,
-     "end": 28.593
+     "start": 8.885,
+     "end": 9.046
     },
     {
      "word": "think",
-     "start": 28.633,
-     "end": 28.834
+     "start": 9.086,
+     "end": 9.287
     },
     {
      "word": "something",
-     "start": 28.915,
-     "end": 29.257
+     "start": 9.368,
+     "end": 9.71
     },
     {
      "word": "you",
-     "start": 29.297,
-     "end": 29.398
+     "start": 9.75,
+     "end": 9.851
     },
     {
      "word": "would",
-     "start": 29.438,
-     "end": 29.599
+     "start": 9.891,
+     "end": 10.052
     },
     {
      "word": "never,",
-     "start": 29.78,
-     "end": 30.123
+     "start": 10.233,
+     "end": 10.576
     },
     {
      "word": "ever",
-     "start": 30.404,
-     "end": 30.626
+     "start": 10.857,
+     "end": 11.079
     },
     {
      "word": "say",
-     "start": 30.767,
-     "end": 30.928
+     "start": 11.22,
+     "end": 11.381
     },
     {
      "word": "out",
-     "start": 30.988,
-     "end": 31.129
+     "start": 11.441,
+     "end": 11.582
     },
     {
      "word": "loud.",
-     "start": 31.169,
-     "end": 31.492
+     "start": 11.622,
+     "end": 11.945
     }
    ]
   },
   {
    "sentence": 46,
    "text": "Just to see.",
-   "start": 31.938,
-   "end": 33.157,
+   "start": 12.391,
+   "end": 13.61,
    "visual": [
     "img",
     "N11",
@@ -961,26 +476,26 @@
    "words": [
     {
      "word": "Just",
-     "start": 31.938,
-     "end": 32.141
+     "start": 12.391,
+     "end": 12.594
     },
     {
      "word": "to",
-     "start": 32.182,
-     "end": 32.264
+     "start": 12.635,
+     "end": 12.717
     },
     {
      "word": "see.",
-     "start": 32.325,
-     "end": 32.549
+     "start": 12.778,
+     "end": 13.002
     }
    ]
   },
   {
    "sentence": 47,
    "text": "He chokes on his water.",
-   "start": 33.157,
-   "end": 35.038,
+   "start": 13.61,
+   "end": 15.491,
    "visual": [
     "img",
     "N11",
@@ -997,36 +512,36 @@
    "words": [
     {
      "word": "He",
-     "start": 33.157,
-     "end": 33.278
+     "start": 13.61,
+     "end": 13.731
     },
     {
      "word": "chokes",
-     "start": 33.379,
-     "end": 33.703
+     "start": 13.832,
+     "end": 14.156
     },
     {
      "word": "on",
-     "start": 33.784,
-     "end": 33.845
+     "start": 14.237,
+     "end": 14.298
     },
     {
      "word": "his",
-     "start": 33.885,
-     "end": 34.007
+     "start": 14.338,
+     "end": 14.46
     },
     {
      "word": "water.",
-     "start": 34.068,
-     "end": 34.391
+     "start": 14.521,
+     "end": 14.844
     }
    ]
   },
   {
    "sentence": 48,
    "text": "Nobody else notices a thing.",
-   "start": 35.038,
-   "end": 37.252,
+   "start": 15.491,
+   "end": 17.705,
    "visual": [
     "img",
     "N10",
@@ -1043,36 +558,36 @@
    "words": [
     {
      "word": "Nobody",
-     "start": 35.038,
-     "end": 35.402
+     "start": 15.491,
+     "end": 15.855
     },
     {
      "word": "else",
-     "start": 35.483,
-     "end": 35.665
+     "start": 15.936,
+     "end": 16.118
     },
     {
      "word": "notices",
-     "start": 35.766,
-     "end": 36.19
+     "start": 16.219,
+     "end": 16.643
     },
     {
      "word": "a",
-     "start": 36.251,
-     "end": 36.291
+     "start": 16.704,
+     "end": 16.744
     },
     {
      "word": "thing.",
-     "start": 36.352,
-     "end": 36.615
+     "start": 16.805,
+     "end": 17.068
     }
    ]
   },
   {
    "sentence": 49,
    "text": "Forty people, and only one of them heard you.",
-   "start": 37.252,
-   "end": 40.129,
+   "start": 17.705,
+   "end": 20.582,
    "visual": [
     "img",
     "N11",
@@ -1090,54 +605,54 @@
    "words": [
     {
      "word": "Forty",
-     "start": 37.252,
-     "end": 37.594
+     "start": 17.705,
+     "end": 18.047
     },
     {
      "word": "people,",
-     "start": 37.654,
-     "end": 38.057
+     "start": 18.107,
+     "end": 18.51
     },
     {
      "word": "and",
-     "start": 38.239,
-     "end": 38.319
+     "start": 18.692,
+     "end": 18.772
     },
     {
      "word": "only",
-     "start": 38.44,
-     "end": 38.641
+     "start": 18.893,
+     "end": 19.094
     },
     {
      "word": "one",
-     "start": 38.863,
-     "end": 38.964
+     "start": 19.316,
+     "end": 19.417
     },
     {
      "word": "of",
-     "start": 39.004,
-     "end": 39.084
+     "start": 19.457,
+     "end": 19.537
     },
     {
      "word": "them",
-     "start": 39.125,
-     "end": 39.266
+     "start": 19.578,
+     "end": 19.719
     },
     {
      "word": "heard",
-     "start": 39.346,
-     "end": 39.568
+     "start": 19.799,
+     "end": 20.021
     },
     {
      "word": "you.",
-     "start": 39.608,
-     "end": 39.729
+     "start": 20.061,
+     "end": 20.182
     }
    ]
   }
  ],
  "source": {
-  "first": 32,
+  "first": 42,
   "last": 49
  }
 }

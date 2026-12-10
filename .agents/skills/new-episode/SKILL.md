@@ -112,8 +112,10 @@ Write `dangerously-yours-epN-publish.json` (copy `dangerously-yours-ep1-publish.
 - Send the thumbnail, the captions and the upload guide (.html). **Stop for approval.**
 
 ### 10. Shorts 🛑
-- Pick 3 moments of 30–55 s each. Each needs a hook in the first line and must end on a cliffhanger or punchline, and the three should show different sides of the story (the hook, the banter or rules, the spicy moment). **Never spoil the twist.**
-- For each one, run `studio.py short N NAME FIRST LAST "The full story is on the channel."`, using beat numbers from the plan .md minus 1. Render stills to check the 9:16 layout, then run `studio.py render-short N NAME` (render plus QC, a few minutes each).
+- Pick 3 moments of **20–35 s** each (Shorts of 45–55 s lost most viewers before halfway; the 33 s one held 90%). Each must open on its strongest image or line, not on set-up, and end on a cliffhanger or punchline. The three should show different sides of the story (the hook, the banter or rules, the spicy moment). **Never spoil the twist.**
+- Every Short gets a **hook title**: 2 short lines, at most about 6 words each, shown big at the top from the first frame. It says the danger plainly ("I only THOUGHT it. / He answered."). The last line is drawn in crimson.
+- The engine draws Shorts full-screen: every panel is a tall crop of the art (no black bars), insets and graphics sit as cards in the upper middle, and captions sit in the lower third, clear of YouTube's buttons. Don't change this layout: the letterboxed version was swiped away by 77–84% of viewers.
+- For each one, run `studio.py short N NAME FIRST LAST "The full story is on the channel." "Hook line one / hook line two"`, using beat numbers from the plan .md minus 1. Render stills to check the 9:16 layout, then run `studio.py render-short N NAME` (render plus QC, a few minutes each).
 - Add each Short's title (with `#shorts`; score it with `vidiq_score_title type=short`), description with hashtags and `schedule_brisbane` to the `shorts` list in the publish JSON, then re-run `studio.py guide N`.
 - Send the 3 Shorts. **Stop for approval.**
 - **Uploading:** the user uploads in YouTube Studio themselves; vidIQ is connected to another channel (NASHVAR), so never upload or schedule through vidIQ unless the user says Dangerously Yours has been connected (check with `vidiq_user_channels`). The upload guide must therefore be complete enough for a first-timer.

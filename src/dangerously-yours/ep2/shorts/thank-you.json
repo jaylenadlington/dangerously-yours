@@ -2,7 +2,7 @@
  "episode": {
   "id": "dangerously-yours-ep2-short-thank-you",
   "title": "What If Your Crush Could Hear Your Thoughts\u2026 Because He's a Demon?",
-  "duration": 45.3,
+  "duration": 31.42,
   "endscreen": {
    "seconds": 15,
    "prompt": "Would you let him stay?"
@@ -187,283 +187,19 @@
    "whoosh-dark": "dangerously-yours-library/sfx/whoosh-dark.mp3"
   },
   "clip": {
-   "audioStart": 0.0,
+   "audioStart": 13.876,
    "audioEnd": 43.448,
    "endCard": "The full story is on the channel.",
-   "episodeTitle": "What If Your Crush Could Hear Your Thoughts\u2026 Because He's a Demon?"
+   "episodeTitle": "What If Your Crush Could Hear Your Thoughts\u2026 Because He's a Demon?",
+   "hook": "I only THOUGHT it. / He answered."
   }
  },
  "beats": [
   {
-   "sentence": 0,
-   "text": "You're thinking about him in the elevator when it happens.",
-   "start": 0.1,
-   "end": 3.581,
-   "visual": [
-    "img",
-    "N01",
-    "full"
-   ],
-   "layout": "wide",
-   "accent": [
-    "elevator"
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [
-    {
-     "word": 0,
-     "time": 0.1,
-     "name": "city-bed-start",
-     "volume": 0.3
-    },
-    {
-     "word": 6,
-     "time": 1.507,
-     "name": "elevator-ding",
-     "volume": 0.35
-    }
-   ],
-   "words": [
-    {
-     "word": "You're",
-     "start": 0.1,
-     "end": 0.301
-    },
-    {
-     "word": "thinking",
-     "start": 0.342,
-     "end": 0.703
-    },
-    {
-     "word": "about",
-     "start": 0.764,
-     "end": 1.025
-    },
-    {
-     "word": "him",
-     "start": 1.065,
-     "end": 1.165
-    },
-    {
-     "word": "in",
-     "start": 1.206,
-     "end": 1.266
-    },
-    {
-     "word": "the",
-     "start": 1.306,
-     "end": 1.387
-    },
-    {
-     "word": "elevator",
-     "start": 1.507,
-     "end": 2.03
-    },
-    {
-     "word": "when",
-     "start": 2.09,
-     "end": 2.231
-    },
-    {
-     "word": "it",
-     "start": 2.271,
-     "end": 2.331
-    },
-    {
-     "word": "happens.",
-     "start": 2.391,
-     "end": 2.874
-    }
-   ]
-  },
-  {
-   "sentence": 1,
-   "text": "Caius Thorne.",
-   "start": 3.581,
-   "end": 5.056,
-   "visual": [
-    "img",
-    "N02",
-    "full"
-   ],
-   "layout": null,
-   "accent": [
-    "Caius",
-    "Thorne."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Caius",
-     "start": 3.581,
-     "end": 4.025
-    },
-    {
-     "word": "Thorne.",
-     "start": 4.086,
-     "end": 4.49
-    }
-   ]
-  },
-  {
-   "sentence": 2,
-   "text": "Apartment 6B.",
-   "start": 5.056,
-   "end": 6.75,
-   "visual": [
-    "img",
-    "N04",
-    "full"
-   ],
-   "layout": "wide",
-   "accent": [
-    "6B."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Apartment",
-     "start": 5.056,
-     "end": 5.52
-    },
-    {
-     "word": "6B.",
-     "start": 5.6,
-     "end": 5.742
-    }
-   ]
-  },
-  {
-   "sentence": 3,
-   "text": "Moved in nine days ago.",
-   "start": 6.75,
-   "end": 8.829,
-   "visual": [
-    "img",
-    "N02",
-    "close:0.6,0.4"
-   ],
-   "layout": "inset",
-   "accent": [
-    "nine"
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Moved",
-     "start": 6.75,
-     "end": 7.033
-    },
-    {
-     "word": "in",
-     "start": 7.114,
-     "end": 7.215
-    },
-    {
-     "word": "nine",
-     "start": 7.337,
-     "end": 7.559
-    },
-    {
-     "word": "days",
-     "start": 7.62,
-     "end": 7.843
-    },
-    {
-     "word": "ago.",
-     "start": 7.883,
-     "end": 8.106
-    }
-   ]
-  },
-  {
-   "sentence": 4,
-   "text": "Black shirt, sleeves rolled, smells like cedar and struck matches.",
-   "start": 8.829,
-   "end": 14.176,
-   "visual": [
-    "img",
-    "N02",
-    "close:0.45,0.7"
-   ],
-   "layout": null,
-   "accent": [
-    "cedar",
-    "matches."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Black",
-     "start": 8.829,
-     "end": 9.089
-    },
-    {
-     "word": "shirt,",
-     "start": 9.15,
-     "end": 9.43
-    },
-    {
-     "word": "sleeves",
-     "start": 9.85,
-     "end": 10.231
-    },
-    {
-     "word": "rolled,",
-     "start": 10.311,
-     "end": 10.651
-    },
-    {
-     "word": "smells",
-     "start": 11.152,
-     "end": 11.432
-    },
-    {
-     "word": "like",
-     "start": 11.472,
-     "end": 11.632
-    },
-    {
-     "word": "cedar",
-     "start": 11.772,
-     "end": 12.173
-    },
-    {
-     "word": "and",
-     "start": 12.313,
-     "end": 12.413
-    },
-    {
-     "word": "struck",
-     "start": 12.513,
-     "end": 12.833
-    },
-    {
-     "word": "matches.",
-     "start": 12.893,
-     "end": 13.354
-    }
-   ]
-  },
-  {
    "sentence": 5,
    "text": "The elevator is a hundred and three degrees.",
-   "start": 14.176,
-   "end": 17.139,
+   "start": 0.3,
+   "end": 3.263,
    "visual": [
     "img",
     "N01",
@@ -483,7 +219,7 @@
    "cuts": [
     {
      "word": 4,
-     "time": 15.204,
+     "time": 1.328,
      "visual": [
       "g",
       "thermo",
@@ -496,51 +232,51 @@
    "words": [
     {
      "word": "The",
-     "start": 14.176,
-     "end": 14.277
+     "start": 0.3,
+     "end": 0.401
     },
     {
      "word": "elevator",
-     "start": 14.378,
-     "end": 14.841
+     "start": 0.502,
+     "end": 0.965
     },
     {
      "word": "is",
-     "start": 14.922,
-     "end": 15.002
+     "start": 1.046,
+     "end": 1.126
     },
     {
      "word": "a",
-     "start": 15.043,
-     "end": 15.103
+     "start": 1.167,
+     "end": 1.227
     },
     {
      "word": "hundred",
-     "start": 15.204,
-     "end": 15.567
+     "start": 1.328,
+     "end": 1.691
     },
     {
      "word": "and",
-     "start": 15.587,
-     "end": 15.668
+     "start": 1.711,
+     "end": 1.792
     },
     {
      "word": "three",
-     "start": 15.789,
-     "end": 16.071
+     "start": 1.913,
+     "end": 2.195
     },
     {
      "word": "degrees.",
-     "start": 16.111,
-     "end": 16.474
+     "start": 2.235,
+     "end": 2.598
     }
    ]
   },
   {
    "sentence": 6,
    "text": "The fan in the corner just pushes the heat around.",
-   "start": 17.139,
-   "end": 20.181,
+   "start": 3.263,
+   "end": 6.305,
    "visual": [
     "img",
     "N01",
@@ -557,61 +293,61 @@
    "words": [
     {
      "word": "The",
-     "start": 17.139,
-     "end": 17.24
+     "start": 3.263,
+     "end": 3.364
     },
     {
      "word": "fan",
-     "start": 17.28,
-     "end": 17.522
+     "start": 3.404,
+     "end": 3.646
     },
     {
      "word": "in",
-     "start": 17.542,
-     "end": 17.622
+     "start": 3.666,
+     "end": 3.746
     },
     {
      "word": "the",
-     "start": 17.643,
-     "end": 17.723
+     "start": 3.767,
+     "end": 3.847
     },
     {
      "word": "corner",
-     "start": 17.763,
-     "end": 18.106
+     "start": 3.887,
+     "end": 4.23
     },
     {
      "word": "just",
-     "start": 18.187,
-     "end": 18.368
+     "start": 4.311,
+     "end": 4.492
     },
     {
      "word": "pushes",
-     "start": 18.469,
-     "end": 18.831
+     "start": 4.593,
+     "end": 4.955
     },
     {
      "word": "the",
-     "start": 18.892,
-     "end": 18.972
+     "start": 5.016,
+     "end": 5.096
     },
     {
      "word": "heat",
-     "start": 19.013,
-     "end": 19.194
+     "start": 5.137,
+     "end": 5.318
     },
     {
      "word": "around.",
-     "start": 19.255,
-     "end": 19.557
+     "start": 5.379,
+     "end": 5.681
     }
    ]
   },
   {
    "sentence": 7,
    "text": "And you think, very clearly: God, he smells good.",
-   "start": 20.181,
-   "end": 24.603,
+   "start": 6.305,
+   "end": 10.727,
    "visual": [
     "img",
     "N16",
@@ -629,7 +365,7 @@
    "sfx": [
     {
      "word": 5,
-     "time": 22.626,
+     "time": 8.75,
      "name": "breath-in",
      "volume": 0.35
     }
@@ -637,56 +373,56 @@
    "words": [
     {
      "word": "And",
-     "start": 20.181,
-     "end": 20.261
+     "start": 6.305,
+     "end": 6.385
     },
     {
      "word": "you",
-     "start": 20.301,
-     "end": 20.441
+     "start": 6.425,
+     "end": 6.565
     },
     {
      "word": "think,",
-     "start": 20.501,
-     "end": 20.802
+     "start": 6.625,
+     "end": 6.926
     },
     {
      "word": "very",
-     "start": 21.223,
-     "end": 21.503
+     "start": 7.347,
+     "end": 7.627
     },
     {
      "word": "clearly:",
-     "start": 21.604,
-     "end": 22.045
+     "start": 7.728,
+     "end": 8.169
     },
     {
      "word": "God,",
-     "start": 22.626,
-     "end": 23.027
+     "start": 8.75,
+     "end": 9.151
     },
     {
      "word": "he",
-     "start": 23.047,
-     "end": 23.187
+     "start": 9.171,
+     "end": 9.311
     },
     {
      "word": "smells",
-     "start": 23.227,
-     "end": 23.568
+     "start": 9.351,
+     "end": 9.692
     },
     {
      "word": "good.",
-     "start": 23.608,
-     "end": 23.909
+     "start": 9.732,
+     "end": 10.033
     }
    ]
   },
   {
    "sentence": 8,
    "text": "He doesn't look up from his phone.",
-   "start": 24.603,
-   "end": 26.605,
+   "start": 10.727,
+   "end": 12.729,
    "visual": [
     "img",
     "N02",
@@ -703,46 +439,46 @@
    "words": [
     {
      "word": "He",
-     "start": 24.603,
-     "end": 24.684
+     "start": 10.727,
+     "end": 10.808
     },
     {
      "word": "doesn't",
-     "start": 24.724,
-     "end": 24.967
+     "start": 10.848,
+     "end": 11.091
     },
     {
      "word": "look",
-     "start": 25.007,
-     "end": 25.19
+     "start": 11.131,
+     "end": 11.314
     },
     {
      "word": "up",
-     "start": 25.23,
-     "end": 25.331
+     "start": 11.354,
+     "end": 11.455
     },
     {
      "word": "from",
-     "start": 25.372,
-     "end": 25.513
+     "start": 11.496,
+     "end": 11.637
     },
     {
      "word": "his",
-     "start": 25.554,
-     "end": 25.655
+     "start": 11.678,
+     "end": 11.779
     },
     {
      "word": "phone.",
-     "start": 25.716,
-     "end": 25.999
+     "start": 11.84,
+     "end": 12.123
     }
    ]
   },
   {
    "sentence": 9,
    "text": "\"Thank you,\" he says.",
-   "start": 26.605,
-   "end": 28.807,
+   "start": 12.729,
+   "end": 14.931,
    "visual": [
     "img",
     "N14",
@@ -759,7 +495,7 @@
    "sfx": [
     {
      "word": 0,
-     "time": 26.605,
+     "time": 12.729,
      "name": "sting",
      "volume": 0.35
     }
@@ -767,31 +503,31 @@
    "words": [
     {
      "word": "\"Thank",
-     "start": 26.605,
-     "end": 26.827
+     "start": 12.729,
+     "end": 12.951
     },
     {
      "word": "you,\"",
-     "start": 26.848,
-     "end": 27.05
+     "start": 12.972,
+     "end": 13.174
     },
     {
      "word": "he",
-     "start": 27.475,
-     "end": 27.576
+     "start": 13.599,
+     "end": 13.7
     },
     {
      "word": "says.",
-     "start": 27.637,
-     "end": 27.9
+     "start": 13.761,
+     "end": 14.024
     }
    ]
   },
   {
    "sentence": 10,
    "text": "You never said it out loud.",
-   "start": 28.807,
-   "end": 30.749,
+   "start": 14.931,
+   "end": 16.873,
    "visual": [
     "img",
     "N01",
@@ -808,41 +544,41 @@
    "words": [
     {
      "word": "You",
-     "start": 28.807,
-     "end": 28.929
+     "start": 14.931,
+     "end": 15.053
     },
     {
      "word": "never",
-     "start": 28.969,
-     "end": 29.192
+     "start": 15.093,
+     "end": 15.316
     },
     {
      "word": "said",
-     "start": 29.273,
-     "end": 29.475
+     "start": 15.397,
+     "end": 15.599
     },
     {
      "word": "it",
-     "start": 29.516,
-     "end": 29.577
+     "start": 15.64,
+     "end": 15.701
     },
     {
      "word": "out",
-     "start": 29.637,
-     "end": 29.739
+     "start": 15.761,
+     "end": 15.863
     },
     {
      "word": "loud.",
-     "start": 29.799,
-     "end": 30.123
+     "start": 15.923,
+     "end": 16.247
     }
    ]
   },
   {
    "sentence": 11,
    "text": "The doors open on six.",
-   "start": 30.749,
-   "end": 32.672,
+   "start": 16.873,
+   "end": 18.796,
    "visual": [
     "img",
     "N37",
@@ -858,7 +594,7 @@
    "sfx": [
     {
      "word": 0,
-     "time": 30.749,
+     "time": 16.873,
      "name": "elevator-ding",
      "volume": 0.4
     }
@@ -866,36 +602,36 @@
    "words": [
     {
      "word": "The",
-     "start": 30.749,
-     "end": 30.85
+     "start": 16.873,
+     "end": 16.974
     },
     {
      "word": "doors",
-     "start": 30.89,
-     "end": 31.214
+     "start": 17.014,
+     "end": 17.338
     },
     {
      "word": "open",
-     "start": 31.336,
-     "end": 31.558
+     "start": 17.46,
+     "end": 17.682
     },
     {
      "word": "on",
-     "start": 31.619,
-     "end": 31.72
+     "start": 17.743,
+     "end": 17.844
     },
     {
      "word": "six.",
-     "start": 31.821,
-     "end": 32.165
+     "start": 17.945,
+     "end": 18.289
     }
    ]
   },
   {
    "sentence": 12,
    "text": "He holds them for you.",
-   "start": 32.672,
-   "end": 34.292,
+   "start": 18.796,
+   "end": 20.416,
    "visual": [
     "img",
     "N01",
@@ -912,36 +648,36 @@
    "words": [
     {
      "word": "He",
-     "start": 32.672,
-     "end": 32.774
+     "start": 18.796,
+     "end": 18.898
     },
     {
      "word": "holds",
-     "start": 32.835,
-     "end": 33.078
+     "start": 18.959,
+     "end": 19.202
     },
     {
      "word": "them",
-     "start": 33.119,
-     "end": 33.24
+     "start": 19.243,
+     "end": 19.364
     },
     {
      "word": "for",
-     "start": 33.301,
-     "end": 33.484
+     "start": 19.425,
+     "end": 19.608
     },
     {
      "word": "you.",
-     "start": 33.524,
-     "end": 33.626
+     "start": 19.648,
+     "end": 19.75
     }
    ]
   },
   {
    "sentence": 13,
    "text": "For one second, his eyes catch the light wrong.",
-   "start": 34.292,
-   "end": 37.498,
+   "start": 20.416,
+   "end": 23.622,
    "visual": [
     "img",
     "N02",
@@ -958,56 +694,56 @@
    "words": [
     {
      "word": "For",
-     "start": 34.292,
-     "end": 34.433
+     "start": 20.416,
+     "end": 20.557
     },
     {
      "word": "one",
-     "start": 34.594,
-     "end": 34.755
+     "start": 20.718,
+     "end": 20.879
     },
     {
      "word": "second,",
-     "start": 34.856,
-     "end": 35.279
+     "start": 20.98,
+     "end": 21.403
     },
     {
      "word": "his",
-     "start": 35.42,
-     "end": 35.541
+     "start": 21.544,
+     "end": 21.665
     },
     {
      "word": "eyes",
-     "start": 35.742,
-     "end": 35.903
+     "start": 21.866,
+     "end": 22.027
     },
     {
      "word": "catch",
-     "start": 35.984,
-     "end": 36.286
+     "start": 22.108,
+     "end": 22.41
     },
     {
      "word": "the",
-     "start": 36.326,
-     "end": 36.407
+     "start": 22.45,
+     "end": 22.531
     },
     {
      "word": "light",
-     "start": 36.467,
-     "end": 36.689
+     "start": 22.591,
+     "end": 22.813
     },
     {
      "word": "wrong.",
-     "start": 36.729,
-     "end": 36.991
+     "start": 22.853,
+     "end": 23.115
     }
    ]
   },
   {
    "sentence": 14,
    "text": "Not brown.",
-   "start": 37.498,
-   "end": 38.759,
+   "start": 23.622,
+   "end": 24.883,
    "visual": [
     "img",
     "N02",
@@ -1024,21 +760,21 @@
    "words": [
     {
      "word": "Not",
-     "start": 37.498,
-     "end": 37.681
+     "start": 23.622,
+     "end": 23.805
     },
     {
      "word": "brown.",
-     "start": 37.763,
-     "end": 38.088
+     "start": 23.887,
+     "end": 24.212
     }
    ]
   },
   {
    "sentence": 15,
    "text": "Ember red.",
-   "start": 38.759,
-   "end": 40.14,
+   "start": 24.883,
+   "end": 26.264,
    "visual": [
     "img",
     "N03",
@@ -1059,7 +795,7 @@
    "sfx": [
     {
      "word": 0,
-     "time": 38.759,
+     "time": 24.883,
      "name": "drone-hit",
      "volume": 0.45
     }
@@ -1067,21 +803,21 @@
    "words": [
     {
      "word": "Ember",
-     "start": 38.759,
-     "end": 39.084
+     "start": 24.883,
+     "end": 25.208
     },
     {
      "word": "red.",
-     "start": 39.207,
-     "end": 39.532
+     "start": 25.331,
+     "end": 25.656
     }
    ]
   },
   {
    "sentence": 16,
    "text": "Then they're brown again.",
-   "start": 40.14,
-   "end": 41.65,
+   "start": 26.264,
+   "end": 27.774,
    "visual": [
     "img",
     "N03",
@@ -1098,31 +834,31 @@
    "words": [
     {
      "word": "Then",
-     "start": 40.14,
-     "end": 40.282
+     "start": 26.264,
+     "end": 26.406
     },
     {
      "word": "they're",
-     "start": 40.302,
-     "end": 40.485
+     "start": 26.426,
+     "end": 26.609
     },
     {
      "word": "brown",
-     "start": 40.505,
-     "end": 40.729
+     "start": 26.629,
+     "end": 26.853
     },
     {
      "word": "again.",
-     "start": 40.769,
-     "end": 40.973
+     "start": 26.893,
+     "end": 27.097
     }
    ]
   },
   {
    "sentence": 17,
    "text": "\"Goodnight, neighbor,\" he says.",
-   "start": 41.65,
-   "end": 43.498,
+   "start": 27.774,
+   "end": 29.622,
    "visual": [
     "img",
     "N09",
@@ -1139,29 +875,29 @@
    "words": [
     {
      "word": "\"Goodnight,",
-     "start": 41.65,
-     "end": 41.972
+     "start": 27.774,
+     "end": 28.096
     },
     {
      "word": "neighbor,\"",
-     "start": 42.012,
-     "end": 42.314
+     "start": 28.136,
+     "end": 28.438
     },
     {
      "word": "he",
-     "start": 42.716,
-     "end": 42.816
+     "start": 28.84,
+     "end": 28.94
     },
     {
      "word": "says.",
-     "start": 42.856,
-     "end": 43.098
+     "start": 28.98,
+     "end": 29.222
     }
    ]
   }
  ],
  "source": {
-  "first": 0,
+  "first": 5,
   "last": 17
  }
 }

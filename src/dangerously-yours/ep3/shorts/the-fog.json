@@ -1,1 +1,587 @@
-{"episode": {"id": "dangerously-yours-ep3-short-the-fog", "title": "What If Your Crush Could Feel Everything You Do… and He Was an Incubus?", "duration": 40.87, "endscreen": {"seconds": 15, "prompt": "Would you let him?"}, "outdoor": ["N06", "N31", "N36"], "snow": [], "plates": {}, "sound": {"voiceover": "dangerously-yours-ep3/voiceover.mp3", "ambience": {"name": "sea-fog", "outdoor": 0.26, "indoor": 0.08}, "beds": [], "silence": [], "bed_markers": ["fog-bed-start"]}, "imageFiles": {"N01": "dangerously-yours-ep3/img/N01.png", "N02": "dangerously-yours-ep3/img/N02.png", "N03": "dangerously-yours-ep3/img/N03.png", "N04": "dangerously-yours-ep3/img/N04.png", "N05": "dangerously-yours-ep3/img/N05.png", "N06": "dangerously-yours-ep3/img/N06.png", "N07": "dangerously-yours-ep3/img/N07.png", "N08": "dangerously-yours-ep3/img/N08.png", "N09": "dangerously-yours-ep3/img/N09.png", "N10": "dangerously-yours-ep3/img/N10.png", "N11": "dangerously-yours-ep3/img/N11.png", "N12": "dangerously-yours-ep3/img/N12.png", "N13": "dangerously-yours-ep3/img/N13.png", "N14": "dangerously-yours-ep3/img/N14.png", "N15": "dangerously-yours-ep3/img/N15.png", "N16": "dangerously-yours-ep3/img/N16.png", "N17": "dangerously-yours-ep3/img/N17.png", "N18": "dangerously-yours-ep3/img/N18.png", "N19": "dangerously-yours-ep3/img/N19.png", "N20": "dangerously-yours-ep3/img/N20.png", "N21": "dangerously-yours-ep3/img/N21.png", "N22": "dangerously-yours-ep3/img/N22.png", "N23": "dangerously-yours-ep3/img/N23.png", "N24": "dangerously-yours-ep3/img/N24.png", "N25": "dangerously-yours-ep3/img/N25.png", "N26": "dangerously-yours-ep3/img/N26.png", "N27": "dangerously-yours-ep3/img/N27.png", "N28": "dangerously-yours-ep3/img/N28.png", "N29": "dangerously-yours-ep3/img/N29.png", "N30": "dangerously-yours-ep3/img/N30.png", "N32": "dangerously-yours-ep3/img/N32.png", "N33": "dangerously-yours-ep3/img/N33.png", "N34": "dangerously-yours-ep3/img/N34.png", "N35": "dangerously-yours-ep3/img/N35.png", "N36": "dangerously-yours-ep3/img/N36.png", "N37": "dangerously-yours-ep3/img/N37.png", "N38": "dangerously-yours-ep3/img/N38.png", "N39": "dangerously-yours-ep3/img/N39.png", "ep1/N63": "dangerously-yours-ep1/img/N63.png"}, "sfxFiles": {"bed-creak": "dangerously-yours-library/sfx/bed-creak.mp3", "book-open": "dangerously-yours-library/sfx/book-open.mp3", "breath-in": "dangerously-yours-library/sfx/breath-in.mp3", "clock-tick": "dangerously-yours-library/sfx/clock-tick.mp3", "drone-hit": "dangerously-yours-library/sfx/drone-hit.mp3", "exhale": "dangerously-yours-library/sfx/exhale.mp3", "fabric": "dangerously-yours-library/sfx/fabric.mp3", "foghorn": "dangerously-yours-library/sfx/foghorn.mp3", "footsteps": "dangerously-yours-library/sfx/footsteps.mp3", "glass-shimmer": "dangerously-yours-library/sfx/glass-shimmer.mp3", "heartbeat": "dangerously-yours-library/sfx/heartbeat.mp3", "heartbeat-slow": "dangerously-yours-library/sfx/heartbeat-slow.mp3", "intercom-click": "dangerously-yours-library/sfx/intercom-click.mp3", "low-swell": "dangerously-yours-library/sfx/low-swell.mp3", "monitor-beep": "dangerously-yours-library/sfx/monitor-beep.mp3", "page-turn": "dangerously-yours-library/sfx/page-turn.mp3", "quill": "dangerously-yours-library/sfx/quill.mp3", "sea-fog": "dangerously-yours-library/sfx/sea-fog.mp3", "sting": "dangerously-yours-library/sfx/sting.mp3", "whoosh-dark": "dangerously-yours-library/sfx/whoosh-dark.mp3"}, "clip": {"audioStart": 195.808, "audioEnd": 234.827, "endCard": "The full story is on the channel.", "episodeTitle": "What If Your Crush Could Feel Everything You Do… and He Was an Incubus?"}}, "beats": [{"sentence": 75, "text": "Night nine.", "start": 0.3, "end": 1.521, "visual": ["img", "N01", "full"], "layout": null, "accent": ["Night", "nine."], "note": null, "fx": [], "cuts": [{"word": 0, "time": 0.3, "visual": ["g", "calendar", {"month": "NIGHT", "day": 9, "left": "5 nights left"}], "mode": "inset"}], "sfx": [{"word": 0, "time": 0.3, "name": "clock-tick", "volume": 0.3}], "words": [{"word": "Night", "start": 0.3, "end": 0.561}, {"word": "nine.", "start": 0.602, "end": 0.924}]}, {"sentence": 76, "text": "4:06 am.", "start": 1.521, "end": 3.302, "visual": ["g", "clock", "4:06"], "layout": null, "accent": ["4:06"], "note": null, "fx": [], "cuts": [], "sfx": [], "words": [{"word": "4:06", "start": 1.521, "end": 1.764}, {"word": "am.", "start": 1.825, "end": 1.926}]}, {"sentence": 77, "text": "You close your eyes for one second at the desk.", "start": 3.302, "end": 6.646, "visual": ["img", "N05", "close:0.5,0.35"], "layout": null, "accent": ["close", "one", "second"], "note": null, "fx": [], "cuts": [], "sfx": [], "words": [{"word": "You", "start": 3.302, "end": 3.442}, {"word": "close", "start": 3.503, "end": 3.805}, {"word": "your", "start": 3.825, "end": 3.966}, {"word": "eyes", "start": 4.086, "end": 4.247}, {"word": "for", "start": 4.328, "end": 4.489}, {"word": "one", "start": 4.751, "end": 4.932}, {"word": "second", "start": 5.073, "end": 5.475}, {"word": "at", "start": 5.556, "end": 5.636}, {"word": "the", "start": 5.676, "end": 5.757}, {"word": "desk.", "start": 5.797, "end": 6.2}]}, {"sentence": 78, "text": "And you're in the clinic.", "start": 6.646, "end": 8.067, "visual": ["img", "N39", "full"], "layout": "wide", "accent": ["clinic."], "note": null, "fx": [], "cuts": [], "sfx": [{"word": 0, "time": 6.646, "name": "whoosh-dark", "volume": 0.35}], "words": [{"word": "And", "start": 6.646, "end": 6.727}, {"word": "you're", "start": 6.747, "end": 6.909}, {"word": "in", "start": 6.93, "end": 6.991}, {"word": "the", "start": 7.031, "end": 7.112}, {"word": "clinic.", "start": 7.153, "end": 7.538}]}, {"sentence": 79, "text": "Same hallway.", "start": 8.067, "end": 9.206, "visual": ["img", "N21", "close:0.5,0.5"], "layout": null, "accent": ["hallway."], "note": null, "fx": [], "cuts": [], "sfx": [], "words": [{"word": "Same", "start": 8.067, "end": 8.331}, {"word": "hallway.", "start": 8.371, "end": 8.859}]}, {"sentence": 80, "text": "Same humming lights.", "start": 9.206, "end": 10.905, "visual": ["img", "N21", "close:0.5,0.15"], "layout": null, "accent": ["humming"], "note": null, "fx": [], "cuts": [], "sfx": [], "words": [{"word": "Same", "start": 9.206, "end": 9.51}, {"word": "humming", "start": 9.591, "end": 9.895}, {"word": "lights.", "start": 9.956, "end": 10.28}]}, {"sentence": 81, "text": "Except it's full of fog, waist-deep and warm, and he's standing in it.", "start": 10.905, "end": 16.752, "visual": ["img", "N21", "full"], "layout": null, "accent": ["fog,", "warm,", "standing"], "note": null, "fx": [{"kind": "glow", "x": 50, "y": 40}], "cuts": [], "sfx": [], "words": [{"word": "Except", "start": 10.905, "end": 11.287}, {"word": "it's", "start": 11.508, "end": 11.648}, {"word": "full", "start": 11.708, "end": 11.929}, {"word": "of", "start": 11.949, "end": 12.03}, {"word": "fog,", "start": 12.13, "end": 12.572}, {"word": "waist-deep", "start": 13.054, "end": 13.777}, {"word": "and", "start": 13.898, "end": 13.998}, {"word": "warm,", "start": 14.058, "end": 14.5}, {"word": "and", "start": 15.002, "end": 15.103}, {"word": "he's", "start": 15.163, "end": 15.364}, {"word": "standing", "start": 15.424, "end": 15.866}, {"word": "in", "start": 15.926, "end": 16.006}, {"word": "it.", "start": 16.087, "end": 16.167}]}, {"sentence": 82, "text": "No wires.", "start": 16.752, "end": 17.991, "visual": ["img", "N21", "close:0.75,0.45"], "layout": null, "accent": ["No", "wires."], "note": null, "fx": [], "cuts": [], "sfx": [], "words": [{"word": "No", "start": 16.752, "end": 16.935}, {"word": "wires.", "start": 16.976, "end": 17.485}]}, {"sentence": 83, "text": "\"You finally fell asleep,\" he says.", "start": 17.991, "end": 20.997, "visual": ["img", "N09", "full"], "layout": null, "accent": ["finally", "asleep,\""], "note": null, "fx": [], "cuts": [], "sfx": [], "words": [{"word": "\"You", "start": 17.991, "end": 18.152}, {"word": "finally", "start": 18.233, "end": 18.656}, {"word": "fell", "start": 18.717, "end": 18.918}, {"word": "asleep,\"", "start": 18.979, "end": 19.402}, {"word": "he", "start": 19.886, "end": 19.987}, {"word": "says.", "start": 20.048, "end": 20.33}]}, {"sentence": 84, "text": "He doesn't ask.", "start": 20.997, "end": 22.218, "visual": ["img", "N22", "close:0.6,0.35"], "layout": null, "accent": ["ask."], "note": null, "fx": [], "cuts": [], "sfx": [], "words": [{"word": "He", "start": 20.997, "end": 21.078}, {"word": "doesn't", "start": 21.098, "end": 21.383}, {"word": "ask.", "start": 21.586, "end": 21.829}]}, {"sentence": 85, "text": "He doesn't have to.", "start": 22.218, "end": 23.656, "visual": ["img", "N22", "close:0.55,0.3"], "layout": "inset", "accent": ["have"], "note": null, "fx": [], "cuts": [], "sfx": [], "words": [{"word": "He", "start": 22.218, "end": 22.279}, {"word": "doesn't", "start": 22.32, "end": 22.543}, {"word": "have", "start": 22.604, "end": 22.827}, {"word": "to.", "start": 22.868, "end": 23.031}]}, {"sentence": 86, "text": "He already knows exactly what you want, because he can feel it.", "start": 23.656, "end": 28.082, "visual": ["img", "N22", "full"], "layout": null, "accent": ["exactly", "feel"], "note": null, "fx": [], "cuts": [], "sfx": [], "words": [{"word": "He", "start": 23.656, "end": 23.777}, {"word": "already", "start": 23.878, "end": 24.199}, {"word": "knows", "start": 24.26, "end": 24.521}, {"word": "exactly", "start": 24.642, "end": 25.225}, {"word": "what", "start": 25.285, "end": 25.406}, {"word": "you", "start": 25.446, "end": 25.567}, {"word": "want,", "start": 25.627, "end": 25.949}, {"word": "because", "start": 26.311, "end": 26.593}, {"word": "he", "start": 26.633, "end": 26.713}, {"word": "can", "start": 26.734, "end": 26.894}, {"word": "feel", "start": 26.995, "end": 27.297}, {"word": "it.", "start": 27.357, "end": 27.417}]}, {"sentence": 87, "text": "His hands find the knot in your neck first.", "start": 28.082, "end": 31.009, "visual": ["img", "N22", "close:0.45,0.4"], "layout": null, "accent": ["hands", "knot"], "note": null, "fx": [], "cuts": [], "sfx": [], "words": [{"word": "His", "start": 28.082, "end": 28.223}, {"word": "hands", "start": 28.283, "end": 28.626}, {"word": "find", "start": 28.707, "end": 28.928}, {"word": "the", "start": 28.969, "end": 29.07}, {"word": "knot", "start": 29.11, "end": 29.372}, {"word": "in", "start": 29.432, "end": 29.493}, {"word": "your", "start": 29.533, "end": 29.674}, {"word": "neck", "start": 29.715, "end": 29.916}, {"word": "first.", "start": 30.017, "end": 30.44}]}, {"sentence": 88, "text": "Lower.", "start": 31.009, "end": 31.95, "visual": ["img", "N05", "close:0.6,0.5"], "layout": null, "accent": ["Lower."], "note": null, "fx": [], "cuts": [], "sfx": [], "words": [{"word": "Lower.", "start": 31.009, "end": 31.316}]}, {"sentence": 89, "text": "Left.", "start": 31.95, "end": 32.846, "visual": ["img", "N22", "close:0.5,0.5"], "layout": null, "accent": ["Left."], "note": null, "fx": [], "cuts": [], "sfx": [], "words": [{"word": "Left.", "start": 31.95, "end": 32.339}]}, {"sentence": 90, "text": "Then everywhere you've ever wanted to be touched and never said.", "start": 32.846, "end": 36.731, "visual": ["img", "N22", "close:0.4,0.55"], "layout": null, "accent": ["everywhere", "never", "said."], "note": null, "fx": [], "cuts": [], "sfx": [{"word": 0, "time": 32.846, "name": "low-swell", "volume": 0.35}], "words": [{"word": "Then", "start": 32.846, "end": 32.987}, {"word": "everywhere", "start": 33.188, "end": 33.651}, {"word": "you've", "start": 33.691, "end": 33.852}, {"word": "ever", "start": 34.033, "end": 34.214}, {"word": "wanted", "start": 34.295, "end": 34.556}, {"word": "to", "start": 34.597, "end": 34.677}, {"word": "be", "start": 34.717, "end": 34.818}, {"word": "touched", "start": 34.878, "end": 35.281}, {"word": "and", "start": 35.462, "end": 35.562}, {"word": "never", "start": 35.643, "end": 35.884}, {"word": "said.", "start": 35.985, "end": 36.266}]}, {"sentence": 91, "text": "The fog closes over you both.", "start": 36.731, "end": 39.069, "visual": ["img", "N23", "full"], "layout": null, "accent": ["fog", "closes"], "note": "fade to black, implied", "fx": [{"kind": "dark", "word": 3, "amount": 0.82}], "cuts": [], "sfx": [{"word": 0, "time": 36.731, "name": "exhale", "volume": 0.3}], "words": [{"word": "The", "start": 36.731, "end": 36.852}, {"word": "fog", "start": 36.933, "end": 37.256}, {"word": "closes", "start": 37.377, "end": 37.821}, {"word": "over", "start": 37.902, "end": 38.104}, {"word": "you", "start": 38.144, "end": 38.285}, {"word": "both.", "start": 38.366, "end": 38.669}]}], "source": {"first": 75, "last": 91}}
+{
+ "episode": {
+  "id": "dangerously-yours-ep3-short-the-fog",
+  "title": "What If Your Crush Could Feel Everything You Do\u2026 and He Was an Incubus?",
+  "duration": 23.18,
+  "endscreen": {
+   "seconds": 15,
+   "prompt": "Would you let him?"
+  },
+  "outdoor": [
+   "N06",
+   "N31",
+   "N36"
+  ],
+  "snow": [],
+  "plates": {},
+  "sound": {
+   "voiceover": "dangerously-yours-ep3/voiceover.mp3",
+   "ambience": {
+    "name": "sea-fog",
+    "outdoor": 0.26,
+    "indoor": 0.08
+   },
+   "beds": [],
+   "silence": [],
+   "bed_markers": [
+    "fog-bed-start"
+   ]
+  },
+  "imageFiles": {
+   "N01": "dangerously-yours-ep3/img/N01.png",
+   "N02": "dangerously-yours-ep3/img/N02.png",
+   "N03": "dangerously-yours-ep3/img/N03.png",
+   "N04": "dangerously-yours-ep3/img/N04.png",
+   "N05": "dangerously-yours-ep3/img/N05.png",
+   "N06": "dangerously-yours-ep3/img/N06.png",
+   "N07": "dangerously-yours-ep3/img/N07.png",
+   "N08": "dangerously-yours-ep3/img/N08.png",
+   "N09": "dangerously-yours-ep3/img/N09.png",
+   "N10": "dangerously-yours-ep3/img/N10.png",
+   "N11": "dangerously-yours-ep3/img/N11.png",
+   "N12": "dangerously-yours-ep3/img/N12.png",
+   "N13": "dangerously-yours-ep3/img/N13.png",
+   "N14": "dangerously-yours-ep3/img/N14.png",
+   "N15": "dangerously-yours-ep3/img/N15.png",
+   "N16": "dangerously-yours-ep3/img/N16.png",
+   "N17": "dangerously-yours-ep3/img/N17.png",
+   "N18": "dangerously-yours-ep3/img/N18.png",
+   "N19": "dangerously-yours-ep3/img/N19.png",
+   "N20": "dangerously-yours-ep3/img/N20.png",
+   "N21": "dangerously-yours-ep3/img/N21.png",
+   "N22": "dangerously-yours-ep3/img/N22.png",
+   "N23": "dangerously-yours-ep3/img/N23.png",
+   "N24": "dangerously-yours-ep3/img/N24.png",
+   "N25": "dangerously-yours-ep3/img/N25.png",
+   "N26": "dangerously-yours-ep3/img/N26.png",
+   "N27": "dangerously-yours-ep3/img/N27.png",
+   "N28": "dangerously-yours-ep3/img/N28.png",
+   "N29": "dangerously-yours-ep3/img/N29.png",
+   "N30": "dangerously-yours-ep3/img/N30.png",
+   "N32": "dangerously-yours-ep3/img/N32.png",
+   "N33": "dangerously-yours-ep3/img/N33.png",
+   "N34": "dangerously-yours-ep3/img/N34.png",
+   "N35": "dangerously-yours-ep3/img/N35.png",
+   "N36": "dangerously-yours-ep3/img/N36.png",
+   "N37": "dangerously-yours-ep3/img/N37.png",
+   "N38": "dangerously-yours-ep3/img/N38.png",
+   "N39": "dangerously-yours-ep3/img/N39.png",
+   "ep1/N63": "dangerously-yours-ep1/img/N63.png"
+  },
+  "sfxFiles": {
+   "bed-creak": "dangerously-yours-library/sfx/bed-creak.mp3",
+   "book-open": "dangerously-yours-library/sfx/book-open.mp3",
+   "breath-in": "dangerously-yours-library/sfx/breath-in.mp3",
+   "clock-tick": "dangerously-yours-library/sfx/clock-tick.mp3",
+   "drone-hit": "dangerously-yours-library/sfx/drone-hit.mp3",
+   "exhale": "dangerously-yours-library/sfx/exhale.mp3",
+   "fabric": "dangerously-yours-library/sfx/fabric.mp3",
+   "foghorn": "dangerously-yours-library/sfx/foghorn.mp3",
+   "footsteps": "dangerously-yours-library/sfx/footsteps.mp3",
+   "glass-shimmer": "dangerously-yours-library/sfx/glass-shimmer.mp3",
+   "heartbeat": "dangerously-yours-library/sfx/heartbeat.mp3",
+   "heartbeat-slow": "dangerously-yours-library/sfx/heartbeat-slow.mp3",
+   "intercom-click": "dangerously-yours-library/sfx/intercom-click.mp3",
+   "low-swell": "dangerously-yours-library/sfx/low-swell.mp3",
+   "monitor-beep": "dangerously-yours-library/sfx/monitor-beep.mp3",
+   "page-turn": "dangerously-yours-library/sfx/page-turn.mp3",
+   "quill": "dangerously-yours-library/sfx/quill.mp3",
+   "sea-fog": "dangerously-yours-library/sfx/sea-fog.mp3",
+   "sting": "dangerously-yours-library/sfx/sting.mp3",
+   "whoosh-dark": "dangerously-yours-library/sfx/whoosh-dark.mp3"
+  },
+  "clip": {
+   "audioStart": 213.499,
+   "audioEnd": 234.827,
+   "endCard": "The full story is on the channel.",
+   "episodeTitle": "What If Your Crush Could Feel Everything You Do\u2026 and He Was an Incubus?",
+   "hook": "He can only touch you / while you sleep."
+  }
+ },
+ "beats": [
+  {
+   "sentence": 83,
+   "text": "\"You finally fell asleep,\" he says.",
+   "start": 0.3,
+   "end": 3.306,
+   "visual": [
+    "img",
+    "N09",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "finally",
+    "asleep,\""
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "\"You",
+     "start": 0.3,
+     "end": 0.461
+    },
+    {
+     "word": "finally",
+     "start": 0.542,
+     "end": 0.965
+    },
+    {
+     "word": "fell",
+     "start": 1.026,
+     "end": 1.227
+    },
+    {
+     "word": "asleep,\"",
+     "start": 1.288,
+     "end": 1.711
+    },
+    {
+     "word": "he",
+     "start": 2.195,
+     "end": 2.296
+    },
+    {
+     "word": "says.",
+     "start": 2.357,
+     "end": 2.639
+    }
+   ]
+  },
+  {
+   "sentence": 84,
+   "text": "He doesn't ask.",
+   "start": 3.306,
+   "end": 4.527,
+   "visual": [
+    "img",
+    "N22",
+    "close:0.6,0.35"
+   ],
+   "layout": null,
+   "accent": [
+    "ask."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "He",
+     "start": 3.306,
+     "end": 3.387
+    },
+    {
+     "word": "doesn't",
+     "start": 3.407,
+     "end": 3.692
+    },
+    {
+     "word": "ask.",
+     "start": 3.895,
+     "end": 4.138
+    }
+   ]
+  },
+  {
+   "sentence": 85,
+   "text": "He doesn't have to.",
+   "start": 4.527,
+   "end": 5.965,
+   "visual": [
+    "img",
+    "N22",
+    "close:0.55,0.3"
+   ],
+   "layout": "inset",
+   "accent": [
+    "have"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "He",
+     "start": 4.527,
+     "end": 4.588
+    },
+    {
+     "word": "doesn't",
+     "start": 4.629,
+     "end": 4.852
+    },
+    {
+     "word": "have",
+     "start": 4.913,
+     "end": 5.136
+    },
+    {
+     "word": "to.",
+     "start": 5.177,
+     "end": 5.34
+    }
+   ]
+  },
+  {
+   "sentence": 86,
+   "text": "He already knows exactly what you want, because he can feel it.",
+   "start": 5.965,
+   "end": 10.391,
+   "visual": [
+    "img",
+    "N22",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "exactly",
+    "feel"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "He",
+     "start": 5.965,
+     "end": 6.086
+    },
+    {
+     "word": "already",
+     "start": 6.187,
+     "end": 6.508
+    },
+    {
+     "word": "knows",
+     "start": 6.569,
+     "end": 6.83
+    },
+    {
+     "word": "exactly",
+     "start": 6.951,
+     "end": 7.534
+    },
+    {
+     "word": "what",
+     "start": 7.594,
+     "end": 7.715
+    },
+    {
+     "word": "you",
+     "start": 7.755,
+     "end": 7.876
+    },
+    {
+     "word": "want,",
+     "start": 7.936,
+     "end": 8.258
+    },
+    {
+     "word": "because",
+     "start": 8.62,
+     "end": 8.902
+    },
+    {
+     "word": "he",
+     "start": 8.942,
+     "end": 9.022
+    },
+    {
+     "word": "can",
+     "start": 9.043,
+     "end": 9.203
+    },
+    {
+     "word": "feel",
+     "start": 9.304,
+     "end": 9.606
+    },
+    {
+     "word": "it.",
+     "start": 9.666,
+     "end": 9.726
+    }
+   ]
+  },
+  {
+   "sentence": 87,
+   "text": "His hands find the knot in your neck first.",
+   "start": 10.391,
+   "end": 13.318,
+   "visual": [
+    "img",
+    "N22",
+    "close:0.45,0.4"
+   ],
+   "layout": null,
+   "accent": [
+    "hands",
+    "knot"
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "His",
+     "start": 10.391,
+     "end": 10.532
+    },
+    {
+     "word": "hands",
+     "start": 10.592,
+     "end": 10.935
+    },
+    {
+     "word": "find",
+     "start": 11.016,
+     "end": 11.237
+    },
+    {
+     "word": "the",
+     "start": 11.278,
+     "end": 11.379
+    },
+    {
+     "word": "knot",
+     "start": 11.419,
+     "end": 11.681
+    },
+    {
+     "word": "in",
+     "start": 11.741,
+     "end": 11.802
+    },
+    {
+     "word": "your",
+     "start": 11.842,
+     "end": 11.983
+    },
+    {
+     "word": "neck",
+     "start": 12.024,
+     "end": 12.225
+    },
+    {
+     "word": "first.",
+     "start": 12.326,
+     "end": 12.749
+    }
+   ]
+  },
+  {
+   "sentence": 88,
+   "text": "Lower.",
+   "start": 13.318,
+   "end": 14.259,
+   "visual": [
+    "img",
+    "N05",
+    "close:0.6,0.5"
+   ],
+   "layout": null,
+   "accent": [
+    "Lower."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Lower.",
+     "start": 13.318,
+     "end": 13.625
+    }
+   ]
+  },
+  {
+   "sentence": 89,
+   "text": "Left.",
+   "start": 14.259,
+   "end": 15.155,
+   "visual": [
+    "img",
+    "N22",
+    "close:0.5,0.5"
+   ],
+   "layout": null,
+   "accent": [
+    "Left."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [],
+   "words": [
+    {
+     "word": "Left.",
+     "start": 14.259,
+     "end": 14.648
+    }
+   ]
+  },
+  {
+   "sentence": 90,
+   "text": "Then everywhere you've ever wanted to be touched and never said.",
+   "start": 15.155,
+   "end": 19.04,
+   "visual": [
+    "img",
+    "N22",
+    "close:0.4,0.55"
+   ],
+   "layout": null,
+   "accent": [
+    "everywhere",
+    "never",
+    "said."
+   ],
+   "note": null,
+   "fx": [],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 0,
+     "time": 15.155,
+     "name": "low-swell",
+     "volume": 0.35
+    }
+   ],
+   "words": [
+    {
+     "word": "Then",
+     "start": 15.155,
+     "end": 15.296
+    },
+    {
+     "word": "everywhere",
+     "start": 15.497,
+     "end": 15.96
+    },
+    {
+     "word": "you've",
+     "start": 16.0,
+     "end": 16.161
+    },
+    {
+     "word": "ever",
+     "start": 16.342,
+     "end": 16.523
+    },
+    {
+     "word": "wanted",
+     "start": 16.604,
+     "end": 16.865
+    },
+    {
+     "word": "to",
+     "start": 16.906,
+     "end": 16.986
+    },
+    {
+     "word": "be",
+     "start": 17.026,
+     "end": 17.127
+    },
+    {
+     "word": "touched",
+     "start": 17.187,
+     "end": 17.59
+    },
+    {
+     "word": "and",
+     "start": 17.771,
+     "end": 17.871
+    },
+    {
+     "word": "never",
+     "start": 17.952,
+     "end": 18.193
+    },
+    {
+     "word": "said.",
+     "start": 18.294,
+     "end": 18.575
+    }
+   ]
+  },
+  {
+   "sentence": 91,
+   "text": "The fog closes over you both.",
+   "start": 19.04,
+   "end": 21.378,
+   "visual": [
+    "img",
+    "N23",
+    "full"
+   ],
+   "layout": null,
+   "accent": [
+    "fog",
+    "closes"
+   ],
+   "note": "fade to black, implied",
+   "fx": [
+    {
+     "kind": "dark",
+     "word": 3,
+     "amount": 0.82
+    }
+   ],
+   "cuts": [],
+   "sfx": [
+    {
+     "word": 0,
+     "time": 19.04,
+     "name": "exhale",
+     "volume": 0.3
+    }
+   ],
+   "words": [
+    {
+     "word": "The",
+     "start": 19.04,
+     "end": 19.161
+    },
+    {
+     "word": "fog",
+     "start": 19.242,
+     "end": 19.565
+    },
+    {
+     "word": "closes",
+     "start": 19.686,
+     "end": 20.13
+    },
+    {
+     "word": "over",
+     "start": 20.211,
+     "end": 20.413
+    },
+    {
+     "word": "you",
+     "start": 20.453,
+     "end": 20.594
+    },
+    {
+     "word": "both.",
+     "start": 20.675,
+     "end": 20.978
+    }
+   ]
+  }
+ ],
+ "source": {
+  "first": 83,
+  "last": 91
+ }
+}

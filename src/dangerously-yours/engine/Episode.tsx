@@ -19,28 +19,19 @@ const FULLS: Rect[] = [
   { x: 150, y: 60, w: 1640, h: 950, rot: -1 },
   { x: 90, y: 80, w: 1740, h: 920, rot: 1 },
 ];
-// Vertical (9:16, Shorts): panels sit between the caption (top) and YouTube's title/buttons (bottom third).
-const FULLS_V: Rect[] = [
-  { x: 50, y: 430, w: 980, h: 1000, rot: 0 },
-  { x: 90, y: 450, w: 920, h: 960, rot: -2 },
-  { x: 60, y: 440, w: 960, h: 990, rot: 1.5 },
-  { x: 70, y: 435, w: 950, h: 1000, rot: -1 },
-];
+// Vertical (9:16, Shorts): every panel fills the whole screen (a tall crop of the art), so the feed never
+// sees a letterboxed landscape video. Insets and small graphics sit as cards in the upper middle,
+// clear of the hook title (top), the captions (lower third) and YouTube's buttons (right edge, bottom).
+const FULL_V: Rect = { x: 0, y: 0, w: 1080, h: 1920, rot: 0, border: false };
 const rectForVertical = (e: PanelEvent): Rect => {
   const side = e.index % 2 === 0;
   switch (e.layout) {
-    case "wide":
-      return { x: 20, y: 640, w: 1040, h: 585, rot: 0 };
-    case "reveal":
-      return { x: 30, y: 400, w: 1020, h: 1100, rot: 0 };
-    case "title":
-      return { x: 0, y: 0, w: 1080, h: 1920, rot: 0, border: false };
     case "inset":
-      return { x: side ? 300 : 60, y: 1040, w: 720, h: 405, rot: side ? 2.5 : -2.5 };
+      return { x: side ? 120 : 60, y: 470, w: 900, h: 506, rot: side ? 2.5 : -2.5 };
     case "graphic":
-      return { x: side ? 560 : 60, y: 980, w: 460, h: 460, rot: side ? 3 : -3 };
+      return { x: side ? 520 : 100, y: 430, w: 460, h: 460, rot: side ? 3 : -3 };
     default:
-      return FULLS_V[e.index % FULLS_V.length];
+      return FULL_V;
   }
 };
 const rectFor = (e: PanelEvent, vertical = false): Rect => {
@@ -90,6 +81,7 @@ const EpisodeBody: React.FC = () => {
       </Shake>
       <Captions />
       <Halftone />
+      {info.clip?.hook ? <HookTitle text={info.clip.hook} /> : null}
       {info.clip ? <EndCard /> : <EndFade />}
       {!info.clip && info.endscreen?.seconds ? <EndScreen /> : null}
       <Sound />
@@ -178,8 +170,10 @@ const VisualLayer: React.FC<{ v: Visual; t: number; start: number }> = ({ v, t, 
   const close = framing.startsWith("close");
   const [fx, fy] = framing.includes(":") ? framing.split(":")[1].split(",").map(Number) : [0.5, 0.5];
   const push = interpolate(age, [0, 6], [0, 1], clamp);
+  const { width, height } = useVideoConfig();
+  const zoom = height > width ? (close ? 1.2 : 1.0) : close ? 1.6 : 1.03;
   return (
-    <AbsoluteFill style={{ scale: String((close ? 1.6 : 1.03) + push * 0.08), transformOrigin: `${fx * 100}% ${fy * 100}%` }}>
+    <AbsoluteFill style={{ scale: String(zoom + push * 0.08), transformOrigin: `${fx * 100}% ${fy * 100}%` }}>
       <Img src={file} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: `${fx * 100}% ${fy * 100}%` }} />
       {(info.plates[id] ?? []).map((p, i) => (
         <PlateOverlay key={i} p={p} />
@@ -381,9 +375,9 @@ const Captions: React.FC = () => {
   const long = b.text.length > 110;
   const accent = new Set(b.accent.map((a) => a.replace(/["“”]/g, "")));
   const vertical = height > width;
-  // vertical: one centred box above the panels, clear of the Shorts UI
+  // vertical: the lower third, clear of YouTube's buttons on the right and title at the bottom
   const place = vertical
-    ? { top: 150, left: 50, right: 50, fontSize: long ? 44 : 52 }
+    ? { top: 1120, left: 50, right: 150, fontSize: long ? 48 : 56 }
     : { top: 40, [left ? "left" : "right"]: 46, maxWidth: long ? 980 : 900, fontSize: long ? 38 : 44 };
   return (
     <div
@@ -412,6 +406,29 @@ const Captions: React.FC = () => {
         );
       })}
     </div>
+  );
+};
+
+// Shorts: a big hook line at the top from the first frame, so the feed sees the danger before it can swipe.
+// "/" breaks a line; the last line is crimson.
+const HookTitle: React.FC<{ text: string }> = ({ text }) => {
+  const frame = useCurrentFrame();
+  const { fps, width, height } = useVideoConfig();
+  if (height <= width) return null;
+  const t = frame / fps;
+  const lines = text.split("/").map((l) => l.trim());
+  const pop = interpolate(t, [0, 0.25], [1.12, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+  return (
+    <AbsoluteFill style={{ pointerEvents: "none" }}>
+      <div style={{ position: "absolute", top: 0, left: 0, right: 0, height: 560, background: "linear-gradient(rgba(0,0,0,0.88), rgba(0,0,0,0.55) 60%, rgba(0,0,0,0))" }} />
+      <div style={{ position: "absolute", top: 150, left: 60, right: 60, textAlign: "center", scale: String(pop) }}>
+        {lines.map((l, i) => (
+          <div key={i} style={{ fontFamily: elite, fontWeight: 700, fontSize: 84, lineHeight: 1.08, color: i === lines.length - 1 ? CRIMSON : CREAM, textShadow: "0 4px 0 #000, 0 0 18px rgba(0,0,0,0.9)" }}>
+            {l}
+          </div>
+        ))}
+      </div>
+    </AbsoluteFill>
   );
 };
 

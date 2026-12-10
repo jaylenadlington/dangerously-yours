@@ -2,7 +2,7 @@
  "episode": {
   "id": "dangerously-yours-ep2-short-he-hears-it",
   "title": "What If Your Crush Could Hear Your Thoughts\u2026 Because He's a Demon?",
-  "duration": 52.64,
+  "duration": 27.32,
   "endscreen": {
    "seconds": 15,
    "prompt": "Would you let him stay?"
@@ -187,368 +187,19 @@
    "whoosh-dark": "dangerously-yours-library/sfx/whoosh-dark.mp3"
   },
   "clip": {
-   "audioStart": 198.677,
-   "audioEnd": 249.465,
+   "audioStart": 213.53,
+   "audioEnd": 238.997,
    "endCard": "The full story is on the channel.",
-   "episodeTitle": "What If Your Crush Could Hear Your Thoughts\u2026 Because He's a Demon?"
+   "episodeTitle": "What If Your Crush Could Hear Your Thoughts\u2026 Because He's a Demon?",
+   "hook": "He hears / what you want."
   }
  },
  "beats": [
   {
-   "sentence": 79,
-   "text": "Day six, the heat breaks a record.",
-   "start": 0.3,
-   "end": 3.572,
-   "visual": [
-    "img",
-    "N04",
-    "close:0.5,0.5"
-   ],
-   "layout": "wide",
-   "accent": [
-    "record."
-   ],
-   "note": null,
-   "fx": [
-    {
-     "kind": "warm"
-    }
-   ],
-   "cuts": [
-    {
-     "word": 0,
-     "time": 0.3,
-     "visual": [
-      "g",
-      "calendar",
-      {
-       "month": "AUGUST",
-       "day": 7,
-       "left": "7 days left"
-      }
-     ],
-     "mode": "inset"
-    }
-   ],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Day",
-     "start": 0.3,
-     "end": 0.501
-    },
-    {
-     "word": "six,",
-     "start": 0.601,
-     "end": 0.962
-    },
-    {
-     "word": "the",
-     "start": 1.364,
-     "end": 1.444
-    },
-    {
-     "word": "heat",
-     "start": 1.524,
-     "end": 1.745
-    },
-    {
-     "word": "breaks",
-     "start": 1.825,
-     "end": 2.126
-    },
-    {
-     "word": "a",
-     "start": 2.186,
-     "end": 2.207
-    },
-    {
-     "word": "record.",
-     "start": 2.307,
-     "end": 2.668
-    }
-   ]
-  },
-  {
-   "sentence": 80,
-   "text": "Ninety-eight degrees at midnight.",
-   "start": 3.572,
-   "end": 5.404,
-   "visual": [
-    "g",
-    "thermo",
-    98
-   ],
-   "layout": null,
-   "accent": [
-    "Ninety-eight",
-    "midnight."
-   ],
-   "note": null,
-   "fx": [
-    {
-     "kind": "warm"
-    }
-   ],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Ninety-eight",
-     "start": 3.572,
-     "end": 3.955
-    },
-    {
-     "word": "degrees",
-     "start": 3.995,
-     "end": 4.237
-    },
-    {
-     "word": "at",
-     "start": 4.317,
-     "end": 4.378
-    },
-    {
-     "word": "midnight.",
-     "start": 4.458,
-     "end": 4.881
-    }
-   ]
-  },
-  {
-   "sentence": 81,
-   "text": "He sits on the floor of your booth with the door open, because it's the only room with a fan, and listens to you read chapter twenty-two.",
-   "start": 5.404,
-   "end": 12.653,
-   "visual": [
-    "img",
-    "N19",
-    "full"
-   ],
-   "layout": null,
-   "accent": [
-    "floor",
-    "twenty-two."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "He",
-     "start": 5.404,
-     "end": 5.504
-    },
-    {
-     "word": "sits",
-     "start": 5.564,
-     "end": 5.784
-    },
-    {
-     "word": "on",
-     "start": 5.824,
-     "end": 5.905
-    },
-    {
-     "word": "the",
-     "start": 5.925,
-     "end": 6.025
-    },
-    {
-     "word": "floor",
-     "start": 6.065,
-     "end": 6.305
-    },
-    {
-     "word": "of",
-     "start": 6.346,
-     "end": 6.406
-    },
-    {
-     "word": "your",
-     "start": 6.446,
-     "end": 6.586
-    },
-    {
-     "word": "booth",
-     "start": 6.626,
-     "end": 6.907
-    },
-    {
-     "word": "with",
-     "start": 6.947,
-     "end": 7.087
-    },
-    {
-     "word": "the",
-     "start": 7.107,
-     "end": 7.207
-    },
-    {
-     "word": "door",
-     "start": 7.247,
-     "end": 7.488
-    },
-    {
-     "word": "open,",
-     "start": 7.588,
-     "end": 7.849
-    },
-    {
-     "word": "because",
-     "start": 7.969,
-     "end": 8.21
-    },
-    {
-     "word": "it's",
-     "start": 8.25,
-     "end": 8.37
-    },
-    {
-     "word": "the",
-     "start": 8.41,
-     "end": 8.51
-    },
-    {
-     "word": "only",
-     "start": 8.65,
-     "end": 8.851
-    },
-    {
-     "word": "room",
-     "start": 8.911,
-     "end": 9.071
-    },
-    {
-     "word": "with",
-     "start": 9.091,
-     "end": 9.212
-    },
-    {
-     "word": "a",
-     "start": 9.252,
-     "end": 9.292
-    },
-    {
-     "word": "fan,",
-     "start": 9.352,
-     "end": 9.673
-    },
-    {
-     "word": "and",
-     "start": 10.033,
-     "end": 10.134
-    },
-    {
-     "word": "listens",
-     "start": 10.194,
-     "end": 10.535
-    },
-    {
-     "word": "to",
-     "start": 10.575,
-     "end": 10.675
-    },
-    {
-     "word": "you",
-     "start": 10.695,
-     "end": 10.835
-    },
-    {
-     "word": "read",
-     "start": 10.915,
-     "end": 11.116
-    },
-    {
-     "word": "chapter",
-     "start": 11.196,
-     "end": 11.537
-    },
-    {
-     "word": "twenty-two.",
-     "start": 11.597,
-     "end": 12.058
-    }
-   ]
-  },
-  {
-   "sentence": 82,
-   "text": "You lose your place.",
-   "start": 12.653,
-   "end": 14.094,
-   "visual": [
-    "img",
-    "N19",
-    "close:0.3,0.5"
-   ],
-   "layout": null,
-   "accent": [
-    "place."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "You",
-     "start": 12.653,
-     "end": 12.795
-    },
-    {
-     "word": "lose",
-     "start": 12.835,
-     "end": 12.998
-    },
-    {
-     "word": "your",
-     "start": 13.038,
-     "end": 13.16
-    },
-    {
-     "word": "place.",
-     "start": 13.2,
-     "end": 13.525
-    }
-   ]
-  },
-  {
-   "sentence": 83,
-   "text": "Every time.",
-   "start": 14.094,
-   "end": 15.153,
-   "visual": [
-    "img",
-    "N19",
-    "close:0.35,0.45"
-   ],
-   "layout": "inset",
-   "accent": [
-    "Every"
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Every",
-     "start": 14.094,
-     "end": 14.339
-    },
-    {
-     "word": "time.",
-     "start": 14.4,
-     "end": 14.685
-    }
-   ]
-  },
-  {
    "sentence": 84,
    "text": "Because you keep thinking about his hands.",
-   "start": 15.153,
-   "end": 17.816,
+   "start": 0.3,
+   "end": 2.963,
    "visual": [
     "img",
     "N20",
@@ -565,46 +216,46 @@
    "words": [
     {
      "word": "Because",
-     "start": 15.153,
-     "end": 15.375
+     "start": 0.3,
+     "end": 0.522
     },
     {
      "word": "you",
-     "start": 15.395,
-     "end": 15.536
+     "start": 0.542,
+     "end": 0.683
     },
     {
      "word": "keep",
-     "start": 15.577,
-     "end": 15.819
+     "start": 0.724,
+     "end": 0.966
     },
     {
      "word": "thinking",
-     "start": 15.899,
-     "end": 16.242
+     "start": 1.046,
+     "end": 1.389
     },
     {
      "word": "about",
-     "start": 16.283,
-     "end": 16.504
+     "start": 1.43,
+     "end": 1.651
     },
     {
      "word": "his",
-     "start": 16.545,
-     "end": 16.666
+     "start": 1.692,
+     "end": 1.813
     },
     {
      "word": "hands.",
-     "start": 16.726,
-     "end": 17.17
+     "start": 1.873,
+     "end": 2.317
     }
    ]
   },
   {
    "sentence": 85,
    "text": "\"Page two-twelve,\" he says.",
-   "start": 17.816,
-   "end": 19.798,
+   "start": 2.963,
+   "end": 4.945,
    "visual": [
     "img",
     "N19",
@@ -619,7 +270,7 @@
    "cuts": [
     {
      "word": 1,
-     "time": 18.139,
+     "time": 3.286,
      "visual": [
       "g",
       "num",
@@ -631,7 +282,7 @@
    "sfx": [
     {
      "word": 0,
-     "time": 17.816,
+     "time": 2.963,
      "name": "page-turn",
      "volume": 0.3
     }
@@ -639,31 +290,31 @@
    "words": [
     {
      "word": "\"Page",
-     "start": 17.816,
-     "end": 18.058
+     "start": 2.963,
+     "end": 3.205
     },
     {
      "word": "two-twelve,\"",
-     "start": 18.139,
-     "end": 18.725
+     "start": 3.286,
+     "end": 3.872
     },
     {
      "word": "he",
-     "start": 18.927,
-     "end": 19.008
+     "start": 4.074,
+     "end": 4.155
     },
     {
      "word": "says.",
-     "start": 19.069,
-     "end": 19.291
+     "start": 4.216,
+     "end": 4.438
     }
    ]
   },
   {
    "sentence": 86,
    "text": "\"Third paragraph.",
-   "start": 19.798,
-   "end": 21.04,
+   "start": 4.945,
+   "end": 6.187,
    "visual": [
     "img",
     "N19",
@@ -680,21 +331,21 @@
    "words": [
     {
      "word": "\"Third",
-     "start": 19.798,
-     "end": 20.021
+     "start": 4.945,
+     "end": 5.168
     },
     {
      "word": "paragraph.",
-     "start": 20.062,
-     "end": 20.631
+     "start": 5.209,
+     "end": 5.778
     }
    ]
   },
   {
    "sentence": 87,
    "text": "And yes.",
-   "start": 21.04,
-   "end": 21.96,
+   "start": 6.187,
+   "end": 7.107,
    "visual": [
     "img",
     "N14",
@@ -711,21 +362,21 @@
    "words": [
     {
      "word": "And",
-     "start": 21.04,
-     "end": 21.142
+     "start": 6.187,
+     "end": 6.289
     },
     {
      "word": "yes.",
-     "start": 21.183,
-     "end": 21.388
+     "start": 6.33,
+     "end": 6.535
     }
    ]
   },
   {
    "sentence": 88,
    "text": "I noticed.\"",
-   "start": 21.96,
-   "end": 23.141,
+   "start": 7.107,
+   "end": 8.288,
    "visual": [
     "img",
     "N03",
@@ -742,21 +393,21 @@
    "words": [
     {
      "word": "I",
-     "start": 21.96,
-     "end": 22.022
+     "start": 7.107,
+     "end": 7.169
     },
     {
      "word": "noticed.\"",
-     "start": 22.083,
-     "end": 22.512
+     "start": 7.23,
+     "end": 7.659
     }
    ]
   },
   {
    "sentence": 89,
    "text": "You stop reading.",
-   "start": 23.141,
-   "end": 24.741,
+   "start": 8.288,
+   "end": 9.888,
    "visual": [
     "img",
     "N21",
@@ -772,7 +423,7 @@
    "sfx": [
     {
      "word": 0,
-     "time": 23.141,
+     "time": 8.288,
      "name": "heartbeat-slow",
      "volume": 0.35
     }
@@ -780,26 +431,26 @@
    "words": [
     {
      "word": "You",
-     "start": 23.141,
-     "end": 23.303
+     "start": 8.288,
+     "end": 8.45
     },
     {
      "word": "stop",
-     "start": 23.343,
-     "end": 23.628
+     "start": 8.49,
+     "end": 8.775
     },
     {
      "word": "reading.",
-     "start": 23.688,
-     "end": 24.013
+     "start": 8.835,
+     "end": 9.16
     }
    ]
   },
   {
    "sentence": 90,
    "text": "He doesn't move closer.",
-   "start": 24.741,
-   "end": 26.363,
+   "start": 9.888,
+   "end": 11.51,
    "visual": [
     "img",
     "N21",
@@ -816,31 +467,31 @@
    "words": [
     {
      "word": "He",
-     "start": 24.741,
-     "end": 24.842
+     "start": 9.888,
+     "end": 9.989
     },
     {
      "word": "doesn't",
-     "start": 24.883,
-     "end": 25.187
+     "start": 10.03,
+     "end": 10.334
     },
     {
      "word": "move",
-     "start": 25.207,
-     "end": 25.389
+     "start": 10.354,
+     "end": 10.536
     },
     {
      "word": "closer.",
-     "start": 25.45,
-     "end": 25.855
+     "start": 10.597,
+     "end": 11.002
     }
    ]
   },
   {
    "sentence": 91,
    "text": "He just waits.",
-   "start": 26.363,
-   "end": 27.663,
+   "start": 11.51,
+   "end": 12.81,
    "visual": [
     "img",
     "N21",
@@ -857,26 +508,26 @@
    "words": [
     {
      "word": "He",
-     "start": 26.363,
-     "end": 26.465
+     "start": 11.51,
+     "end": 11.612
     },
     {
      "word": "just",
-     "start": 26.485,
-     "end": 26.689
+     "start": 11.632,
+     "end": 11.836
     },
     {
      "word": "waits.",
-     "start": 26.75,
-     "end": 27.076
+     "start": 11.897,
+     "end": 12.223
     }
    ]
   },
   {
    "sentence": 92,
    "text": "That's the thing about a man who can hear you.",
-   "start": 27.663,
-   "end": 30.126,
+   "start": 12.81,
+   "end": 15.273,
    "visual": [
     "img",
     "N21",
@@ -893,61 +544,61 @@
    "words": [
     {
      "word": "That's",
-     "start": 27.663,
-     "end": 27.885
+     "start": 12.81,
+     "end": 13.032
     },
     {
      "word": "the",
-     "start": 27.946,
-     "end": 28.046
+     "start": 13.093,
+     "end": 13.193
     },
     {
      "word": "thing",
-     "start": 28.107,
-     "end": 28.309
+     "start": 13.254,
+     "end": 13.456
     },
     {
      "word": "about",
-     "start": 28.369,
-     "end": 28.591
+     "start": 13.516,
+     "end": 13.738
     },
     {
      "word": "a",
-     "start": 28.631,
-     "end": 28.652
+     "start": 13.778,
+     "end": 13.799
     },
     {
      "word": "man",
-     "start": 28.692,
-     "end": 28.874
+     "start": 13.839,
+     "end": 14.021
     },
     {
      "word": "who",
-     "start": 28.914,
-     "end": 29.035
+     "start": 14.061,
+     "end": 14.182
     },
     {
      "word": "can",
-     "start": 29.055,
-     "end": 29.217
+     "start": 14.202,
+     "end": 14.364
     },
     {
      "word": "hear",
-     "start": 29.277,
-     "end": 29.499
+     "start": 14.424,
+     "end": 14.646
     },
     {
      "word": "you.",
-     "start": 29.539,
-     "end": 29.66
+     "start": 14.686,
+     "end": 14.807
     }
    ]
   },
   {
    "sentence": 93,
    "text": "You never have to say it.",
-   "start": 30.126,
-   "end": 31.867,
+   "start": 15.273,
+   "end": 17.014,
    "visual": [
     "img",
     "N20",
@@ -964,41 +615,41 @@
    "words": [
     {
      "word": "You",
-     "start": 30.126,
-     "end": 30.288
+     "start": 15.273,
+     "end": 15.435
     },
     {
      "word": "never",
-     "start": 30.389,
-     "end": 30.652
+     "start": 15.536,
+     "end": 15.799
     },
     {
      "word": "have",
-     "start": 30.733,
-     "end": 30.915
+     "start": 15.88,
+     "end": 16.062
     },
     {
      "word": "to",
-     "start": 30.955,
-     "end": 31.036
+     "start": 16.102,
+     "end": 16.183
     },
     {
      "word": "say",
-     "start": 31.097,
-     "end": 31.32
+     "start": 16.244,
+     "end": 16.467
     },
     {
      "word": "it.",
-     "start": 31.4,
-     "end": 31.481
+     "start": 16.547,
+     "end": 16.628
     }
    ]
   },
   {
    "sentence": 94,
    "text": "He stops exactly where you were going to ask him to stop.",
-   "start": 31.867,
-   "end": 35.31,
+   "start": 17.014,
+   "end": 20.457,
    "visual": [
     "img",
     "N21",
@@ -1014,7 +665,7 @@
    "sfx": [
     {
      "word": 1,
-     "time": 32.048,
+     "time": 17.195,
      "name": "breath-in",
      "volume": 0.3
     }
@@ -1022,71 +673,71 @@
    "words": [
     {
      "word": "He",
-     "start": 31.867,
-     "end": 31.967
+     "start": 17.014,
+     "end": 17.114
     },
     {
      "word": "stops",
-     "start": 32.048,
-     "end": 32.39
+     "start": 17.195,
+     "end": 17.537
     },
     {
      "word": "exactly",
-     "start": 32.531,
-     "end": 33.114
+     "start": 17.678,
+     "end": 18.261
     },
     {
      "word": "where",
-     "start": 33.175,
-     "end": 33.316
+     "start": 18.322,
+     "end": 18.463
     },
     {
      "word": "you",
-     "start": 33.336,
-     "end": 33.436
+     "start": 18.483,
+     "end": 18.583
     },
     {
      "word": "were",
-     "start": 33.457,
-     "end": 33.577
+     "start": 18.604,
+     "end": 18.724
     },
     {
      "word": "going",
-     "start": 33.618,
-     "end": 33.819
+     "start": 18.765,
+     "end": 18.966
     },
     {
      "word": "to",
-     "start": 33.859,
-     "end": 33.919
+     "start": 19.006,
+     "end": 19.066
     },
     {
      "word": "ask",
-     "start": 34.06,
-     "end": 34.221
+     "start": 19.207,
+     "end": 19.368
     },
     {
      "word": "him",
-     "start": 34.262,
-     "end": 34.362
+     "start": 19.409,
+     "end": 19.509
     },
     {
      "word": "to",
-     "start": 34.423,
-     "end": 34.503
+     "start": 19.57,
+     "end": 19.65
     },
     {
      "word": "stop.",
-     "start": 34.563,
-     "end": 34.885
+     "start": 19.71,
+     "end": 20.032
     }
    ]
   },
   {
    "sentence": 95,
    "text": "Then he waits for you to change your mind.",
-   "start": 35.31,
-   "end": 38.056,
+   "start": 20.457,
+   "end": 23.203,
    "visual": [
     "img",
     "N21",
@@ -1103,56 +754,56 @@
    "words": [
     {
      "word": "Then",
-     "start": 35.31,
-     "end": 35.552
+     "start": 20.457,
+     "end": 20.699
     },
     {
      "word": "he",
-     "start": 35.794,
-     "end": 35.915
+     "start": 20.941,
+     "end": 21.062
     },
     {
      "word": "waits",
-     "start": 35.976,
-     "end": 36.197
+     "start": 21.123,
+     "end": 21.344
     },
     {
      "word": "for",
-     "start": 36.258,
-     "end": 36.359
+     "start": 21.405,
+     "end": 21.506
     },
     {
      "word": "you",
-     "start": 36.399,
-     "end": 36.5
+     "start": 21.546,
+     "end": 21.647
     },
     {
      "word": "to",
-     "start": 36.54,
-     "end": 36.601
+     "start": 21.687,
+     "end": 21.748
     },
     {
      "word": "change",
-     "start": 36.641,
-     "end": 36.883
+     "start": 21.788,
+     "end": 22.03
     },
     {
      "word": "your",
-     "start": 36.903,
-     "end": 37.024
+     "start": 22.05,
+     "end": 22.171
     },
     {
      "word": "mind.",
-     "start": 37.065,
-     "end": 37.307
+     "start": 22.212,
+     "end": 22.454
     }
    ]
   },
   {
    "sentence": 96,
    "text": "You do.",
-   "start": 38.056,
-   "end": 39.185,
+   "start": 23.203,
+   "end": 24.332,
    "visual": [
     "img",
     "N22",
@@ -1174,7 +825,7 @@
    "sfx": [
     {
      "word": 0,
-     "time": 38.056,
+     "time": 23.203,
      "name": "door-open",
      "volume": 0.3
     }
@@ -1182,21 +833,21 @@
    "words": [
     {
      "word": "You",
-     "start": 38.056,
-     "end": 38.199
+     "start": 23.203,
+     "end": 23.346
     },
     {
      "word": "do.",
-     "start": 38.22,
-     "end": 38.424
+     "start": 23.367,
+     "end": 23.571
     }
    ]
   },
   {
    "sentence": 97,
    "text": "He hears it.",
-   "start": 39.185,
-   "end": 40.794,
+   "start": 24.332,
+   "end": 25.517,
    "visual": [
     "img",
     "N22",
@@ -1212,7 +863,7 @@
    "sfx": [
     {
      "word": 0,
-     "time": 39.185,
+     "time": 24.332,
      "name": "heartbeat",
      "volume": 0.4
     }
@@ -1220,224 +871,24 @@
    "words": [
     {
      "word": "He",
-     "start": 39.185,
-     "end": 39.326
+     "start": 24.332,
+     "end": 24.473
     },
     {
      "word": "hears",
-     "start": 39.386,
-     "end": 39.729
+     "start": 24.533,
+     "end": 24.876
     },
     {
      "word": "it.",
-     "start": 39.85,
-     "end": 39.97
-    }
-   ]
-  },
-  {
-   "sentence": 98,
-   "text": "Afterwards, in the dark, you ask about his eyes.",
-   "start": 40.794,
-   "end": 44.177,
-   "visual": [
-    "img",
-    "N23",
-    "full"
-   ],
-   "layout": null,
-   "accent": [
-    "eyes."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Afterwards,",
-     "start": 40.794,
-     "end": 41.358
-    },
-    {
-     "word": "in",
-     "start": 41.619,
-     "end": 41.68
-    },
-    {
-     "word": "the",
-     "start": 41.72,
-     "end": 41.801
-    },
-    {
-     "word": "dark,",
-     "start": 41.841,
-     "end": 42.183
-    },
-    {
-     "word": "you",
-     "start": 42.505,
-     "end": 42.626
-    },
-    {
-     "word": "ask",
-     "start": 42.707,
-     "end": 42.888
-    },
-    {
-     "word": "about",
-     "start": 42.928,
-     "end": 43.13
-    },
-    {
-     "word": "his",
-     "start": 43.17,
-     "end": 43.271
-    },
-    {
-     "word": "eyes.",
-     "start": 43.452,
-     "end": 43.633
-    }
-   ]
-  },
-  {
-   "sentence": 99,
-   "text": "\"They do that,\" he says, \"when you think about me.\"",
-   "start": 44.177,
-   "end": 47.321,
-   "visual": [
-    "img",
-    "N23",
-    "close:0.3,0.35"
-   ],
-   "layout": null,
-   "accent": [
-    "think",
-    "me.\""
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "\"They",
-     "start": 44.177,
-     "end": 44.358
-    },
-    {
-     "word": "do",
-     "start": 44.398,
-     "end": 44.539
-    },
-    {
-     "word": "that,\"",
-     "start": 44.58,
-     "end": 44.822
-    },
-    {
-     "word": "he",
-     "start": 45.043,
-     "end": 45.144
-    },
-    {
-     "word": "says,",
-     "start": 45.204,
-     "end": 45.466
-    },
-    {
-     "word": "\"when",
-     "start": 45.487,
-     "end": 45.97
-    },
-    {
-     "word": "you",
-     "start": 45.99,
-     "end": 46.111
-    },
-    {
-     "word": "think",
-     "start": 46.131,
-     "end": 46.293
-    },
-    {
-     "word": "about",
-     "start": 46.353,
-     "end": 46.575
-    },
-    {
-     "word": "me.\"",
-     "start": 46.615,
-     "end": 46.756
-    }
-   ]
-  },
-  {
-   "sentence": 100,
-   "text": "\"So, constantly.\"",
-   "start": 47.321,
-   "end": 49.063,
-   "visual": [
-    "img",
-    "N03",
-    "close:0.5,0.5"
-   ],
-   "layout": "inset",
-   "accent": [
-    "constantly.\""
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "\"So,",
-     "start": 47.321,
-     "end": 47.665
-    },
-    {
-     "word": "constantly.\"",
-     "start": 47.968,
-     "end": 48.616
-    }
-   ]
-  },
-  {
-   "sentence": 101,
-   "text": "\"So, constantly.\"",
-   "start": 49.063,
-   "end": 50.838,
-   "visual": [
-    "img",
-    "N23",
-    "close:0.45,0.5"
-   ],
-   "layout": null,
-   "accent": [
-    "constantly.\""
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "\"So,",
-     "start": 49.063,
-     "end": 49.447
-    },
-    {
-     "word": "constantly.\"",
-     "start": 49.73,
-     "end": 50.438
+     "start": 24.997,
+     "end": 25.117
     }
    ]
   }
  ],
  "source": {
-  "first": 79,
-  "last": 101
+  "first": 84,
+  "last": 97
  }
 }
