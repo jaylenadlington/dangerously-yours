@@ -2,7 +2,11 @@
  "episode": {
   "id": "dangerously-yours-ep1-short-no-heartbeat",
   "title": "What If You Got Snowed In With Your Crush\u2026 and He Was a Vampire?",
-  "duration": 41.95,
+  "duration": 30.47,
+  "endscreen": {
+   "seconds": 15,
+   "prompt": "Would you have let him in?"
+  },
   "outdoor": [
    "E1",
    "E2",
@@ -241,9 +245,10 @@
   },
   "clip": {
    "audioStart": 214.589,
-   "audioEnd": 254.687,
+   "audioEnd": 243.211,
    "endCard": "The full story is on the channel.",
-   "episodeTitle": "What If You Got Snowed In With Your Crush\u2026 and He Was a Vampire?"
+   "episodeTitle": "What If You Got Snowed In With Your Crush\u2026 and He Was a Vampire?",
+   "hook": "No heartbeat. / Until I touched him."
   }
  },
  "beats": [
@@ -841,7 +846,7 @@
    "sentence": 105,
    "text": "That's the other thing.\"",
    "start": 27.318,
-   "end": 28.857,
+   "end": 28.672,
    "visual": [
     "img",
     "N51",
@@ -877,269 +882,10 @@
      "end": 28.272
     }
    ]
-  },
-  {
-   "sentence": 106,
-   "text": "In the dark, he finds your neck.",
-   "start": 28.857,
-   "end": 31.422,
-   "visual": [
-    "img",
-    "N54",
-    "full"
-   ],
-   "layout": null,
-   "accent": [
-    "neck."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [
-    {
-     "word": 0,
-     "time": 28.857,
-     "name": "breath-in",
-     "volume": 0.4
-    }
-   ],
-   "words": [
-    {
-     "word": "In",
-     "start": 28.857,
-     "end": 28.958
-    },
-    {
-     "word": "the",
-     "start": 28.978,
-     "end": 29.079
-    },
-    {
-     "word": "dark,",
-     "start": 29.12,
-     "end": 29.483
-    },
-    {
-     "word": "he",
-     "start": 29.786,
-     "end": 29.907
-    },
-    {
-     "word": "finds",
-     "start": 29.988,
-     "end": 30.291
-    },
-    {
-     "word": "your",
-     "start": 30.311,
-     "end": 30.473
-    },
-    {
-     "word": "neck.",
-     "start": 30.533,
-     "end": 30.816
-    }
-   ]
-  },
-  {
-   "sentence": 107,
-   "text": "Not his teeth.",
-   "start": 31.422,
-   "end": 32.724,
-   "visual": [
-    "img",
-    "N54",
-    "close:0.55,0.55"
-   ],
-   "layout": "inset",
-   "accent": [
-    "teeth."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Not",
-     "start": 31.422,
-     "end": 31.605
-    },
-    {
-     "word": "his",
-     "start": 31.646,
-     "end": 31.788
-    },
-    {
-     "word": "teeth.",
-     "start": 31.869,
-     "end": 32.174
-    }
-   ]
-  },
-  {
-   "sentence": 108,
-   "text": "His mouth.",
-   "start": 32.724,
-   "end": 33.884,
-   "visual": [
-    "img",
-    "N54",
-    "close:0.55,0.5"
-   ],
-   "layout": "inset",
-   "accent": [
-    "mouth."
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "His",
-     "start": 32.724,
-     "end": 32.867
-    },
-    {
-     "word": "mouth.",
-     "start": 32.969,
-     "end": 33.295
-    }
-   ]
-  },
-  {
-   "sentence": 109,
-   "text": "Just resting there.",
-   "start": 33.884,
-   "end": 35.463,
-   "visual": [
-    "img",
-    "N54",
-    "close:0.5,0.45"
-   ],
-   "layout": null,
-   "accent": [
-    "resting"
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Just",
-     "start": 33.884,
-     "end": 34.148
-    },
-    {
-     "word": "resting",
-     "start": 34.269,
-     "end": 34.675
-    },
-    {
-     "word": "there.",
-     "start": 34.715,
-     "end": 34.938
-    }
-   ]
-  },
-  {
-   "sentence": 110,
-   "text": "Breathing you in like the first fresh air in a hundred and forty years.",
-   "start": 35.463,
-   "end": 40.148,
-   "visual": [
-    "img",
-    "N55",
-    "full"
-   ],
-   "layout": null,
-   "accent": [
-    "first",
-    "fresh",
-    "air"
-   ],
-   "note": null,
-   "fx": [],
-   "cuts": [],
-   "sfx": [],
-   "words": [
-    {
-     "word": "Breathing",
-     "start": 35.463,
-     "end": 35.904
-    },
-    {
-     "word": "you",
-     "start": 35.944,
-     "end": 36.084
-    },
-    {
-     "word": "in",
-     "start": 36.224,
-     "end": 36.344
-    },
-    {
-     "word": "like",
-     "start": 36.404,
-     "end": 36.564
-    },
-    {
-     "word": "the",
-     "start": 36.604,
-     "end": 36.705
-    },
-    {
-     "word": "first",
-     "start": 36.805,
-     "end": 37.145
-    },
-    {
-     "word": "fresh",
-     "start": 37.265,
-     "end": 37.545
-    },
-    {
-     "word": "air",
-     "start": 37.726,
-     "end": 37.866
-    },
-    {
-     "word": "in",
-     "start": 37.966,
-     "end": 38.066
-    },
-    {
-     "word": "a",
-     "start": 38.086,
-     "end": 38.146
-    },
-    {
-     "word": "hundred",
-     "start": 38.266,
-     "end": 38.667
-    },
-    {
-     "word": "and",
-     "start": 38.707,
-     "end": 38.787
-    },
-    {
-     "word": "forty",
-     "start": 38.947,
-     "end": 39.307
-    },
-    {
-     "word": "years.",
-     "start": 39.367,
-     "end": 39.748
-    }
-   ]
   }
  ],
  "source": {
   "first": 94,
-  "last": 110
+  "last": 105
  }
 }

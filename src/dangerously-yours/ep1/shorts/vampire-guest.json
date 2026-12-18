@@ -3,6 +3,10 @@
   "id": "dangerously-yours-ep1-short-vampire-guest",
   "title": "What If You Got Snowed In With Your Crush\u2026 and He Was a Vampire?",
   "duration": 33.56,
+  "endscreen": {
+   "seconds": 15,
+   "prompt": "Would you have let him in?"
+  },
   "outdoor": [
    "E1",
    "E2",
@@ -243,7 +247,8 @@
    "audioStart": 76.752,
    "audioEnd": 108.461,
    "endCard": "The full story is on the channel.",
-   "episodeTitle": "What If You Got Snowed In With Your Crush\u2026 and He Was a Vampire?"
+   "episodeTitle": "What If You Got Snowed In With Your Crush\u2026 and He Was a Vampire?",
+   "hook": "My only guest / is a vampire."
   }
  },
  "beats": [
